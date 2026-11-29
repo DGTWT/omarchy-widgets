@@ -286,8 +286,8 @@ app "Skilibre" {
       distance = distance + speed * downhill * step
       stride = stride + step
       if chaseStart == null && oldDistance * metersPerUnit < chaseStartMeters && meters >= chaseStartMeters {
-        chaseStart = {x: cameraX, z: distance,
-          passingX: cameraX + clamp(rider - cameraX + 49, 36, slopeWidth - 24)}
+        let corner = rider - cameraX < slopeWidth / 2 ? slopeWidth - 20 : 20
+        chaseStart = {x: cameraX, z: distance, passingX: cameraX + corner}
       } else if previousChase >= 0 && previousChase < chaseEndMeters {
         // Ease the formation's pace toward the skier while keeping its route on the slope.
         let chaseGap = chaseCenterZ - oldDistance
@@ -889,9 +889,12 @@ app "Skilibre" {
                   let pursuit = min(chaseMeters, chaseLengthMeters)
                   let overtake = clamp(chaseMeters / overtakeLength, 0, 1)
                   let pass = overtake * overtake * (3 - 2 * overtake)
+                  let mergeProgress = clamp((pass - 0.6) / 0.4, 0, 1)
+                  let mergeInward = mergeProgress * mergeProgress * (3 - 2 * mergeProgress)
                   let escape = max(0, chaseMeters - secondTakedown) / escapeLength
                   let chaseY = chaseCenterZ - distance + riderLine
-                  let leadX = round(lerp(chaseStart.passingX, chaseCenterX + sin(pursuit / 13) * 27, pass) + escape * 20 - cameraX)
+                  let leadX = round(lerp(chaseStart.passingX, chaseCenterX + sin(pursuit / 13) * 27, mergeInward)
+                    + escape * 20 - cameraX)
                   let leadY = round(chaseY + lerp(-25 - riderLine, chaseLeadGap, pass)
                     + escape * escape * (depth + 48 - riderLine - chaseLeadGap))
 
