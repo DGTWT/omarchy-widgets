@@ -2,7 +2,7 @@ app "Orbit Pulse" {
   meta {
     owl: 23
     description: "Dodge to the beat of your own music. Slip through rotating walls and grab sparks to charge your shield. The arena pulses to music played in OmaLauncher Linux apps."
-    version: "3.1.1"
+    version: "3.2.0"
     license: "MIT"
     category: "games"
   }
@@ -127,16 +127,18 @@ if __name__ == "__main__":
   state finalHellBest = 0 persist
   state finalHellUnlocked = false persist
   state unlockedLevel = ""
+  state crashSection = ""
   state stageStartedAt = 0
   state cameraFromDifficulty = null
   state elapsed = 0
   state bearing = -pi / 2
   state turn = 0
   state fingers = []
+  state waitForRelease = false
   state cells = []
   state nextWave = 0
   state gapBearing = -pi / 2
-  state activeSection = -1
+  state activeSection = 0
   state gateIndex = 0
   state sectionDifficulty = -1
   state sectionPace = 0
@@ -154,25 +156,57 @@ if __name__ == "__main__":
   let difficulties = [
     {label: "Easy", hint: "Wider gaps, slower walls", speed: 0.79, spacing: 1.24, wall: -0.13, ramp: 62, tilt: 17, zoom: 0},
     {label: "Medium", hint: "Balanced pace", speed: 1, spacing: 1, wall: 0, ramp: 46, tilt: 39, zoom: 0},
-    {label: "Hard", hint: "Tighter gaps, faster waves", speed: 1.23, spacing: 0.82, wall: 0.085, ramp: 32, tilt: 58, zoom: 0.028},
-    {label: "Nightmare", hint: "Fast walls, narrow gaps", speed: 1.45, spacing: 0.79, wall: 0.145, ramp: 24, tilt: 58, zoom: 0.047},
+    {label: "Hard", hint: "Tighter gaps, faster waves", speed: 1.23, spacing: 0.82, wall: 0.085, ramp: 32, tilt: 43, zoom: 0.028},
+    {label: "Nightmare", hint: "Fast walls, narrow gaps", speed: 1.45, spacing: 0.79, wall: 0.145, ramp: 24, tilt: 50, zoom: 0.047},
     {label: "Hell", hint: "Fastest walls, narrowest gaps", speed: 1.65, spacing: 0.75, wall: 0.19, ramp: 20, tilt: 58, zoom: 0.065}
   ]
   let steerSpeed = 5.115
+  let sliceCount = 8
+  let facetAngle = 2 * pi / sliceCount
+  let rainbowStartGap = -pi / 2 + facetAngle / 2
+  let rainbow = [#ff525d, #ff834b, #ffcb4d, #bce85a, #49e8ae, #4adcf5, #6e95ff, #d07aff]
+    .map((tint, i) => {
+      turn: i == 0 ? 0 : facetAngle, opening: facetAngle, gaps: 4, tint: tint,
+      after: i == 7 ? 1.10 : 0.80, spark: i == 2 || i == 5
+    })
+  // Each pair turns a quarter-turn. The tighter middle pairs force a steering change.
+  let forkedGates = [
+    {opening: 1.94, opposite: 1.36, after: 0.92},
+    {opening: 1.84, opposite: 1.43, after: 0.90, spark: true},
+    {opening: 1.13, opposite: 1.26, after: 0.95},
+    {opening: 1.12, opposite: 1.26, after: 0.92},
+    {opening: 1.89, opposite: 1.44, after: 0.91},
+    {opening: 1.79, opposite: 1.51, after: 1.16, spark: true}
+  ].map((gate, i) => merge(gate, {turn: i == 0 ? 0 : pi / 2}))
+  // The gates in each linked chamber alternate sides without overlapping openings.
+  let accordion = [
+    {turn: 0, opening: 1.52, after: 1.02, link: 2},
+    {turn: 1.78, opening: 1.14, after: 1.06, spark: true},
+    {turn: -1.90, opening: 1.50, after: 1.10},
+    {turn: 0.96, opening: 1.56, after: 1.06, link: 2},
+    {turn: -1.82, opening: 1.16, after: 1.08},
+    {turn: 1.94, opening: 1.49, after: 1.16}
+  ]
+  let mazeTurns = [1, 2, -1, -3, 1, 2, -2, 3, -1, -2]
+  let maze = mazeTurns.map((sides, i) => {
+    turn: sides * facetAngle, opening: facetAngle,
+    after: i == len(mazeTurns) - 1 ? 1.12 : [0.78, 0.89, 1.10][abs(mazeTurns[i + 1]) - 1],
+    spark: i == 3 || i == 7
+  })
   // Only the order and spacing of the openings determine the route through a section.
   let sweepInterval = 0.288
   let sweepTurn = steerSpeed * sweepInterval
   let sweepLength = 17
   let clockwiseSweep = range(sweepLength).map(i => {
-    turn: i == 0 ? 0 : sweepTurn, opening: 2.20,
+    turn: i == 0 ? 0 : sweepTurn, opening: 2.20, minFacets: 3,
     sweep: i < sweepLength - 1, after: i < sweepLength - 1 ? sweepInterval : 1.22,
     spark: i == 4 || i == 11, link: i == 1 || i == 6 || i == 11 ? 2 : 0
   })
   let counterSweep = clockwiseSweep.map(g => merge(g, {turn: -g.turn}))
   let warmup = [
-    {turn: 0, opening: 2.12, after: 1.00, spark: true},
-    {turn: 0.66, opening: 1.86, after: 1.02, reserve: 0.21, link: 1},
-    {turn: -0.81, opening: 1.78, after: 1.14}
+    {turn: 0, opening: 1.60, after: 1.18, spark: true},
+    {turn: -2.37, opening: 1.58, after: 1.20, reserve: 0.21, link: 1},
+    {turn: 2.46, opening: 1.60, after: 1.14}
   ]
   let stepTurn = 1.144
   let leftSteps = [
@@ -192,35 +226,39 @@ if __name__ == "__main__":
     {turn: -1.65, opening: 1.54, after: 0.99, link: 1},
     {turn: 1.71, opening: 1.58, after: 1.24}
   ]
-  let pairedSteps = [
-    {turn: 0, opening: 1.64, after: 0.83, link: 2},
-    {turn: -1.08, opening: 1.33, after: 0.82},
-    {turn: -1.03, opening: 1.28, after: 0.90},
-    {turn: 1.13, opening: 1.31, after: 0.82, spark: true, link: 1},
-    {turn: 1.12, opening: 1.28, after: 0.92},
-    {turn: -1.06, opening: 1.30, after: 0.84, link: 1},
-    {turn: -1.07, opening: 1.35, after: 1.21}
+  let pairedSteps = range(8).map(i => {
+    turn: i % 2 == 0 ? -pi : pi, opening: facetAngle, after: 1.48,
+    link: i == 0 ? 7 : 0, spark: i == 2 || i == 6
+  })
+  let spiral = range(10).map(i => {
+    turn: facetAngle, opening: facetAngle, after: i == 9 ? 1.12 : 0.64,
+    spark: i == 3 || i == 7
+  })
+  let unevenSteps = [
+    {sides: -2, after: 0.70}, {sides: 1, after: 0.72},
+    {sides: -1, after: 1.42}, {sides: 4, after: 1.16, wide: true},
+    {sides: -3, after: 0.94, wide: true}, {sides: 2, after: 1.42},
+    {sides: -4, after: 1.16, wide: true}, {sides: 3, after: 0.70},
+    {sides: -1, after: 0.72}, {sides: 1, after: 1.02}
+  ].map((step, i) => {
+    turn: step.sides * facetAngle, opening: (step.wide ? 3 : 1) * facetAngle, after: step.after,
+    link: i == 0 ? 9 : 0, spark: i == 4 || i == 8
+  })
+  let sections = [
+    {name: "Rainbow", gates: rainbow},
+    {name: "Forked Gates", gates: forkedGates},
+    {name: "Accordion", gates: accordion},
+    {name: "Maze", gates: maze},
+    {name: "Warmup", gates: warmup},
+    {name: "Left Steps", gates: leftSteps},
+    {name: "Clockwise Sweep", gates: clockwiseSweep},
+    {name: "Switchbacks", gates: switchbacks},
+    {name: "Paired Steps", gates: pairedSteps, speedScale: 0.78},
+    {name: "Spiral", gates: spiral},
+    {name: "Counterclockwise Sweep", gates: counterSweep},
+    {name: "Right Steps", gates: rightSteps},
+    {name: "Uneven Steps", gates: unevenSteps, speedScale: 0.78}
   ]
-  let brokenSteps = [
-    {turn: 0, opening: 1.78, after: 0.64},
-    {turn: 0.90, opening: 1.64, after: 0.65, link: 1},
-    {turn: 0.86, opening: 1.60, after: 1.02, reserve: 0.148, spark: true},
-    {turn: -1.68, opening: 1.56, after: 0.69, link: 2},
-    {turn: -0.96, opening: 1.63, after: 1.04},
-    {turn: 1.81, opening: 1.66, after: 1.15, reserve: 0.21}
-  ]
-  let heldGaps = [
-    {turn: 0, opening: 1.68, after: 0.94, link: 1},
-    {turn: 1.32, opening: 1.40, after: 0.54, spark: true},
-    {turn: 0, opening: 1.31, after: 1.04, reserve: 0.21, link: 2},
-    {turn: -1.62, opening: 1.39, after: 0.55},
-    {turn: 0, opening: 1.30, after: 1.05},
-    {turn: 1.59, opening: 1.43, after: 1.14}
-  ]
-  let sections = [clockwiseSweep, switchbacks, counterSweep, brokenSteps,
-                  leftSteps, pairedSteps, rightSteps, heldGaps]
-  // Keep the existing section indices so an open run can finish its current pattern.
-  let sectionOrder = [5, 1, 2, 6, 4, 3, 7, 8]
 
   let rules = difficulties[difficulty]
   let records = [easyBest, best, hardBest, hellBest, finalHellBest]
@@ -230,8 +268,6 @@ if __name__ == "__main__":
   let trackRadius = 0.32
   let hubRadius = 0.102
   let craftSize = 0.027
-  let sliceCount = 8
-  let facetAngle = 2 * pi / sliceCount
   let facetInset = cos(facetAngle / 2)
   let facetCorners = range(sliceCount).map(i => [cos(i * facetAngle), sin(i * facetAngle)])
   let shipShape = [[1.3, 0], [-0.84, 1], [-0.41, 0], [-0.84, -1]]
@@ -240,23 +276,30 @@ if __name__ == "__main__":
   let wallAngles = edges => [edges[0]] + range(1, sliceCount + 1).map(i => (floor(edges[0] / facetAngle) + i) * facetAngle)
     .filter(a => a > edges[0] + 0.00001 && a < edges[1] - 0.00001) + [edges[1]]
   let wallRays = wall => [[wall.angle - wall.half, wall.angle + wall.half]].map(wallAngles)[0].map(facetRay)
+  // Store openings as the first open side and the number of open sides.
+  let facetOpening = gap => [max(1, round(gap[1] / facetAngle))]
+    .map(count => [round(gap[0] / facetAngle - count / 2), count])[0]
+  let snapRow = row => merge(row, {openings: (row.opposite != null
+    ? [[row.gap, row.opening], [row.gap + pi, row.opposite]]
+    : range(row.gaps ?? 1).map(i => [row.gap + i * 2 * pi / (row.gaps ?? 1), row.opening])).map(facetOpening)})
+  let wallSpans = openings => openings.map((gap, i) => [
+    (gap[0] + gap[1]) * facetAngle,
+    (openings[i + 1][0] ?? (openings[0][0] + sliceCount)) * facetAngle
+  ])
   // Each divider fills an octagon slice on the far side of the turn, away from both openings.
-  let wallParts = group => (group.rows.map(row => {
-    angle: row.gap + pi, half: pi - row.opening / 2,
-    depth: row.depth, size: group.thickness, outline: len(group.rows) == 1
-  }) + range(len(group.rows) - 1).map(i => {
+  let wallParts = group => (flatten(group.rows.map(row => [row.openings].map(wallSpans)[0].map(span => {
+    angle: (span[0] + span[1]) / 2, half: (span[1] - span[0]) / 2,
+    depth: row.depth, size: group.thickness, outline: len(group.rows) == 1, tint: row.tint
+  }))) + range(len(group.rows) - 1).map(i => {
     angle: (floor(((group.rows[i].gap + group.rows[i + 1].gap) / 2 + pi) / facetAngle) + 0.5) * facetAngle,
     half: facetAngle / 2,
     depth: (group.rows[i].depth + group.rows[i + 1].depth) / 2,
     size: (group.rows[i + 1].depth - group.rows[i].depth) / 2 + group.thickness,
     outline: false
   })).map(p => merge(p, {rays: [p].map(wallRays)[0]}))
-  let demoRows = [
-    {gap: -0.75, opening: 1.76, depth: 0},
-    {gap: 0.64, opening: 1.81, depth: 0.26},
-    {gap: 1.78, opening: 1.92, depth: 0.51}
-  ]
-  let demoParts = [{rows: demoRows, thickness: 0.035}].map(wallParts)[0]
+  let demoParts = flatten(rainbow.map((gate, i) => {
+    rows: [merge(gate, {gap: rainbowStartGap + i * facetAngle, depth: i * 0.080})].map(snapRow), thickness: 0.010
+  }).map(wallParts))
   let radialPoint = p => [p[0][0] * max(0, p[1]), p[0][1] * max(0, p[1])]
   let wallQuad = q => [[q[0], q[2] + q[4]], [q[1], q[3] + q[4]],
                        [q[1], q[3] - q[4]], [q[0], q[2] - q[4]]].map(radialPoint)
@@ -264,10 +307,12 @@ if __name__ == "__main__":
   let insideOnAllSides = pair => all(range(len(pair[0])), i => any(pair[1], p =>
     (pair[0][(i + 1) % len(pair[0])][0] - pair[0][i][0]) * (p[1] - pair[0][i][1])
     > (pair[0][(i + 1) % len(pair[0])][1] - pair[0][i][1]) * (p[0] - pair[0][i][0])))
-  let wallOverlap = sample => range(len(sample.rays) - 1)
+  let wallFaces = sample => range(len(sample.rays) - 1)
     .map(i => [sample.rays[i], sample.rays[i + 1], sample.radius + (sample.depths[i] ?? 0),
                sample.radius + (sample.depths[i + 1] ?? 0), sample.size])
-    .map(wallQuad).any(face => any(sample.hull, tri => all([[face, tri], [tri, face]], insideOnAllSides)))
+    .map(wallQuad)
+  let faceOverlap = pair => any(pair[1], tri => all([[pair[0], tri], [tri, pair[0]]], insideOnAllSides))
+  let wallOverlap = sample => [sample].map(wallFaces)[0].any(face => [[face, sample.hull]].any(faceOverlap))
   let shipSample = s => [merge(s, {ray: [s.angle].map(facetRay)[0], co: cos(s.angle), si: sin(s.angle)})]
     .map(p => merge(p, {
       shipX: p.ray[0] * trackRadius, shipY: p.ray[1] * trackRadius,
@@ -286,6 +331,26 @@ if __name__ == "__main__":
         rays: p.rays ?? [p].map(wallRays)[0], depths: p.depths ?? [],
         radius: lerp(check.wall.cell.radius, check.wall.radius, s.t) + p.depth, size: p.size, hull: s.hull
       }].any(wallOverlap)))
+  // Keep contiguous runs of surviving facets so a shield hit leaves a real gap.
+  let cutPart = sample => [[sample].map(wallFaces)[0]
+    .map((face, i) => [[face, sample.hull]].any(faceOverlap) ? i : null).filter(i => i != null)]
+    .map(hits => len(hits) == 0 ? [sample.part]
+      : ([-1] + hits).map((prior, i) => [prior + 1, hits[i] ?? (len(sample.rays) - 1)])
+        .filter(run => run[0] < run[1])
+        .map(run => merge(sample.part, {
+          rays: take(drop(sample.rays, run[0]), run[1] - run[0] + 1),
+          depths: take(drop(sample.depths, run[0]), run[1] - run[0] + 1)
+        })))[0]
+  let cutWall = c => [lerp(c.cell.radius, c.radius, c.contact.t)].map(radius =>
+    flatten((c.cell.parts ?? [{
+      angle: lerp(c.cell.angle, c.angle, c.contact.t), half: c.cell.half, depth: 0, size: c.cell.size
+    }]).map(p => trackRadius < radius + p.depth - p.size - craftSize * 1.85
+      || trackRadius > radius + p.depth + p.size + (p.reach ?? 0) + craftSize * 1.85
+      ? [p]
+      : [{
+        part: p, rays: p.rays ?? [p].map(wallRays)[0], depths: p.depths ?? [],
+        radius: radius + p.depth, size: p.size, hull: c.contact.hull
+      }].map(cutPart)[0])))[0]
   let windowWidth = screenWidth ?? 400
   let windowHeight = screenHeight ?? 800
   let sideways = windowHeight > windowWidth
@@ -336,12 +401,13 @@ if __name__ == "__main__":
       stageStartedAt = 0
       cameraFromDifficulty = difficulty
       unlockedLevel = ""
-      bearing = -pi / 2
+      crashSection = ""
+      bearing = rainbowStartGap
       turn = 0
       cells = []
       nextWave = 0.12
       gapBearing = bearing
-      activeSection = -1
+      activeSection = 0
       gateIndex = 0
       sectionDifficulty = -1
       sectionPace = 0
@@ -377,47 +443,53 @@ if __name__ == "__main__":
       bearing = nextBearing
 
       if now >= nextWave {
-        if activeSection < 0 || activeSection > len(sections) {
+        if activeSection < 0 || activeSection >= len(sections) {
           activeSection = 0
           gateIndex = 0
           sectionPace = 0
         }
 
         let scheduledAt = nextWave
-        let section = activeSection == 0 ? warmup : sections[activeSection - 1]
-        if gateIndex >= len(section) { gateIndex = 0 }
+        let section = sections[activeSection]
+        if gateIndex >= len(section.gates) { gateIndex = 0 }
         // Keep a section's timing and wall speeds together across an in-run promotion.
         if gateIndex == 0 || sectionDifficulty < 0 {
           sectionDifficulty = difficulty
           sectionPace = clamp(scheduledAt / rules.ramp, 0, 1)
         }
         let waveRules = difficulties[sectionDifficulty]
-        let groupSize = min(len(section) - gateIndex, 1 + (section[gateIndex].link ?? 0))
-        let gates = take(drop(section, gateIndex), groupSize)
-        let speed = lerp(0.56, 0.88, sectionPace) * waveRules.speed
+        let groupSize = min(len(section.gates) - gateIndex, 1 + (section.gates[gateIndex].link ?? 0))
+        let gates = take(drop(section.gates, gateIndex), groupSize)
+        let speed = lerp(0.56, 0.88, sectionPace) * waveRules.speed * (section.speedScale ?? 1)
         let thickness = 0.037 + sectionPace * 0.005
         let turns = gates.map(g => g.turn)
         let intervals = gates.map(g => g.sweep == true ? g.after
           : g.after * waveRules.spacing * lerp(1, 0.84, sectionPace) + (g.reserve ?? 0) / speed)
+        // Rainbow gaps take up whole facets, so each wall spans two neighboring vertices.
+        let baseGap = gates[0].gaps == null ? gapBearing : (floor(gapBearing / facetAngle) + 0.5) * facetAngle
         let rows = gates.map((g, i) => {
-          gap: gapBearing + sum(take(turns, i + 1)), opening: g.opening - waveRules.wall * 2,
-          time: sum(take(intervals, i)), spark: g.spark == true
-        }).map(row => merge(row, {depth: speed * row.time}))
+          gap: baseGap + sum(take(turns, i + 1)),
+          opening: g.gaps == null ? max(g.opening - waveRules.wall * 2, (g.minFacets ?? 1) * facetAngle) : g.opening,
+          opposite: g.opposite == null ? null : g.opposite - waveRules.wall * 2,
+          time: sum(take(intervals, i)), spark: g.spark == true, gaps: g.gaps, tint: g.tint
+        }).map(row => merge(row, {depth: speed * row.time})).map(snapRow)
         let parts = [{rows: rows, thickness: thickness}].map(wallParts)[0]
         let lastRow = last(rows)
         cells = cells + [{
           angle: lastRow.gap, radius: spawnRadius, size: lastRow.depth + thickness,
-          speed: speed, startsAt: scheduledAt, spark: false, parts: parts
+          speed: speed, startsAt: scheduledAt, spark: false, parts: parts,
+          sectionName: section.name
         }] + rows.filter(row => row.spark).map(row => {
-          angle: row.gap, half: 0, radius: spawnRadius, size: 0.039, speed: speed,
+          angle: (row.openings[0][0] + row.openings[0][1] / 2) * facetAngle,
+          half: 0, radius: spawnRadius, size: 0.039, speed: speed,
           startsAt: scheduledAt + row.time, spark: true
         })
         waveAt = now
         gapBearing = (lastRow.gap + pi) % (2 * pi) - pi
         nextWave = scheduledAt + sum(intervals)
         gateIndex = gateIndex + groupSize
-        if gateIndex >= len(section) {
-          activeSection = sectionOrder[(indexOf(sectionOrder, activeSection) + 1) % len(sectionOrder)]
+        if gateIndex >= len(section.gates) {
+          activeSection = (activeSection + 1) % len(sections)
           gateIndex = 0
         }
       }
@@ -469,8 +541,10 @@ if __name__ == "__main__":
           haptic("medium")
         } else {
           sparks = charged
+          waitForRelease = len(fingers) > 0
           fingers = []
           impactAge = 0
+          crashSection = find(wallContacts, c => c.contact.t == hitAt).cell.sectionName ?? ""
           elapsed = now - step * (1 - hitAt)
           mode = "crash"
           haptic("strong")
@@ -485,12 +559,13 @@ if __name__ == "__main__":
       }
       let absorbed = mode == "run" && now < protectedUntil
       let through = mode == "crash" ? hitAt : 1
-      let contacts = sparkContacts + wallContacts
+      let cutWalls = absorbed ? wallContacts.map(c => {index: c.index, parts: [c].map(cutWall)[0]}) : []
       cells = moved.filter(c => lerp(c.cell.radius, c.radius, through) + c.cell.size > (c.cell.spark ? 0.105 : hubRadius)
-          && !((c.cell.spark || absorbed) && any(contacts, hit => hit.index == c.index && hit.contact.t <= through)))
+          && !(c.cell.spark && any(sparkContacts, hit => hit.index == c.index && hit.contact.t <= through)))
         .map(c => merge(c.cell, {
-          angle: lerp(c.cell.angle, c.angle, through), radius: lerp(c.cell.radius, c.radius, through)
-        }))
+          angle: lerp(c.cell.angle, c.angle, through), radius: lerp(c.cell.radius, c.radius, through),
+          parts: (find(cutWalls, wall => wall.index == c.index).parts ?? c.cell.parts)
+        })).filter(c => c.parts == null || len(c.parts) > 0)
 
       if stageTime >= stageDuration && difficulty < len(difficulties) - 1 {
         if difficulty == 2 {
@@ -553,8 +628,9 @@ if __name__ == "__main__":
         let shieldFlash = live ? pow(clamp((protectedUntil - clock) / 0.68, 0, 1), 4) : 0
         let impactFlash = mode == "crash" ? pow(max(0, 1 - impactAge / 0.37), 3) : 0
         let activeTint = mode == "crash" ? paletteWall : paletteShip
-        let previewCells = demoParts.map(p => merge(p, {radius: 0.43 + p.depth + sin(clock * 1.7) * 0.08, spark: false}))
-          + [{angle: 1.52, half: 0, radius: 0.69, size: 0.039, spark: true}]
+        let previewCells = demoParts.map(p => merge(p, {
+          radius: 0.23 + p.depth + sin(clock * 1.7) * 0.025, spark: false, outline: false
+        }))
         let drawnAngle = live ? bearing : -1.52 + sin(clock * 1.1) * 0.36
         let shipRadius = scaleRadius * trackRadius * facetInset / cos(drawnAngle % facetAngle - facetAngle / 2)
         let shipX = cx + cos(drawnAngle) * shipRadius
@@ -622,9 +698,10 @@ if __name__ == "__main__":
                     .map(p => [cx + p[0] * scaleRadius, cy + p[1] * scaleRadius])
                   let inside = reverse(mid).map(p => [p[0], p[1] - c.size]).map(radialPoint)
                     .map(p => [cx + p[0] * scaleRadius, cy + p[1] * scaleRadius])
-                  path(outside + inside, closed: true, fill: paletteWall)
+                  path(outside + inside, closed: true, fill: c.tint ?? paletteWall)
                   if c.outline != false {
-                    path(outside, stroke: alpha(paletteEdge, 0.53 + beat * 0.39), width: max(1.2, thickness * 0.23), cap: butt)
+                    let edge = c.tint == null ? paletteEdge : mix(c.tint, bright, 0.55)
+                    path(outside, stroke: alpha(edge, 0.53 + beat * 0.39), width: max(1.2, thickness * 0.23), cap: butt)
                   }
                 }
               }
@@ -653,7 +730,8 @@ if __name__ == "__main__":
                 }
               }
 
-              if live && (sparks == 3 || elapsed < protectedUntil) {
+              let shieldVisible = live && (sparks == 3 || elapsed < protectedUntil)
+              if shieldVisible {
                 let shieldPulse = elapsed < protectedUntil ? 1 - (protectedUntil - elapsed) / 0.68 : beat * 0.22
                 circle(shipX, shipY, scaleRadius * (0.055 + shieldPulse * 0.10),
                        stroke: alpha(gold, 1 - shieldPulse), width: 2)
@@ -671,7 +749,9 @@ if __name__ == "__main__":
                 }
               }
               let hull = scaleRadius * craftSize
-              circle(shipX, shipY, hull * (2.1 + beat * 0.35), fill: alpha(activeTint, 0.14))
+              if !live || shieldVisible {
+                circle(shipX, shipY, hull * (2.1 + beat * 0.35), fill: alpha(activeTint, 0.14))
+              }
               rotate(deg(drawnAngle), shipX, shipY) {
                 path(shipShape.map(p => [shipX + hull * p[0], shipY + hull * p[1]]),
                      closed: true, fill: activeTint, stroke: bright, width: 1.1)
@@ -736,14 +816,19 @@ if __name__ == "__main__":
           let stageLabel = stageStartedAt > 0 ? "${upper(rules.label)} ${fixed(stageTime, 2)}s" : upper(rules.label)
           let detail = "${stageLabel}  ·  BEST ${fixed(records[difficulty], 2)}s"
           let action = mode == "paused" ? "Tap to resume" : "Tap to retry"
-          let shadeHeight = textY + (unlockedLevel != "" ? 76 : 54)
+          let showCrashSection = mode == "crash" && crashSection != ""
+          let unlockY = textY + (showCrashSection ? 74 : 53)
+          let shadeHeight = textY + (showCrashSection ? 21 : 0) + (unlockedLevel != "" ? 76 : 54)
           rect(0, 0, gameWidth, shadeHeight, fill: linear(0, 0, 0, shadeHeight, [alpha(tintBase, 0.94), alpha(tintBase, 0.83), transparent]))
           rect(0, bottomY - 37, gameWidth, gameHeight - bottomY + 37,
                fill: linear(0, bottomY - 37, 0, gameHeight, [transparent, alpha(tintBase, 0.9), tintBase]))
           text(heading, cx, textY, size: min(gameHeight * 0.105, 42), align: center, color: bright, bold: true, letterSpacing: 2)
           text(detail, cx, textY + 31, size: 12, align: center, color: paletteGrid, letterSpacing: 2)
+          if showCrashSection {
+            text("Crashed in ${crashSection}", cx, textY + 53, size: 14, align: center, color: bright, bold: true)
+          }
           if unlockedLevel != "" {
-            text("${unlockedLevel} UNLOCKED", cx, textY + 53, size: 12, align: center, color: gold, letterSpacing: 2)
+            text("${unlockedLevel} UNLOCKED", cx, unlockY, size: 12, align: center, color: gold, letterSpacing: 2)
           }
           text(action, cx * 0.5, bottomY, size: 22, align: center, color: paletteShip, bold: true)
           text("Main menu", cx * 1.5, bottomY, size: 19, align: center, color: bright)
@@ -756,7 +841,10 @@ if __name__ == "__main__":
       let positions = sideways ? touches.map(f => {
         id: f.id, startX: f.startY, startY: windowWidth - f.startX, x: f.y, y: windowWidth - f.x
       }) : touches
-      if mode != "run" && len(touches) == 0 && len(fingers) > 0 && (mode != "crash" || impactAge > 0.21) {
+      if waitForRelease {
+        // A gesture that started while steering cannot select a crash-screen action.
+        waitForRelease = len(touches) > 0
+      } else if mode != "run" && len(touches) == 0 && len(fingers) > 0 && (mode != "crash" || impactAge > 0.21) {
         let pressed = first(fingers)
         if mode == "ready" {
           let row = floor((pressed.startY - menuTop) / menuRow)
@@ -773,7 +861,7 @@ if __name__ == "__main__":
           attempt = attempt + 1
         }
       }
-      fingers = positions
+      fingers = waitForRelease ? [] : positions
     }
   }
 }
