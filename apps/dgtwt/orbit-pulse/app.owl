@@ -2,7 +2,7 @@ app "Orbit Pulse" {
   meta {
     owl: 23
     description: "Dodge to the beat of your own music. Slip through rotating walls and grab sparks to charge your shield. The arena pulses to music played in OmaLauncher Linux apps."
-    version: "3.1.1"
+    version: "3.1.2"
     license: "MIT"
     category: "games"
   }
@@ -133,6 +133,7 @@ if __name__ == "__main__":
   state bearing = -pi / 2
   state turn = 0
   state fingers = []
+  state waitForRelease = false
   state cells = []
   state nextWave = 0
   state gapBearing = -pi / 2
@@ -469,6 +470,7 @@ if __name__ == "__main__":
           haptic("medium")
         } else {
           sparks = charged
+          waitForRelease = len(fingers) > 0
           fingers = []
           impactAge = 0
           elapsed = now - step * (1 - hitAt)
@@ -756,7 +758,10 @@ if __name__ == "__main__":
       let positions = sideways ? touches.map(f => {
         id: f.id, startX: f.startY, startY: windowWidth - f.startX, x: f.y, y: windowWidth - f.x
       }) : touches
-      if mode != "run" && len(touches) == 0 && len(fingers) > 0 && (mode != "crash" || impactAge > 0.21) {
+      if waitForRelease {
+        // A gesture that started while steering cannot select a crash-screen action.
+        waitForRelease = len(touches) > 0
+      } else if mode != "run" && len(touches) == 0 && len(fingers) > 0 && (mode != "crash" || impactAge > 0.21) {
         let pressed = first(fingers)
         if mode == "ready" {
           let row = floor((pressed.startY - menuTop) / menuRow)
@@ -773,7 +778,7 @@ if __name__ == "__main__":
           attempt = attempt + 1
         }
       }
-      fingers = positions
+      fingers = waitForRelease ? [] : positions
     }
   }
 }
