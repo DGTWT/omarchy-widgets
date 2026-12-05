@@ -218,10 +218,39 @@ if __name__ == "__main__":
     {turn: 0, opening: 1.30, after: 1.05},
     {turn: 1.59, opening: 1.43, after: 1.14}
   ]
+  // Two opposite exits. The broader route changes sides while both routes stay open.
+  let forkedGates = [
+    {turn: 0, opening: 1.94, opposite: 1.36, after: 0.76},
+    {turn: 0.58, opening: 1.84, opposite: 1.43, after: 0.72, spark: true},
+    {turn: -0.22, opening: 1.40, opposite: 1.91, after: 0.79},
+    {turn: -0.72, opening: 1.38, opposite: 1.96, after: 0.76},
+    {turn: 0.29, opening: 1.89, opposite: 1.44, after: 0.74},
+    {turn: 0.51, opening: 1.79, opposite: 1.51, after: 1.16, spark: true}
+  ]
+  // Each linked chamber narrows at its center, then opens again around the same heading.
+  let accordion = [
+    {turn: 0, opening: 2.22, after: 0.44, link: 2},
+    {turn: 0, opening: 1.18, after: 0.46, spark: true},
+    {turn: 0, opening: 2.06, after: 1.10},
+    {turn: 1.68, opening: 2.12, after: 0.48, link: 2},
+    {turn: 0, opening: 1.14, after: 0.45},
+    {turn: 0, opening: 2.23, after: 1.16}
+  ]
+  // Short corrections come in pairs, separated by longer jumps around the track.
+  let offsetLadder = [
+    {turn: 0, opening: 1.73, after: 0.59, link: 1},
+    {turn: -0.42, opening: 1.48, after: 1.20},
+    {turn: 2.43, opening: 1.88, after: 0.58, link: 1, spark: true},
+    {turn: 0.49, opening: 1.50, after: 1.21},
+    {turn: 2.28, opening: 1.85, after: 0.61, link: 1},
+    {turn: -0.49, opening: 1.53, after: 1.22},
+    {turn: -2.35, opening: 1.91, after: 1.16, spark: true}
+  ]
   let sections = [clockwiseSweep, switchbacks, counterSweep, brokenSteps,
-                  leftSteps, pairedSteps, rightSteps, heldGaps]
+                  leftSteps, pairedSteps, rightSteps, heldGaps,
+                  forkedGates, accordion, offsetLadder]
   // Keep the existing section indices so an open run can finish its current pattern.
-  let sectionOrder = [5, 1, 2, 6, 4, 3, 7, 8]
+  let sectionOrder = [9, 10, 11, 5, 1, 2, 6, 4, 3, 7, 8]
 
   let rules = difficulties[difficulty]
   let records = [easyBest, best, hardBest, hellBest, finalHellBest]
@@ -241,11 +270,15 @@ if __name__ == "__main__":
   let wallAngles = edges => [edges[0]] + range(1, sliceCount + 1).map(i => (floor(edges[0] / facetAngle) + i) * facetAngle)
     .filter(a => a > edges[0] + 0.00001 && a < edges[1] - 0.00001) + [edges[1]]
   let wallRays = wall => [[wall.angle - wall.half, wall.angle + wall.half]].map(wallAngles)[0].map(facetRay)
+  let wallSpans = row => row.opposite == null
+    ? [[row.gap + row.opening / 2, row.gap + 2 * pi - row.opening / 2]]
+    : [[row.gap + row.opening / 2, row.gap + pi - row.opposite / 2],
+       [row.gap + pi + row.opposite / 2, row.gap + 2 * pi - row.opening / 2]]
   // Each divider fills an octagon slice on the far side of the turn, away from both openings.
-  let wallParts = group => (group.rows.map(row => {
-    angle: row.gap + pi, half: pi - row.opening / 2,
+  let wallParts = group => (flatten(group.rows.map(row => [row].map(wallSpans)[0].map(span => {
+    angle: (span[0] + span[1]) / 2, half: (span[1] - span[0]) / 2,
     depth: row.depth, size: group.thickness, outline: len(group.rows) == 1
-  }) + range(len(group.rows) - 1).map(i => {
+  }))) + range(len(group.rows) - 1).map(i => {
     angle: (floor(((group.rows[i].gap + group.rows[i + 1].gap) / 2 + pi) / facetAngle) + 0.5) * facetAngle,
     half: facetAngle / 2,
     depth: (group.rows[i].depth + group.rows[i + 1].depth) / 2,
@@ -254,10 +287,10 @@ if __name__ == "__main__":
   })).map(p => merge(p, {rays: [p].map(wallRays)[0]}))
   let demoRows = [
     {gap: -0.75, opening: 1.76, depth: 0},
-    {gap: 0.64, opening: 1.81, depth: 0.26},
-    {gap: 1.78, opening: 1.92, depth: 0.51}
+    {gap: 0.64, opening: 1.81, depth: 0.26}
   ]
   let demoParts = [{rows: demoRows, thickness: 0.035}].map(wallParts)[0]
+    + [{rows: [{gap: 1.78, opening: 1.92, opposite: 1.40, depth: 0.51}], thickness: 0.035}].map(wallParts)[0]
   let radialPoint = p => [p[0][0] * max(0, p[1]), p[0][1] * max(0, p[1])]
   let wallQuad = q => [[q[0], q[2] + q[4]], [q[1], q[3] + q[4]],
                        [q[1], q[3] - q[4]], [q[0], q[2] - q[4]]].map(radialPoint)
@@ -402,6 +435,7 @@ if __name__ == "__main__":
           : g.after * waveRules.spacing * lerp(1, 0.84, sectionPace) + (g.reserve ?? 0) / speed)
         let rows = gates.map((g, i) => {
           gap: gapBearing + sum(take(turns, i + 1)), opening: g.opening - waveRules.wall * 2,
+          opposite: g.opposite == null ? null : g.opposite - waveRules.wall * 2,
           time: sum(take(intervals, i)), spark: g.spark == true
         }).map(row => merge(row, {depth: speed * row.time}))
         let parts = [{rows: rows, thickness: thickness}].map(wallParts)[0]
