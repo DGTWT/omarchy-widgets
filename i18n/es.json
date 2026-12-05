@@ -760,6 +760,14 @@
         "description": "YouTube volleyball full matches (NCAA, FIVB, VNL, beach). Cycles thumbnails about once a minute; tap opens the video"
       }
     },
+    "futtawuh/dns-invaders": {
+      "name": "dns invaders",
+      "description": "Tu Pi-hole como juego de naves en píxeles: cada consulta bloqueada baja como invasor, un dominio bloqueado una y otra vez llama a un jefe, y a pantalla completa juegas partidas arcade. Pi-hole v6",
+      "source": {
+        "name": "dns invaders",
+        "description": "Your Pi-hole as a pixel shooter: every blocked query comes down as an invader, a domain blocked again and again calls a boss, and full screen you play arcade matches. Pi-hole v6"
+      }
+    },
     "futtawuh/pihole": {
       "name": "pihole",
       "description": "Monitor de Pi-hole v6: bloqueadas y consultas de hoy, % bloqueado, clientes, estado del sistema, dominios top, pausar bloqueo, actualizaciones, panel de admin y reinicio",
@@ -1238,6 +1246,22 @@
       "source": {
         "name": "spacex",
         "description": "Upcoming SpaceX launches, booster landings, dockings and splashdowns, with the webcast when one is on."
+      }
+    },
+    "jenekf/shift-calendar": {
+      "name": "calendario de turnos",
+      "description": "Un calendario mensual de turnos de trabajo que se repiten: define el ciclo, marca los días laborables y el horario del turno",
+      "source": {
+        "name": "shift calendar",
+        "description": "A month calendar of repeating work shifts: set the cycle, mark the working days and the shift's hours"
+      }
+    },
+    "jenekf/to-do-list": {
+      "name": "lista de tareas",
+      "description": "Una lista de tareas: escribe tareas directamente en el widget, marca lo hecho y quita lo demás",
+      "source": {
+        "name": "to-do list",
+        "description": "A to-do list: type tasks straight on the tile, check off what's done and remove the rest"
       }
     },
     "jenskock/minimal-server-stats": {
@@ -1912,6 +1936,14 @@
         "description": "Live weather drawn as intricate ASCII art that follows the latitude: alpine lakes, deserts, tropics, arctic nights, skylines and forests. Tap the tile for settings, forecasts and a few secrets."
       }
     },
+    "qqq1ew/asf-control": {
+      "name": "ASF Control",
+      "description": "Control no oficial de ArchiSteamFarm: bots, farmeo, códigos de Steam Guard, juegos, objetos y la interfaz web",
+      "source": {
+        "name": "ASF Control",
+        "description": "Unofficial ArchiSteamFarm controller: bots, farming, Steam Guard codes, games, items and the web interface"
+      }
+    },
     "qqq1ew/omagram": {
       "name": "OmaGram Widget",
       "description": "Cliente no oficial de Telegram con tus propias claves de API: carpetas, chats, canales, multimedia, reacciones, proxy e inicio de sesión por QR",
@@ -2152,12 +2184,12 @@
         "description": "LCARS moon phase and a heliocentric orrery of the solar system, computed from the clock."
       }
     },
-    "rystedtcreative/ipod": {
-      "name": "ipod",
-      "description": "Lo que suena, como un iPod: la portada en la pantalla y una rueda que salta, reproduce, pausa y gira para el volumen. La carcasa toma el color de la portada",
+    "rystedtcreative/click-wheel": {
+      "name": "click wheel",
+      "description": "Lo que suena, en un reproductor de bolsillo: una rueda táctil para reproducir y el volumen, MENU para apps de música, historial, controles, altavoces y ajustes, y una carcasa del color de la portada",
       "source": {
-        "name": "ipod",
-        "description": "What's playing, as an iPod: album art on the screen, a click wheel that skips, plays and pauses, and turns to set the volume. The body takes its color from the album art"
+        "name": "click wheel",
+        "description": "What's playing, on a pocket player: a click wheel for playback and volume, MENU for music apps, listening history, controls, speakers and settings, and a shell that takes the album art's color"
       }
     },
     "sadrec/moscow-air-alert": {
@@ -2960,12 +2992,52 @@
         "description": "Phone storage split into Android and Linux, with what is free, as pixel-art bars or rings that fit the tile's shape"
       }
     },
+    "tuchnyak/folder": {
+      "name": "carpeta",
+      "description": "Una carpeta de apps de 8 bits: una carpeta en píxeles con los iconos de sus apps; al tocarla se abre una cuadrícula para abrir, renombrar, ordenar y editar; [+] añade otra carpeta",
+      "source": {
+        "name": "folder",
+        "description": "An 8-bit app folder: a pixel folder with its apps' icons; tap opens a grid to launch, rename, sort and edit them; [+] adds another folder"
+      }
+    },
     "tuchnyak/globe": {
       "name": "globo",
       "description": "Una Tierra de 8 bits con día y noche en vivo, luces de ciudades, nubes y estrellas. Eventos al azar: aurora, asteroides, ovni, cohete, ISS, una paloma de la paz y Ded Moroz en Año Nuevo.",
       "source": {
         "name": "globe",
         "description": "An 8-bit Earth with live day and night, city lights, clouds and stars. Random events: aurora, asteroids, UFO, rocket, ISS, a dove of peace, and Ded Moroz at New Year."
+      }
+    },
+    "tuchnyak/pixel-books": {
+      "name": "libros pixel",
+      "description": "Una estantería de 8 bits que abre Yandex Books: un libro abierto en 1x1 y, más grande, estanterías con un libro amarillo",
+      "source": {
+        "name": "pixel books",
+        "description": "An 8-bit bookshelf that opens Yandex Books: an open book at 1x1, bookshelves with one yellow book when bigger"
+      }
+    },
+    "tuchnyak/pixel-pin": {
+      "name": "pin pixel",
+      "description": "Un pin de mapa de 8 bits que abre Yandex Maps: el pin rojo en 1x1 y, más grande, el pin sobre un mapa nocturno en píxeles",
+      "source": {
+        "name": "pixel pin",
+        "description": "An 8-bit map pin that opens Yandex Maps: the red pin at 1x1, the pin on a pixel night map when bigger"
+      }
+    },
+    "tuchnyak/pixel-taxi": {
+      "name": "taxi pixel",
+      "description": "Un taxi de 8 bits que abre Yandex Go: un letrero de techo en 1x1 y, más grande, un taxi en una calle que sigue la hora del día",
+      "source": {
+        "name": "pixel taxi",
+        "description": "An 8-bit taxi that opens Yandex Go: a roof light at 1x1, a taxi on a city street that follows the time of day when bigger"
+      }
+    },
+    "tuchnyak/pixel-vinyl": {
+      "name": "vinilo pixel",
+      "description": "Un tocadiscos de 8 bits para Yandex Music: un vinilo que gira mientras suena y, más grande, la pista, un ecualizador y controles",
+      "source": {
+        "name": "pixel vinyl",
+        "description": "An 8-bit record player for Yandex Music: a vinyl that spins while it plays, with the track, an equalizer and controls when bigger"
       }
     },
     "tuchnyak/yerevan-air-quality": {
@@ -4354,6 +4426,14 @@
       "source": {
         "name": "muslim-panel",
         "description": "Prayer times under the clock; Fortification (Hisnul Muslim), the Qur'an and a daily hadith beside them, in parchment, ink and maroon"
+      }
+    },
+    "tuchnyak/pixel-dialer": {
+      "name": "marcador pixel",
+      "description": "Un marcador de 8 bits: un contacto fijado con botones de llamar y SMS, las apps de contactos y teléfono a un toque, un teclado y guardar un número nuevo como contacto",
+      "source": {
+        "name": "pixel dialer",
+        "description": "An 8-bit dialer: a pinned contact with call and SMS buttons, the contacts and dialer apps a tap away, a keypad, and saving a new number as a contact"
       }
     },
     "virrann/daily-learning": {

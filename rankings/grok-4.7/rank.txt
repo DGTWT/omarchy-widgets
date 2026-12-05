@@ -86,7 +86,7 @@ ronyalves083/todoist  # 1721
 nicomaure/speedtest  # 1721
 tuchnyak/globe  # 1721
 simple-rail/cronometro  # 1719
-rystedtcreative/ipod  # 1719
+rystedtcreative/click-wheel  # 1719
 zenodefault/offline-quran  # 1715
 simonschubert/bundesliga  # 1711
 madness807/libre-summary  # 1711

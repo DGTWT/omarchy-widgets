@@ -760,6 +760,14 @@
         "description": "YouTube volleyball full matches (NCAA, FIVB, VNL, beach). Cycles thumbnails about once a minute; tap opens the video"
       }
     },
+    "futtawuh/dns-invaders": {
+      "name": "dns invaders",
+      "description": "把 Pi-hole 变成像素射击游戏：每个被拦截的查询化作入侵者落下，反复被拦截的域名召唤首领，全屏可玩街机对战。Pi-hole v6",
+      "source": {
+        "name": "dns invaders",
+        "description": "Your Pi-hole as a pixel shooter: every blocked query comes down as an invader, a domain blocked again and again calls a boss, and full screen you play arcade matches. Pi-hole v6"
+      }
+    },
     "futtawuh/pihole": {
       "name": "pihole",
       "description": "Pi-hole v6 监控：今日拦截数与查询数、拦截比例、客户端、系统状态、热门域名，可暂停拦截、查看更新、打开管理面板及重启",
@@ -1238,6 +1246,22 @@
       "source": {
         "name": "spacex",
         "description": "Upcoming SpaceX launches, booster landings, dockings and splashdowns, with the webcast when one is on."
+      }
+    },
+    "jenekf/shift-calendar": {
+      "name": "排班日历",
+      "description": "显示循环工作班次的月历：设置周期，标记上班日和班次时间",
+      "source": {
+        "name": "shift calendar",
+        "description": "A month calendar of repeating work shifts: set the cycle, mark the working days and the shift's hours"
+      }
+    },
+    "jenekf/to-do-list": {
+      "name": "待办清单",
+      "description": "待办清单：直接在小组件上输入任务，勾选已完成的，删除其余的",
+      "source": {
+        "name": "to-do list",
+        "description": "A to-do list: type tasks straight on the tile, check off what's done and remove the rest"
       }
     },
     "jenskock/minimal-server-stats": {
@@ -1912,6 +1936,14 @@
         "description": "Live weather drawn as intricate ASCII art that follows the latitude: alpine lakes, deserts, tropics, arctic nights, skylines and forests. Tap the tile for settings, forecasts and a few secrets."
       }
     },
+    "qqq1ew/asf-control": {
+      "name": "ASF Control",
+      "description": "非官方 ArchiSteamFarm 控制器：机器人、挂卡、Steam 令牌码、游戏、物品和网页界面",
+      "source": {
+        "name": "ASF Control",
+        "description": "Unofficial ArchiSteamFarm controller: bots, farming, Steam Guard codes, games, items and the web interface"
+      }
+    },
     "qqq1ew/omagram": {
       "name": "OmaGram Widget",
       "description": "使用你自己 API 密钥的非官方 Telegram 客户端：文件夹、聊天、频道动态、媒体、表情回应、代理、扫码登录",
@@ -2152,12 +2184,12 @@
         "description": "LCARS moon phase and a heliocentric orrery of the solar system, computed from the clock."
       }
     },
-    "rystedtcreative/ipod": {
-      "name": "ipod",
-      "description": "以 iPod 呈现正在播放的内容：屏幕显示专辑封面，点按转盘可切歌、播放和暂停，转动可调节音量。机身颜色取自专辑封面",
+    "rystedtcreative/click-wheel": {
+      "name": "click wheel",
+      "description": "正在播放的内容，显示在口袋播放器上：点击转盘控制播放和音量，MENU 打开音乐应用、播放历史、控制、扬声器和设置，外壳随专辑封面变色",
       "source": {
-        "name": "ipod",
-        "description": "What's playing, as an iPod: album art on the screen, a click wheel that skips, plays and pauses, and turns to set the volume. The body takes its color from the album art"
+        "name": "click wheel",
+        "description": "What's playing, on a pocket player: a click wheel for playback and volume, MENU for music apps, listening history, controls, speakers and settings, and a shell that takes the album art's color"
       }
     },
     "sadrec/moscow-air-alert": {
@@ -2960,12 +2992,52 @@
         "description": "Phone storage split into Android and Linux, with what is free, as pixel-art bars or rings that fit the tile's shape"
       }
     },
+    "tuchnyak/folder": {
+      "name": "文件夹",
+      "description": "8 位风格应用文件夹：带应用图标的像素文件夹；点按打开网格，可启动、重命名、排序和编辑；[+] 新建文件夹",
+      "source": {
+        "name": "folder",
+        "description": "An 8-bit app folder: a pixel folder with its apps' icons; tap opens a grid to launch, rename, sort and edit them; [+] adds another folder"
+      }
+    },
     "tuchnyak/globe": {
       "name": "地球",
       "description": "一个 8-bit 地球，带实时昼夜、城市灯光、云层和星空。随机事件：极光、小行星、UFO、火箭、国际空间站、和平鸽，以及新年时的严寒老人。",
       "source": {
         "name": "globe",
         "description": "An 8-bit Earth with live day and night, city lights, clouds and stars. Random events: aurora, asteroids, UFO, rocket, ISS, a dove of peace, and Ded Moroz at New Year."
+      }
+    },
+    "tuchnyak/pixel-books": {
+      "name": "像素书架",
+      "description": "打开 Yandex Books 的 8 位书架：1x1 时是一本打开的书，更大时是放着一本黄色书的书架",
+      "source": {
+        "name": "pixel books",
+        "description": "An 8-bit bookshelf that opens Yandex Books: an open book at 1x1, bookshelves with one yellow book when bigger"
+      }
+    },
+    "tuchnyak/pixel-pin": {
+      "name": "像素图钉",
+      "description": "打开 Yandex Maps 的 8 位地图图钉：1x1 时是红色图钉，更大时图钉落在像素夜景地图上",
+      "source": {
+        "name": "pixel pin",
+        "description": "An 8-bit map pin that opens Yandex Maps: the red pin at 1x1, the pin on a pixel night map when bigger"
+      }
+    },
+    "tuchnyak/pixel-taxi": {
+      "name": "像素出租车",
+      "description": "打开 Yandex Go 的 8 位出租车：1x1 时是车顶灯，更大时是随时间变化的城市街道上的出租车",
+      "source": {
+        "name": "pixel taxi",
+        "description": "An 8-bit taxi that opens Yandex Go: a roof light at 1x1, a taxi on a city street that follows the time of day when bigger"
+      }
+    },
+    "tuchnyak/pixel-vinyl": {
+      "name": "像素黑胶",
+      "description": "Yandex Music 的 8 位唱机：播放时唱片旋转，更大时显示曲目、均衡器和控制按钮",
+      "source": {
+        "name": "pixel vinyl",
+        "description": "An 8-bit record player for Yandex Music: a vinyl that spins while it plays, with the track, an equalizer and controls when bigger"
       }
     },
     "tuchnyak/yerevan-air-quality": {
@@ -4354,6 +4426,14 @@
       "source": {
         "name": "muslim-panel",
         "description": "Prayer times under the clock; Fortification (Hisnul Muslim), the Qur'an and a daily hadith beside them, in parchment, ink and maroon"
+      }
+    },
+    "tuchnyak/pixel-dialer": {
+      "name": "像素拨号",
+      "description": "8 位风格拨号器：置顶联系人带通话和短信按钮，一点即开通讯录和电话应用，带键盘，可把新号码存为联系人",
+      "source": {
+        "name": "pixel dialer",
+        "description": "An 8-bit dialer: a pinned contact with call and SMS buttons, the contacts and dialer apps a tap away, a keypad, and saving a new number as a contact"
       }
     },
     "virrann/daily-learning": {
