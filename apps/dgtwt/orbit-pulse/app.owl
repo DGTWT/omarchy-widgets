@@ -632,7 +632,7 @@ if __name__ == "__main__":
         let impactFlash = mode == "crash" ? pow(max(0, 1 - impactAge / 0.37), 3) : 0
         let activeTint = mode == "crash" ? paletteWall : paletteShip
         let previewCells = demoParts.map(p => merge(p, {
-          radius: 0.23 + p.depth + sin(clock * 1.7) * 0.025, spark: false, outline: false
+          radius: (0.23 + p.depth) * 1.07 + sin(clock * 1.7) * 0.025, spark: false, outline: false
         }))
         let shipRadius = scaleRadius * trackRadius * facetInset / cos(bearing % facetAngle - facetAngle / 2)
         let shipX = cx + cos(bearing) * shipRadius
@@ -787,6 +787,9 @@ if __name__ == "__main__":
           let textX = menuInset + 12
           let musicY = menuHeight * (len(visibleDifficulties) >= 4 ? 0.735 : 0.72)
           let held = first(fingers)
+          let steeringY = gameHeight - (sideways ? 0 : (screenInset ?? 0)) - 22
+          rect(0, steeringY - 18, gameWidth, gameHeight - steeringY + 18,
+               fill: linear(0, steeringY - 18, 0, steeringY + 18, [transparent, alpha(tintBase, 0.82), tintBase]))
           rect(0, 0, menuWidth + 32, gameHeight,
                fill: linear(0, 0, menuWidth + 32, 0, [mix(tintBase, ink, 0.82), mix(tintBase, ink, 0.60), transparent]))
           text("ORBIT PULSE", menuInset, menuHeight * 0.105, size: mainSize, color: bright, bold: true, letterSpacing: 1.8)
@@ -810,8 +813,7 @@ if __name__ == "__main__":
           text("Play music in an OmaLauncher Linux app.", menuInset, musicY + textSize * 1.55, size: textSize, color: bright)
           text("Android music can’t be heard by the game.", menuInset, musicY + textSize * 2.85, size: textSize, color: bright)
           text("Without audio, it uses its own beat.", menuInset, musicY + textSize * 4.15, size: textSize, color: bright)
-          text("Hold left or right to steer.", (gameWidth + menuWidth) / 2,
-               gameHeight - (sideways ? 0 : (screenInset ?? 0)) - 22,
+          text("Hold left or right to steer.", (gameWidth + menuWidth) / 2, steeringY,
                size: clamp((gameWidth - menuWidth) / 35, 9, 13), align: center, color: bright)
         } else if mode != "run" {
           let textY = max(31, gameHeight * 0.17)
