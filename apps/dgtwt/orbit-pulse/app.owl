@@ -2,7 +2,7 @@ app "Orbit Pulse" {
   meta {
     owl: 23
     description: "Dodge to the beat of your own music. Slip through rotating walls and grab sparks to charge your shield. The arena pulses to music played in OmaLauncher Linux apps."
-    version: "3.3.0"
+    version: "3.3.1"
     license: "MIT"
     category: "games"
   }
@@ -409,7 +409,7 @@ if __name__ == "__main__":
      solidBackground: true, wallColors: [#ee3842, #1478ed, #eab20b, #14a452, #ef6d23],
      palettes: kidPalettes},
     {name: "Rave", ink: #020107, bright: #f8f2ff, gold: #eaff62, glow: true,
-     laserWalls: true, palettes: ravePalettes},
+     laserWalls: true, backgroundDarken: 0.2775, palettes: ravePalettes},
     {name: "Neo", ink: #010803, bright: #c4ffc1, gold: #9fffb6, glow: true,
      monochrome: true, scanlines: true, palettes: neoPalettes},
     {name: "Heaven", ink: #000000, bright: #ffffff, gold: #bcbcbc, glow: false,
@@ -748,7 +748,10 @@ if __name__ == "__main__":
         if appearance.solidBackground {
           rect(0, 0, gameWidth, gameHeight, fill: tintBase)
         } else {
-          rect(0, 0, gameWidth, gameHeight, fill: radial(cx, cy, screenRadius, [mix(tintField, paletteGrid, 0.12 + beat * 0.13), tintBase, mix(tintBase, ink, 0.48)]))
+          let backdrop = [mix(tintField, paletteGrid, 0.12 + beat * 0.13), tintBase, mix(tintBase, ink, 0.48)]
+          let backdropColors = appearance.backgroundDarken == null ? backdrop
+            : backdrop.map(color => mix(color, black, appearance.backgroundDarken))
+          rect(0, 0, gameWidth, gameHeight, fill: radial(cx, cy, screenRadius, backdropColors))
         }
         // Tilt and roll around the fixed arena center, with menus drawn in screen coordinates.
         rotate(pitchAxis, cx, cy) {
@@ -808,9 +811,9 @@ if __name__ == "__main__":
                     : wallColors[abs(round(c.angle / facetAngle)) % len(wallColors)])
                   if appearance.laserWalls {
                     path(outside + inside, closed: true, fill: mix(tintBase, wallColor, 0.26))
-                    path(outside, stroke: alpha(wallColor, 0.12 + beat * 0.11), width: 14 + beat * 5, cap: butt)
-                    path(outside, stroke: alpha(wallColor, 0.38 + beat * 0.22), width: 6 + beat * 2, cap: butt)
-                    path(outside, stroke: mix(wallColor, paletteEdge, 0.72), width: 1.5 + beat * 0.55, cap: butt)
+                    path(inside, stroke: alpha(wallColor, 0.12 + beat * 0.11), width: 14 + beat * 5, cap: butt)
+                    path(inside, stroke: alpha(wallColor, 0.38 + beat * 0.22), width: 6 + beat * 2, cap: butt)
+                    path(inside, stroke: mix(wallColor, paletteEdge, 0.72), width: 1.5 + beat * 0.55, cap: butt)
                   } else {
                     if appearance.glow {
                       path(outside, stroke: alpha(wallColor, 0.17 + beat * 0.12), width: max(5, thickness * 0.95), cap: butt)
