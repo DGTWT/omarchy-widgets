@@ -2,7 +2,7 @@ face "agent deck" {
   meta {
     owl: 26
     description: "A home-screen hub for managing AI agents and processes, with shortcuts to recent AI apps."
-    version: "1.0.1"
+    version: "1.0.2"
     license: "MIT"
     category: "dev"
   }
@@ -101,7 +101,7 @@ face "agent deck" {
       radius: 16
       border: 1
       borderColor: border
-      background: alpha(background, 0.72)
+      background: alpha(background, 0.92)
       frost: tileFrost
       Column {
         gap: 8
@@ -170,7 +170,7 @@ face "agent deck" {
         radius: 16
         border: 1
         borderColor: border
-        background: alpha(background, 0.72)
+        background: alpha(background, 0.92)
         frost: tileFrost
         Column {
           gap: 8
@@ -258,7 +258,7 @@ face "agent deck" {
       radius: 16
       border: 1
       borderColor: border
-      background: alpha(background, 0.72)
+      background: alpha(background, 0.92)
       frost: tileFrost
       Column {
         gap: 8
@@ -316,7 +316,7 @@ face "agent deck" {
         radius: 16
         border: 1
         borderColor: border
-        background: alpha(background, 0.72)
+        background: alpha(background, 0.92)
         frost: tileFrost
         Column {
           gap: 8
@@ -349,7 +349,7 @@ face "agent deck" {
       radius: 16
       border: 1
       borderColor: border
-      background: alpha(background, 0.72)
+      background: alpha(background, 0.92)
       frost: tileFrost
       Column {
         gap: 8
