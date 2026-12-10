@@ -10,7 +10,7 @@ face "battle manga missions" {
   meta {
     owl: 23
     description: "Your coding agents' conversations as missions: search them, resume one in its terminal or send a new one"
-    version: "1.1"
+    version: "1.2"
   }
 
   requires { pacman: ["tmux"] }
@@ -740,7 +740,7 @@ face "battle manga missions" {
         if !wide && len(squad) > 0 {
           Missions { pad: [m, 2, m, 8] }
         }
-        if !wide || len(squad) == 0 {
+        if wide || len(squad) == 0 {
           Spacer { weight: 1 }
         }
         Spacer { height: screenInset + 4 }
