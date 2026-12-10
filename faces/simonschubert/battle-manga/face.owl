@@ -7,7 +7,7 @@ face "battle manga" {
   meta {
     owl: 23
     description: "A battle manga page: the time on speed lines, your battery as a power level, the newest notification as an impact frame and your next event as the next battle"
-    version: "1.3"
+    version: "1.4"
     license: "MIT"
     category: "fun"
   }
@@ -617,13 +617,14 @@ face "battle manga" {
             weight: 1
           }
           // No battles: the default agent's button, a new conversation with it straight away, in a tmux session the
-          // missions page knows as its own (so a tap there goes back into it), or a plain terminal without tmux.
+          // missions page knows as its own (so a tap there goes back into it), or a plain terminal without tmux. tmux's
+          // status bar is turned off, so the agent has the whole terminal.
           if senseiOn {
             Box {
               size: 48
               background: foreground
               align: center
-              onTap: terminal("if command -v tmux >/dev/null; then exec tmux new-session -s battle-manga-new-$$ " + sh(sensei.bin) + "; else exec " + sh(sensei.bin) + "; fi", sensei.name)
+              onTap: terminal("if command -v tmux >/dev/null; then exec tmux new-session -s battle-manga-new-$$ " + sh(sensei.bin) + " ';' set status off; else exec " + sh(sensei.bin) + "; fi", sensei.name)
               Image { src: sensei.icon; size: 32 }
             }
           }

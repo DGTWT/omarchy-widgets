@@ -10,7 +10,7 @@ face "battle manga missions" {
   meta {
     owl: 23
     description: "Your coding agents' conversations as missions: search them, resume one in its terminal or send a new one"
-    version: "1.3"
+    version: "1.4"
   }
 
   requires { pacman: ["tmux"] }
@@ -555,9 +555,10 @@ face "battle manga missions" {
   // question to you while it waits) and a foot with its agent, a microphone and "voice" for one held on the voice
   // screen, its project, how many turns and how long ago. A running one says whether it's in battle or your move.
   // A tap takes you into its terminal: a tmux session named after it, attached again while it runs, started with the
-  // conversation resumed in its folder when it doesn't. One running in a terminal this page didn't open is left to
-  // that terminal. A tap on one held on the voice screen goes back to the voice screen, which offers its agent's last
-  // conversation to resume; it can't be handed an older one.
+  // conversation resumed in its folder when it doesn't, with tmux's status bar off so the agent has the whole
+  // terminal. One running in a terminal this page didn't open is left to that terminal. A tap on one held on the
+  // voice screen goes back to the voice screen, which offers its agent's last conversation to resume; it can't be
+  // handed an older one.
   // TODO (next update): resume the tapped voice conversation itself, once the launcher's omarchy-voice takes an agent
   // and a session id, without raising this face's owl level.
   // A long press offers to delete it, unless it's running: Claude Code's transcript, Grok's session folder, or
@@ -567,7 +568,7 @@ face "battle manga missions" {
       fill: width
       border: c.live != null ? 3 : 2
       borderColor: c.live != null ? foreground : alpha(foreground, 0.55)
-      onTap: { if c.voice { app("omarchy-voice") } else if c.live != null && !c.ours { held = c.id } else { terminal("tmux new-session -A -s " + sh(c.tmux) + " -c " + sh(c.cwd == "" ? "." : c.cwd) + " " + sh((c.agent == "grok" ? "grok -r " : c.agent == "agy" ? "agy -r " : "claude --resume ") + sh(c.id)), c.title == "" ? c.agent : c.title) } }
+      onTap: { if c.voice { app("omarchy-voice") } else if c.live != null && !c.ours { held = c.id } else { terminal("tmux new-session -A -s " + sh(c.tmux) + " -c " + sh(c.cwd == "" ? "." : c.cwd) + " " + sh((c.agent == "grok" ? "grok -r " : c.agent == "agy" ? "agy -r " : "claude --resume ") + sh(c.id)) + " ';' set status off", c.title == "" ? c.agent : c.title) } }
       onLongPress: held = c.id
       let fighting = c.live != null && c.live.status != "idle"
       let waiting = c.live != null && c.live.status == "idle"
