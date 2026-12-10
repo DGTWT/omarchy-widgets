@@ -1,0 +1,278 @@
+face "shonen training" {
+  // The shonen face's third page: your recent apps as a grid of manga panels, newest first, Android and Linux apps,
+  // owl apps and shortcuts, as the strip above the prompt bar has them; a tap opens one. Under them, what's playing
+  // on the phone as the battle theme: its cover, title and artist, how far in, and play, pause and skip.
+
+  meta {
+    owl: 23
+    description: "Your recent apps as manga panels, and what's playing as the battle theme"
+    version: "1.0"
+  }
+
+  strings {
+    en {
+      recent: "recent"; none: "Nothing opened yet. The apps you open show up here."
+      theme: "battle theme"; silence: "silence…"; startMusic: "Play music in any app and it becomes your battle theme."
+      allow: "allow access"; tapAllow: "Tap to let the page see what's playing."
+    }
+  }
+
+  background: background
+  padding: 0
+  edge: true
+
+  source rec = android.recent
+  source player = android.media
+
+  let dela = "https://raw.githubusercontent.com/google/fonts/main/ofl/delagothicone/DelaGothicOne-Regular.ttf"
+
+  let W = tileWidth ?? 412
+  let H = tileHeight ?? 900
+  let m = 12
+  let headH = screenTop + 88
+  let hcx = W * 0.5
+  let hcy = screenTop + 38
+  let rays = range(90).map(i => [rad(i * 4 + hash(i, 15) * 3), 1 + hash(i, 16) * 0.6, rad(0.15 + hash(i, 17) * 0.6)])
+
+  // The title and the rule under it share one tilt; the first row of panels follows the rule 10 dp below it, its
+  // tops inset by slope * (W - m - x) at x across the page, and the row is taller by the most of that, lift.
+  let drop = W * tan(rad(3))
+  let slope = drop / W
+  let gridTop = headH - 3 - slope * (W - m) + 10
+  let lift = round(slope * (W - 2 * m))
+
+  // One of each name, the newest: an app and its shortcuts or web app often share one.
+  let apps = (rec ?? []).filter(a => (rec ?? []).find(b => b.name == a.name).key == a.key)
+  let cols = W >= 600 ? 6 : 4
+  let cw = (W - 2 * m - 10 * (cols - 1)) / cols
+  // The battle theme is a strip at the foot: its label, then the cover with the words, gauge and buttons beside it.
+  let artD = 124
+  let themeH = 12 + 16 + 10 + artD + 14
+  // As many rows of panels as fit between the rule and the battle theme, stretched to fill it, so nothing scrolls
+  // and a swipe up still opens the drawer.
+  let gridRoom = H - gridTop - screenInset - 8 - 10 - themeH - lift
+  let rows = max(1, floor((gridRoom + 10) / (92 + 10)))
+  let smallH = floor((gridRoom + 10) / rows) - 10
+  let shown = apps.take(rows * cols)
+  let gridH = len(shown) == 0 ? 60 : ceil(len(shown) / cols) * (smallH + 10) - 10 + lift
+
+  let playing = player != null && player.title != null
+  let allowed = player == null || player.available != false
+  let dur = num(player.duration, 0)
+  let pos = dur > 0 ? clamp(num(player.position, 0), 0, dur) : num(player.position, 0)
+
+  component Frame(e, fillColor = background, line = foreground, thick = 3) {
+    Canvas {
+      fill: true
+      let b = thick / 2
+      path([[e[0] + b, e[1] + b], [width - e[2] - b, e[3] + b], [width - e[4] - b, height - e[5] - b], [e[6] + b, height - e[7] - b]], closed: true, fill: fillColor, stroke: line, width: thick)
+    }
+  }
+
+  // A sound effect, set at an angle.
+  component Sfx(word, size, tint, turn) {
+    Canvas {
+      width: size * len(word) * 0.95 + 8
+      height: size * 1.5
+      rotate(turn, width / 2, height / 2) {
+        text(word, width / 2 + 2, height / 2 + 2, size: size, font: dela, color: background, align: center)
+        text(word, width / 2, height / 2, size: size, font: dela, color: tint, align: center)
+      }
+    }
+  }
+
+  component Label(t, tint = muted) {
+    Text { text: upper(t); font: mono; fontSize: 10; letterSpacing: 2; color: tint; maxLines: 1 }
+  }
+
+  component Time(s) {
+    Text { text: "${floor(s / 60)}:${pad(floor(s % 60), 2, "0")}"; font: mono; fontSize: 10; color: muted; maxLines: 1 }
+  }
+
+  component Heading() {
+    Box {
+      height: headH
+      fill: width
+      clip: true
+      Canvas {
+        fill: true
+        for r in rays {
+          path([
+            [hcx + cos(r[0]) * W * 0.44 * r[1], hcy + sin(r[0]) * 36 * r[1]],
+            [hcx + cos(r[0] - r[2]) * W, hcy + sin(r[0] - r[2]) * W],
+            [hcx + cos(r[0] + r[2]) * W, hcy + sin(r[0] + r[2]) * W]
+          ], closed: true, fill: alpha(foreground, 0.5))
+        }
+        rotate(-3, hcx, hcy) {
+          text(upper(str.recent), hcx + 3, hcy + 3, size: min(W * 0.11, 46), font: dela, color: red, align: center)
+          text(upper(str.recent), hcx, hcy, size: min(W * 0.11, 46), font: dela, color: foreground, align: center)
+        }
+        path([[0, height - 3], [width, height - 3 - drop], [width, height], [0, height]], closed: true, fill: background)
+        line(0, height - 3, width, height - 3 - drop, stroke: foreground, width: 3)
+      }
+    }
+  }
+
+  // One app: its icon and name in a panel. The first row's tops follow the rule; their icons stay in one line.
+  component Small(a, i) {
+    Box {
+      let first = i < cols
+      let x0 = m + i % cols * (cw + 10)
+      height: smallH + (i < cols ? lift : 0)
+      fill: width
+      onTap: open(a.key)
+      Frame { e: first ? [0, slope * (W - m - x0), 0, slope * (W - m - x0 - cw), 0, 0, 0, 0] : [0, 0, 0, 0, 0, 0, 0, 0]; thick: 2 }
+      Column {
+        fill: true
+        gap: 6
+        align: center
+        justify: center
+        padding: [4, first ? lift + 4 : 8, 4, 8]
+        Image { src: a.icon; size: 52 }
+        Text { text: a.name; font: mono; fontSize: 10; align: center; fill: width; maxLines: 1 }
+      }
+    }
+  }
+
+  // The player's buttons, drawn in ink: previous, play or pause, next.
+  component Control(kind) {
+    Box {
+      weight: kind == "toggle" ? 1.4 : 1
+      height: 38
+      onTap: media(kind)
+      Frame { e: [0, 0, 0, 0, 0, 0, 0, 0]; fillColor: kind == "toggle" ? foreground : background; thick: 2 }
+      Canvas {
+        fill: true
+        let cx = width / 2
+        let cy = height / 2
+        let d = 24
+        let ink = kind == "toggle" ? background : foreground
+        if kind == "toggle" {
+          if player.playing == true {
+            rect(cx - d * 0.24, cy - d * 0.3, d * 0.18, d * 0.6, fill: ink)
+            rect(cx + d * 0.06, cy - d * 0.3, d * 0.18, d * 0.6, fill: ink)
+          } else {
+            path([[cx - d * 0.2, cy - d * 0.32], [cx + d * 0.32, cy], [cx - d * 0.2, cy + d * 0.32]], closed: true, fill: ink)
+          }
+        } else {
+          let dir = kind == "next" ? 1 : -1
+          path([[cx - d * 0.22 * dir, cy - d * 0.26], [cx + d * 0.12 * dir, cy], [cx - d * 0.22 * dir, cy + d * 0.26]], closed: true, fill: ink)
+          rect(dir > 0 ? cx + d * 0.12 : cx - d * 0.22, cy - d * 0.26, d * 0.1, d * 0.52, fill: ink)
+        }
+      }
+    }
+  }
+
+  // What's playing as the battle theme. A tap on the cover or the words opens the player.
+  component Theme() {
+    Box {
+      fill: true
+      Frame { e: [0, 0, 0, 0, 0, 0, 0, 0] }
+      Column {
+        fill: true
+        gap: 10
+        padding: [14, 12, 14, 14]
+        Row {
+          height: 16
+          align: center
+          Label { t: playing && player.app != null ? "${str.theme} · ${player.app}" : str.theme; weight: 1 }
+          Sfx { word: !playing ? "シーン…" : player.playing == true ? "ジャーン!" : "…"; size: 20; tint: playing ? yellow : muted; turn: -6; offset: [4, -2] }
+        }
+        Row {
+          gap: 14
+          align: top
+          Box {
+            size: artD
+            border: 3
+            borderColor: foreground
+            clip: true
+            align: center
+            rotation: -2
+            onTap: { if !allowed || playing { media("open") } }
+            if playing && player.art != null {
+              Image { src: player.art; fit: cover; fill: true }
+            } else {
+              // An eighth note drawn in ink, its box's middle on the cover's; the glyph's line spacing set it off.
+              Canvas {
+                fill: true
+                let d = width
+                let cx = width / 2
+                let cy = height / 2
+                if allowed {
+                  circle(cx - d * 0.07, cy + d * 0.12, d * 0.11, fill: muted)
+                  rect(cx + d * 0.02, cy - d * 0.23, d * 0.045, d * 0.35, fill: muted)
+                  path([[cx + d * 0.02, cy - d * 0.23], [cx + d * 0.2, cy - d * 0.1], [cx + d * 0.17, cy - d * 0.04], [cx + d * 0.065, cy - d * 0.12]], closed: true, fill: muted)
+                } else {
+                  text("!?", cx, cy, size: d * 0.4, font: dela, color: red, align: center)
+                }
+              }
+            }
+          }
+          Column {
+            weight: 1
+            height: artD
+            gap: 4
+            Column {
+              gap: 2
+              onTap: { if !allowed || playing { media("open") } }
+              Text { text: upper(!allowed ? str.allow : playing ? player.title : str.silence); font: dela; fontSize: 16; maxLines: 2 }
+              Text {
+                text: !allowed ? str.tapAllow : playing ? [player.artist, player.album].filter(x => x != null).join(" · ") : str.startMusic
+                font: mono
+                fontSize: 11
+                color: playing ? foreground : muted
+                maxLines: playing ? 1 : 3
+              }
+            }
+            Spacer { weight: 1 }
+            if playing {
+              // How far in, as a gauge of cells like the power level's.
+              Row {
+                gap: 8
+                align: center
+                Time { s: pos }
+                Canvas {
+                  height: 10
+                  weight: 1
+                  rect(0, 0, width, height, stroke: foreground, width: 1.5)
+                  for i in range(dur > 0 ? floor((width - 4) * pos / dur / 5) : 0) { rect(2 + i * 5, 2, 3, height - 4, fill: player.playing == true ? yellow : foreground) }
+                }
+                Time { s: dur }
+              }
+              Row {
+                gap: 8
+                Control { kind: "previous" }
+                Control { kind: "toggle" }
+                Control { kind: "next" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  // The heading under the rest, which starts above its foot so the first row can follow its tilt.
+  Box {
+    fill: true
+    Column { fill: true; gap: 0; Heading {} }
+    Column {
+      fill: true
+      gap: 10
+      padding: [m, gridTop, m, screenInset + 8]
+      if len(shown) == 0 {
+        Text { text: str.none; font: mono; fontSize: 13; color: muted; height: gridH; padding: [8, lift + 12] }
+      } else {
+        Grid {
+          columns: cols
+          gap: 10
+          for a, i in shown key a.key {
+            Small { a: a; i: i }
+          }
+        }
+      }
+      Spacer { weight: 1 }
+      Box { height: themeH; fill: width; Theme {} }
+    }
+  }
+}
