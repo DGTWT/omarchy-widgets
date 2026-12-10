@@ -10,7 +10,7 @@ face "battle manga missions" {
   meta {
     owl: 23
     description: "Your coding agents' conversations as missions: search them, resume one in its terminal or send a new one"
-    version: "1.0"
+    version: "1.1"
   }
 
   requires { pacman: ["tmux"] }
@@ -319,7 +319,7 @@ face "battle manga missions" {
   let drop = HW * tan(rad(turn))
   let orderSlant = drop * (HW - 2 * m) / HW
   let headH = wide ? max(screenTop + 100, H - screenInset - 135 - orderSlant + drop * (HW - m) / HW) : screenTop + 128
-  let hcx = HW * 0.5
+  let hcx = wide ? (screenLeft + HW) * 0.5 : HW * 0.5
   let hcy = wide ? screenTop + (headH - screenTop - drop) * 0.45 : screenTop + 50
   let orderTop = headH - 3 - drop * (HW - m) / HW + 10
   let rays = range(90).map(i => [rad(i * 4 + hash(i, 5) * 3), 1 + hash(i, 6) * 0.6, rad(0.15 + hash(i, 7) * 0.6)])

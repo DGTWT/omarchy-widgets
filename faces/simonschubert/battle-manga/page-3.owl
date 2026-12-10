@@ -6,7 +6,7 @@ face "battle manga training" {
   meta {
     owl: 23
     description: "Your recent apps as manga panels, and what's playing as the battle theme"
-    version: "1.0"
+    version: "1.1"
   }
 
   strings {
@@ -103,7 +103,7 @@ face "battle manga training" {
   let themeH = 12 + 16 + 10 + artD + 14
   // Sideways the heading takes what the battle theme leaves of the left side.
   let headH = wide ? max(screenTop + 88, H - screenInset - 8 - themeH) : screenTop + 88
-  let hcx = HW * 0.5
+  let hcx = wide ? (screenLeft + HW) * 0.5 : HW * 0.5
   let rays = range(90).map(i => [rad(i * 4 + hash(i, 15) * 3), 1 + hash(i, 16) * 0.6, rad(0.15 + hash(i, 17) * 0.6)])
 
   // The title and the rule under it share one tilt; the first row of panels follows the rule 10 dp below it, its
