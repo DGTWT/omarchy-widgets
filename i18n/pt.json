@@ -5028,6 +5028,14 @@
         "description": "An 8-bit landscape that follows the day and the weather, with the battery as hearts, notifications as coins and your apps as an inventory"
       }
     },
+    "simonschubert/shonen": {
+      "name": "shonen",
+      "description": "Uma página de mangá de batalha: a hora sobre linhas de velocidade, sua bateria como nível de poder, a notificação mais recente como quadro de impacto e seu próximo evento como a próxima batalha",
+      "source": {
+        "name": "shonen",
+        "description": "A battle manga page: the time on speed lines, your battery as a power level, the newest notification as an impact frame and your next event as the next battle"
+      }
+    },
     "simonschubert/skywatcher": {
       "name": "skywatcher",
       "description": "Um gato olha para um céu que segue o dia: nascer do sol, sol da tarde, uma lua laranja ao entardecer e uma noite estrelada, com o clima, a bateria, o que está tocando e seus apps",

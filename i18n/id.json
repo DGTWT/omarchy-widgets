@@ -5028,6 +5028,14 @@
         "description": "An 8-bit landscape that follows the day and the weather, with the battery as hearts, notifications as coins and your apps as an inventory"
       }
     },
+    "simonschubert/shonen": {
+      "name": "shonen",
+      "description": "Halaman manga pertarungan: jam di atas garis kecepatan, baterai sebagai level kekuatan, notifikasi terbaru sebagai panel benturan, dan acara berikutnya sebagai pertarungan berikutnya",
+      "source": {
+        "name": "shonen",
+        "description": "A battle manga page: the time on speed lines, your battery as a power level, the newest notification as an impact frame and your next event as the next battle"
+      }
+    },
     "simonschubert/skywatcher": {
       "name": "skywatcher",
       "description": "Kucing menatap langit yang mengikuti hari: matahari terbit, siang, bulan jingga petang, dan malam berbintang, dengan cuaca, baterai, lagu yang diputar, dan aplikasimu",
