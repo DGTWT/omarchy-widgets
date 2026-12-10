@@ -4964,6 +4964,14 @@
         "description": "A fullscreen Christmas night: a tree hung with Tux and omarchy-logo baubles, twinkling lights, snow and a live countdown to christmas"
       }
     },
+    "simonschubert/battle-manga": {
+      "name": "热血战斗漫画",
+      "description": "一页热血战斗漫画：速度线上的时间、化作战斗力的电量、化作冲击画格的最新通知，以及作为下一场战斗的下一个日程",
+      "source": {
+        "name": "battle manga",
+        "description": "A battle manga page: the time on speed lines, your battery as a power level, the newest notification as an impact frame and your next event as the next battle"
+      }
+    },
     "simonschubert/bauhaus": {
       "name": "bauhaus",
       "description": "三页包豪斯海报：Linux、Claude Code 和 Grok 的会话与限额；通知、音乐和应用；手机电量、存储、网络和开关",
@@ -5026,14 +5034,6 @@
       "source": {
         "name": "pixel",
         "description": "An 8-bit landscape that follows the day and the weather, with the battery as hearts, notifications as coins and your apps as an inventory"
-      }
-    },
-    "simonschubert/shonen": {
-      "name": "shonen",
-      "description": "一页热血战斗漫画：速度线上的时间、化作战斗力的电量、化作冲击画格的最新通知，以及作为下一场战斗的下一个日程",
-      "source": {
-        "name": "shonen",
-        "description": "A battle manga page: the time on speed lines, your battery as a power level, the newest notification as an impact frame and your next event as the next battle"
       }
     },
     "simonschubert/skywatcher": {

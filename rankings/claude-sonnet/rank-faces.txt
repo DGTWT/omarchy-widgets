@@ -14,7 +14,7 @@ simonschubert/manga  # 1951
 agayev033/discover  # 1917
 thecloudranger/muslim-panel  # 1909
 zyanmd/nexus  # 1884
-simonschubert/shonen  # 1881
+simonschubert/battle-manga  # 1881
 schwartztps/meine-apps  # 1811
 hermes-os/tide  # 1809
 eduardorodaroca/dash  # 1796

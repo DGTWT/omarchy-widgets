@@ -4964,6 +4964,14 @@
         "description": "A fullscreen Christmas night: a tree hung with Tux and omarchy-logo baubles, twinkling lights, snow and a live countdown to christmas"
       }
     },
+    "simonschubert/battle-manga": {
+      "name": "battle-manga",
+      "description": "Eine Battle-Manga-Seite: die Uhrzeit auf Speedlines, dein Akku als Kampfkraft, die neueste Benachrichtigung als Einschlag-Panel und dein nächster Termin als nächster Kampf",
+      "source": {
+        "name": "battle manga",
+        "description": "A battle manga page: the time on speed lines, your battery as a power level, the newest notification as an impact frame and your next event as the next battle"
+      }
+    },
     "simonschubert/bauhaus": {
       "name": "bauhaus",
       "description": "Ein Bauhaus-Plakat auf drei Seiten: Linux-, Claude-Code- und Grok-Sitzungen und -Limits; Benachrichtigungen, Musik und Apps; Akku, Speicher, Netzwerk und Schalter des Handys",
@@ -5026,14 +5034,6 @@
       "source": {
         "name": "pixel",
         "description": "An 8-bit landscape that follows the day and the weather, with the battery as hearts, notifications as coins and your apps as an inventory"
-      }
-    },
-    "simonschubert/shonen": {
-      "name": "shonen",
-      "description": "Eine Battle-Manga-Seite: die Uhrzeit auf Speedlines, dein Akku als Kampfkraft, die neueste Benachrichtigung als Einschlag-Panel und dein nächster Termin als nächster Kampf",
-      "source": {
-        "name": "shonen",
-        "description": "A battle manga page: the time on speed lines, your battery as a power level, the newest notification as an impact frame and your next event as the next battle"
       }
     },
     "simonschubert/skywatcher": {
