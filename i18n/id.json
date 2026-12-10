@@ -4508,6 +4508,14 @@
     }
   },
   "faces": {
+    "agayev033/agent-deck": {
+      "name": "dek agen",
+      "description": "Pusat di layar utama untuk mengelola agen AI dan prosesnya, dengan pintasan ke aplikasi AI terbaru.",
+      "source": {
+        "name": "agent deck",
+        "description": "A home-screen hub for managing AI agents and processes, with shortcuts to recent AI apps."
+      }
+    },
     "agayev033/discover": {
       "name": "jelajahi",
       "description": "Dasbor harian dengan berita langsung, cuaca, pencarian web, serta pemantau sistem Linux dan agen coding",

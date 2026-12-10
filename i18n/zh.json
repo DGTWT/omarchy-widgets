@@ -4508,6 +4508,14 @@
     }
   },
   "faces": {
+    "agayev033/agent-deck": {
+      "name": "智能体面板",
+      "description": "在主屏幕上管理 AI 智能体及其进程的中心，附带最近使用的 AI 应用快捷方式。",
+      "source": {
+        "name": "agent deck",
+        "description": "A home-screen hub for managing AI agents and processes, with shortcuts to recent AI apps."
+      }
+    },
     "agayev033/discover": {
       "name": "发现",
       "description": "每日仪表盘：实时新闻、天气、网页搜索，以及 Linux 系统和编程代理监控",

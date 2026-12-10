@@ -4508,6 +4508,14 @@
     }
   },
   "faces": {
+    "agayev033/agent-deck": {
+      "name": "agent-deck",
+      "description": "Eine Startseite zum Verwalten von KI-Agenten und ihren Prozessen, mit Verknüpfungen zu zuletzt genutzten KI-Apps.",
+      "source": {
+        "name": "agent deck",
+        "description": "A home-screen hub for managing AI agents and processes, with shortcuts to recent AI apps."
+      }
+    },
     "agayev033/discover": {
       "name": "entdecken",
       "description": "Tages-Dashboard mit Live-Nachrichten, Wetter, Websuche und einer Übersicht über das Linux-System und Coding-Agents",

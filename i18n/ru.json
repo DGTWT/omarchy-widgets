@@ -4508,6 +4508,14 @@
     }
   },
   "faces": {
+    "agayev033/agent-deck": {
+      "name": "пульт агентов",
+      "description": "Главный экран для управления ИИ-агентами и их процессами, с ярлыками недавних ИИ-приложений.",
+      "source": {
+        "name": "agent deck",
+        "description": "A home-screen hub for managing AI agents and processes, with shortcuts to recent AI apps."
+      }
+    },
     "agayev033/discover": {
       "name": "обзор",
       "description": "Дневная панель с живой лентой новостей, погодой, веб-поиском и мониторингом системы Linux и агентов для программирования",

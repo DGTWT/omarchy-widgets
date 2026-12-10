@@ -4508,6 +4508,14 @@
     }
   },
   "faces": {
+    "agayev033/agent-deck": {
+      "name": "ajan paneli",
+      "description": "Yapay zekâ ajanlarını ve süreçlerini yönetmek için bir ana ekran merkezi; son kullanılan yapay zekâ uygulamalarına kısayollarla.",
+      "source": {
+        "name": "agent deck",
+        "description": "A home-screen hub for managing AI agents and processes, with shortcuts to recent AI apps."
+      }
+    },
     "agayev033/discover": {
       "name": "keşfet",
       "description": "Canlı haber akışı, hava durumu, web araması ve Linux sistemi ile kodlama ajanları izleyicisi içeren günlük pano",

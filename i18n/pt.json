@@ -4508,6 +4508,14 @@
     }
   },
   "faces": {
+    "agayev033/agent-deck": {
+      "name": "painel de agentes",
+      "description": "Um centro na tela inicial para gerenciar agentes de IA e seus processos, com atalhos para apps de IA recentes.",
+      "source": {
+        "name": "agent deck",
+        "description": "A home-screen hub for managing AI agents and processes, with shortcuts to recent AI apps."
+      }
+    },
     "agayev033/discover": {
       "name": "descobrir",
       "description": "Painel diário com notícias ao vivo, clima, pesquisa na web e um monitor do sistema Linux e dos agentes de programação",
