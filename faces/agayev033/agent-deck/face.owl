@@ -1,8 +1,8 @@
-face "ai hub" {
+face "agent deck" {
   meta {
     owl: 26
     description: "A home-screen hub for managing AI agents and processes, with shortcuts to recent AI apps."
-    version: "1.0"
+    version: "1.0.1"
     license: "MIT"
     category: "dev"
   }
@@ -13,7 +13,7 @@ face "ai hub" {
 
   source ag = android.agents
   source recent = android.recent
-  source ps = cmd("ps -eo pid=,pcpu=,rss=,comm=,args= --sort=-pcpu 2>/dev/null | head -80") every 4s
+  source ps = cmd("ps -eo pid=,pcpu=,rss=,comm=,args= --sort=-pcpu 2>/dev/null | head -80") every 15s
   state q = ""
   state processSearch = ""
   state pick = "" persist
@@ -89,7 +89,7 @@ face "ai hub" {
       Column {
         weight: 1
         gap: 2
-        Text { text: "AI hub"; style: title }
+        Text { text: "agent deck"; style: title }
         Text { text: totalCount > 0 ? "${totalCount} AI process${totalCount == 1 ? "" : "es"} running" : "no AI agents running"; style: muted }
       }
       Button { text: "manage"; color: muted; onTap: launcher("agents") }
@@ -360,7 +360,7 @@ face "ai hub" {
           Button { text: "terminal"; onTap: terminal("bash", "terminal") }
           Button { text: "process monitor"; onTap: terminal("btop 2>/dev/null || top") }
         }
-        Text { text: "Process list refreshes every 4 seconds."; style: small; color: muted }
+        Text { text: "Process list refreshes every 15 seconds."; style: small; color: muted }
         Text { text: "Start opens an agent. Open jumps to an agent or recent app. Stop sends TERM (confirm for individual processes)."; style: small; color: muted }
       }
     }
