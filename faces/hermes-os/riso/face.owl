@@ -17,7 +17,7 @@ face "riso" {
   meta {
     owl: 24
     description: "Home as a risograph zine: pink, blue and yellow ink on newsprint. A cover with your day, the weather and headlines, a question a day, the news and Basecamp."
-    version: "1.1"
+    version: "1.1.1"
     license: "MIT"
     category: "productivity"
   }
@@ -467,7 +467,7 @@ trap 'rm -f "$tmp"/*.xml "$tmp"/*.meta "$tmp"/fresh.json; rmdir "$tmp"' EXIT
 i=0
 while IFS='|' read -r cat src url; do
   i=$((i + 1))
-  ( curl -sL -m 20 -A 'Mozilla/5.0 (Linux; Android) riso-news' -o "$tmp/$i.xml" "$url" \
+  ( curl -sL -m 20 -A 'riso-news/1.1 (Omalauncher face; +https://github.com/SimonSchubert/omarchy-widgets)' -o "$tmp/$i.xml" "$url" \
       && printf '%s\n%s\n' "$cat" "$src" > "$tmp/$i.meta" ) &
 done <<< "$FEEDS"
 wait
@@ -592,7 +592,7 @@ fi
 # Reads the stories the news script just gathered (each with `pic`, a picture's link from its feed, or ""), and writes them
 # to OUT.json with `img` on those whose picture is ready and `big` on those that also have the large two-pass print.
 # Only the newest few of each section get one. A story whose feed had no picture gets its page's own (og:image): for
-# those, the start of the story's page is fetched, as a browser would.
+# those, the start of the story's page is fetched, under riso's own User-Agent.
 # Stops fetching at DEADLINE (Unix seconds): the launcher gives a command 30 seconds, and what isn't ready by then
 # comes with the next fetch.
 #
@@ -605,7 +605,7 @@ fi
 import hashlib, html, json, os, re, subprocess, sys, tempfile, time
 from concurrent.futures import ThreadPoolExecutor
 
-UA = 'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Mobile Safari/537.36'
+UA = 'riso-pics/1.1 (Omalauncher face; +https://github.com/SimonSchubert/omarchy-widgets)'
 PER_SECTION = 10      # pictures for the newest so many of each section
 BIG_PER_VIEW = 3      # the large print for the first so many pictured stories of each view
 RETRY = 12 * 3600     # a picture that wouldn't load is tried again after this long
@@ -817,8 +817,8 @@ def save(p, d):
 if __name__ == '__main__':
     main()
 """
-  source pxSetup = cmd(pxReady ? null : "d=~/.local/share/riso; [ \"$(cat $d/pics 2>/dev/null | sha256sum | cut -c1-16)\" = d7c414840a7d83c5 ] || { mkdir -p $d && printf '%s\n' ${sh(pxCode)} > $d/.pics.new && mv -f $d/.pics.new $d/pics; }") every 6h optional
-  source nwSetup = cmd(nwReady ? null : "d=~/.local/share/riso; [ \"$(cat $d/news 2>/dev/null | sha256sum | cut -c1-16)\" = 8e1b4d54b012608f ] || { mkdir -p $d && printf '%s\n' ${sh(nwCode)} > $d/.news.new && mv -f $d/.news.new $d/news; }") every 6h optional
+  source pxSetup = cmd(pxReady ? null : "d=~/.local/share/riso; [ \"$(cat $d/pics 2>/dev/null | sha256sum | cut -c1-16)\" = 04199943c035859a ] || { mkdir -p $d && printf '%s\n' ${sh(pxCode)} > $d/.pics.new && mv -f $d/.pics.new $d/pics; }") every 6h optional
+  source nwSetup = cmd(nwReady ? null : "d=~/.local/share/riso; [ \"$(cat $d/news 2>/dev/null | sha256sum | cut -c1-16)\" = 09da6edadd2237f2 ] || { mkdir -p $d && printf '%s\n' ${sh(nwCode)} > $d/.news.new && mv -f $d/.news.new $d/news; }") every 6h optional
 
   // ── what it reads ──────────────────────────────────────────────────────────────────────────────────────────────
   source bat = android.battery
@@ -846,8 +846,9 @@ if __name__ == '__main__':
     nwReady = true
     run("bash ~/.local/share/riso/news")
   }
-  every 5m { run("bash ~/.local/share/riso/basecamp json >/dev/null; bash ~/.local/share/riso/basecamp mine >/dev/null; bash ~/.local/share/riso/basecamp mentions >/dev/null") }
-  every 15m { run("bash ~/.local/share/riso/basecamp today >/dev/null") }
+  // Basecamp refreshes only once it is connected; until then nothing runs in the background.
+  every 5m { if bcOn { run("bash ~/.local/share/riso/basecamp json >/dev/null; bash ~/.local/share/riso/basecamp mine >/dev/null; bash ~/.local/share/riso/basecamp mentions >/dev/null") } }
+  every 15m { if bcOn { run("bash ~/.local/share/riso/basecamp today >/dev/null") } }
   every 20m { run("bash ~/.local/share/riso/news") }
   on mine { dkBusy = false }
   on hey { dkBusy = false }
