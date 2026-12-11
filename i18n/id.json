@@ -2225,7 +2225,7 @@
       }
     },
     "paulnero/frequent-apps": {
-      "name": "aplikasi favorit",
+      "name": "aplikasi sering dipakai",
       "description": "Buka aplikasi yang paling sering kamu pakai dari kisi di layar utama yang menyesuaikan ukuran ubin.",
       "source": {
         "name": "Frequent Apps",
