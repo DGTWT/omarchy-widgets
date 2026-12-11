@@ -872,12 +872,28 @@
         "description": "A folder like home's own: a 2×2 grid of app icons, a tap opens a panel of the apps under the tile; drag icons to reorder, ✕ to remove, hold an empty spot to add"
       }
     },
+    "gama87/fast-dns": {
+      "name": "fast-dns",
+      "description": "35 server DNS publik menurut ping langsung: blokir iklan, kecepatan, privasi, keluarga. Mode otomatis memilih yang tercepat, untuk Linux dan, lewat ADB, DNS Pribadi ponsel.",
+      "source": {
+        "name": "fast-dns",
+        "description": "35 public DNS servers by live ping: ad blocking, speed, privacy, family. Auto mode picks the fastest, for Linux and, over ADB, the phone's Private DNS."
+      }
+    },
     "gamecrysis/net-ifaces": {
       "name": "antarmuka jaringan",
       "description": "Menampilkan antarmuka jaringan dan alamat IPv4-nya, dengan uji ping/TCP cepat",
       "source": {
         "name": "net ifaces",
         "description": "Shows network interfaces and their IPv4 addresses, with a quick ping/TCP check"
+      }
+    },
+    "gamecrysis/prism": {
+      "name": "prisma",
+      "description": "Spektrum langsung untuk VisBridge: dua puluh palet, enam gaya, empat latar, preset dan layar pengaturan, pas di ukuran apa pun. Spektrum langsung butuh aplikasi VisBridge.",
+      "source": {
+        "name": "prism",
+        "description": "A live spectrum visualizer for VisBridge: twenty palettes, six styles, four backdrops, presets and a settings screen, sized to any tile. Needs the VisBridge app for the live spectrum."
       }
     },
     "gbenselum/dns": {
@@ -910,6 +926,14 @@
       "source": {
         "name": "clear sky",
         "description": "Clear Sky Charts from cleardarksky.com for the observing sites you add; tap for a large view and to manage sites"
+      }
+    },
+    "gguman/crypto-map": {
+      "name": "peta kripto",
+      "description": "Treemap 24 koin terbesar: tiap sel seukuran kapitalisasi pasarnya, diwarnai menurut perubahan 24 jam",
+      "source": {
+        "name": "crypto map",
+        "description": "A treemap of the 24 biggest coins: each cell sized by market cap, shaded by its 24-hour change"
       }
     },
     "ghostonthe3rdfloor/agents": {
@@ -1841,10 +1865,10 @@
       }
     },
     "mind-in-chaos/lcd-clock-desk": {
-      "name": "LCD-Desk",
+      "name": "jam meja lcd",
       "description": "Jam meja LCD retro, fork dari LCD Digital Clock karya Madmasx. Segmen bayangan, redup malam, matahari, cuaca, hitung mundur.",
       "source": {
-        "name": "LCD-Desk",
+        "name": "lcd-clock-desk",
         "description": "Retro LCD desk clock, fork of Madmasx's LCD Digital Clock. Ghosts, night dim, sun, weather, countdowns."
       }
     },
@@ -3932,10 +3956,10 @@
     },
     "ghostonthe3rdfloor/wallpaper-cycle": {
       "name": "wallpaper cycle",
-      "description": "Ganti wallpaper tema otomatis: interval berbasis jam, urutan per tema, thumbnail, tambah atau kecualikan gambar",
+      "description": "Ganti wallpaper tema otomatis dengan waktu, urutan dan posisi lanjut per tema; menandai wallpaper di layar; tambah atau kecualikan gambar, dan simpan warna aksen tema ke Documents",
       "source": {
         "name": "wallpaper cycle",
-        "description": "Auto-cycle theme wallpapers: hours-based interval, per-theme order, thumbnails, add or exclude images"
+        "description": "Auto-cycle theme wallpapers with per-theme time, order and resume position; marks the wallpaper on screen; add or exclude images, and save the theme's accent color to Documents"
       }
     },
     "hermes-os/die-trying": {
@@ -3952,6 +3976,14 @@
       "source": {
         "name": "bandplan-dl",
         "description": "Amateur radio band plan for Germany after IARU Region 1 and the AFuV: HF, 6 m, 2 m, 70 cm and 23 cm, with license class, mode and a frequency check. In German"
+      }
+    },
+    "jcenters/tv-remote": {
+      "name": "remote tv",
+      "description": "Remote pixel art untuk Apple TV lewat pyatv: touchpad geser dan klik, pemutaran, volume, daya, keyboard TV, peluncur aplikasi, dan pemasangan PIN 4 digit.",
+      "source": {
+        "name": "tv remote",
+        "description": "A pixel-art remote for Apple TV through pyatv: touchpad swipe & click, playback, volume, power, TV keyboard, app launcher, and 4-digit PIN pairing."
       }
     },
     "jdblackwell/tetris": {
@@ -4040,6 +4072,14 @@
       "source": {
         "name": "Send Files to Linux",
         "description": "Local file transfers from Android to Linux on this phone"
+      }
+    },
+    "raskariaka/proxy-radar": {
+      "name": "radar proxy",
+      "description": "Proxy yang berfungsi: MTProto untuk Telegram dan socks5/http untuk peramban, masing-masing diuji sungguhan, dengan kunci, hitungan per jenis dan rincian per sumber",
+      "source": {
+        "name": "proxy radar",
+        "description": "Working proxies: MTProto for Telegram and socks5/http for browsers, each one probed for real, with locks, a count of its own for every kind and a breakdown per source"
       }
     },
     "serkonnet/full-screen-clock": {
@@ -4778,6 +4818,14 @@
       "source": {
         "name": "window",
         "description": "The time, five days of weather, and a sky for this hour. On a wide screen each bar is that day's low and high, on one scale shared by all five days."
+      }
+    },
+    "iskanderal/old-style-newspapers": {
+      "name": "koran kuno",
+      "description": "Berita unik dan teknologi ditata seperti koran kuno: Kazakh, London era Victoria, Shanghai atau Tokyo, dalam bahasa Inggris, Rusia atau Kazakh",
+      "source": {
+        "name": "old-style newspapers",
+        "description": "Curious and tech news set as an old newspaper: Kazakh, Victorian London, Shanghai or Tokyo, in English, Russian or Kazakh"
       }
     },
     "jenskock/news": {
