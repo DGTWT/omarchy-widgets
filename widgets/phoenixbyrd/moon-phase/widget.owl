@@ -1,7 +1,7 @@
 widget "moon phase" {
   meta {
     description: "The moon's phase, how much of it is lit, and when it rises and sets, with the next quarters behind a tap."
-    version: "1.0"
+    version: "1.0.1"
     license: "MIT"
     category: "time"
     owl: 18
@@ -305,12 +305,14 @@ widget "moon phase" {
       let t = 1 - 2 * lit
       let s = wax ? 1 : -1
       let ys = range(49).map(i => -r + 2 * r * i / 48)
-      circle(c, c, r, fill: surface)
+      // The moon stays a pale light on a dark disc in every theme: drawn in the theme's
+      // foreground, light themes showed the lit side dark and the dark side light.
+      circle(c, c, r, fill: mix(#1c1f2b, background, 0.2))
       path(
         ys.map(y => [c + s * sqrt(max(r * r - y * y, 0)), c + y]) +
         reverse(ys).map(y => [c + s * sqrt(max(r * r - y * y, 0)) * t, c + y]),
         closed: true,
-        fill: foreground
+        fill: mix(#f4efdf, accent, 0.15)
       )
       circle(c, c, r, stroke: border, width: max(1, sz * 0.007))
     }
