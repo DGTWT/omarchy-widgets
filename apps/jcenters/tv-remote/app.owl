@@ -1,8 +1,8 @@
-app "Apple TV" {
+app "tv remote" {
   meta {
     owl: 29
-    description: "Pixelated Apple TV remote via pyatv: touchpad swipe & click, playback, volume, power, TV keyboard, app launcher, and 4-digit PIN pairing."
-    version: "1.0"
+    description: "A pixel-art remote for Apple TV through pyatv: touchpad swipe & click, playback, volume, power, TV keyboard, app launcher, and 4-digit PIN pairing."
+    version: "1.0.1"
     license: "MIT"
     category: "media"
   }
@@ -77,8 +77,8 @@ ensure_daemon() {
   mkdir -p "$LOG_DIR"
   if [ ! -x "$VENV/bin/python" ]; then
     printf '{"ready":false,"status":"scanning","message":"INSTALLING PYATV...","lan_blocked":false,"connected":false,"device":null,"playing":{"state":"idle","title":"","artist":"","app":"","position":0,"total":0},"keyboard_focused":false,"devices":[],"pairing":{"active":false,"busy":false,"device_id":"","device_name":"","protocol":"","error":""},"apps":[],"manual_hosts":[]}' > "$LOG_DIR/state.json.tmp" && mv "$LOG_DIR/state.json.tmp" "$LOG_DIR/state.json"
-    (uv venv --python 3.13 "$VENV" || uv venv "$VENV") >>"$LOG_FILE" 2>&1
-    uv pip install --python "$VENV/bin/python" pyatv "srptools<2" >>"$LOG_FILE" 2>&1
+    uv venv "$VENV" >>"$LOG_FILE" 2>&1
+    uv pip install --python "$VENV/bin/python" "pyatv==0.18.0" "srptools<2" >>"$LOG_FILE" 2>&1
   fi
   nohup "$VENV/bin/python" "$DAEMON" </dev/null >>"$LOG_FILE" 2>&1 &
   for _ in $(seq 1 30); do
@@ -1217,7 +1217,7 @@ if __name__ == "__main__":
 
   // Derived Apple TV state
   let connected = atv.connected == true
-  let devName = atv.device.name ?? "APPLE TV"
+  let devName = atv.device.name ?? "TV"
   let devPower = atv.device.power ?? "unknown"
   let devVol = atv.device.volume
   let statusStr = atv.status ?? "idle"
@@ -2260,7 +2260,7 @@ if __name__ == "__main__":
             }
             Text { text: "<"; font: press; fontSize: 10; color: foreground; maxLines: 1 }
           }
-          Text { text: "APPLE TV"; font: press; fontSize: 11; color: accent; weight: 1; maxLines: 1 }
+          Text { text: "TV REMOTE"; font: press; fontSize: 11; color: accent; weight: 1; maxLines: 1 }
           Box {
             ripple: false
             onTap: {
