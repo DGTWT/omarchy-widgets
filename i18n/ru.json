@@ -2224,6 +2224,14 @@
         "description": "Trendyol Süper Lig table, live scores and fixtures; tap for the full table and the week's matches."
       }
     },
+    "paulnero/frequent-apps": {
+      "name": "частые приложения",
+      "description": "Запускайте часто используемые приложения с домашнего экрана. Сетка подстраивается под размер плитки.",
+      "source": {
+        "name": "Frequent Apps",
+        "description": "Open your most-used apps from a home-screen grid that adapts to the tile size."
+      }
+    },
     "paulnero/vscode-pets": {
       "name": "лесные питомцы",
       "description": "Лесные компаньоны. Нажмите или смахните, чтобы бросить мяч. Откройте шестерёнку, чтобы выбрать питомцев.",

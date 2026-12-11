@@ -2224,6 +2224,14 @@
         "description": "Trendyol Süper Lig table, live scores and fixtures; tap for the full table and the week's matches."
       }
     },
+    "paulnero/frequent-apps": {
+      "name": "aplikasi favorit",
+      "description": "Buka aplikasi yang paling sering kamu pakai dari kisi di layar utama yang menyesuaikan ukuran ubin.",
+      "source": {
+        "name": "Frequent Apps",
+        "description": "Open your most-used apps from a home-screen grid that adapts to the tile size."
+      }
+    },
     "paulnero/vscode-pets": {
       "name": "hewan hutan",
       "description": "Teman-teman dari hutan. Ketuk atau geser untuk melempar bola. Buka roda gigi untuk memilih hewan.",

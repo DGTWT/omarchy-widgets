@@ -2224,6 +2224,14 @@
         "description": "Trendyol Süper Lig table, live scores and fixtures; tap for the full table and the week's matches."
       }
     },
+    "paulnero/frequent-apps": {
+      "name": "apps frequentes",
+      "description": "Abra seus apps mais usados a partir de uma grade na tela inicial que se adapta ao tamanho do bloco.",
+      "source": {
+        "name": "Frequent Apps",
+        "description": "Open your most-used apps from a home-screen grid that adapts to the tile size."
+      }
+    },
     "paulnero/vscode-pets": {
       "name": "bichos da floresta",
       "description": "Companheiros da floresta. Toque ou deslize para lançar a bola. Abra a engrenagem para escolher os bichinhos.",

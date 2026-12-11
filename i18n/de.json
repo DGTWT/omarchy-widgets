@@ -2224,6 +2224,14 @@
         "description": "Trendyol Süper Lig table, live scores and fixtures; tap for the full table and the week's matches."
       }
     },
+    "paulnero/frequent-apps": {
+      "name": "häufige apps",
+      "description": "Öffne deine meistgenutzten Apps aus einem Raster auf dem Startbildschirm, das sich der Kachelgröße anpasst.",
+      "source": {
+        "name": "Frequent Apps",
+        "description": "Open your most-used apps from a home-screen grid that adapts to the tile size."
+      }
+    },
     "paulnero/vscode-pets": {
       "name": "waldtiere",
       "description": "Waldbegleiter. Tippe oder wische, um den Ball zu werfen. Öffne das Zahnrad, um Tiere zu wählen.",
