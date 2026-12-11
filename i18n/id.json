@@ -384,6 +384,14 @@
         "description": "Now playing with synchronized lyrics from lrclib.net: cover art, track, artist, progress, controls, the line being sung, and a full-screen player."
       }
     },
+    "brunocorisco86/bud-buddy": {
+      "name": "bud buddy",
+      "description": "Pusat earbud Bluetooth dan keluaran audio: pengukur baterai berupa garis tepi yang terisi, putar/jeda sekali ketuk, pengganti keluaran, dan studio volume layar penuh.",
+      "source": {
+        "name": "bud buddy",
+        "description": "Bluetooth earbuds & audio output hub with a progressive outline battery gauge, 1-tap play/pause, output switcher, and a full-screen volume studio."
+      }
+    },
     "brunozer0/cinearchive-recently-watched": {
       "name": "CineArchive — baru ditonton",
       "description": "Tiga film terakhir yang kamu catat di Letterboxd, dari feed RSS publiknya.",
@@ -1352,6 +1360,14 @@
         "description": "A pop-up home screen behind one 1×1 button: your apps in a 4×5 grid over a dock, folders, tabs and search as you type, keeping your pages clean"
       }
     },
+    "jano-creator-wibe/android-alarms": {
+      "name": "alarm android",
+      "description": "Ubin alarm transparan bergaya Android untuk baris jam: waktu dengan titik dua berkedip, timer sekali ketuk, dan alarm berikutnya dari aplikasi jam mana pun. Ketuk untuk membuka aplikasi jam itu",
+      "source": {
+        "name": "android alarms",
+        "description": "A transparent Android-style alarm tile for the clock row: the time with a blinking colon, a tap-to-start timer, and the next alarm set in any clock app. Tap it to open that clock app"
+      }
+    },
     "jano-creator-wibe/pda": {
       "name": "pda",
       "description": "PDA dari Zona: dua grafik equalizer piksel untuk sinyal seluler dan lalu lintas Wi-Fi, baris status Bluetooth, serta daya dan suhu ponsel, warna amber di atas zaitun gelap",
@@ -1722,10 +1738,10 @@
     },
     "madhermit/black-mage": {
       "name": "black mage",
-      "description": "Game RPG pixel art untuk layar utama: penyihir, pemanah, druid, atau ksatria menjelajahi peta dunia, menyerbu dungeon, dan melawan bos. Rumah bereaksi pada cuaca, musik, email, dan kalendermu.",
+      "description": "Gim RPG pixel art untuk layar utama: penyihir, pemanah, druid, atau ksatria menjelajahi tiga negeri, menyerbu dungeon, dan melawan bos. Rumah bereaksi pada cuaca, musik, email, dan kalendermu.",
       "source": {
         "name": "black mage",
-        "description": "A pixel-art role-playing game (RPG) for your home screen: a mage, archer, druid or knight walks a world map, raids dungeons and fights bosses. Home reacts to your weather, music, mail and calendar."
+        "description": "A pixel-art role-playing game (RPG) for your home screen: a mage, archer, druid or knight walks three lands, raids dungeons and fights bosses. Home reacts to your weather, music, mail and calendar."
       }
     },
     "madmasx/dino": {
@@ -1814,6 +1830,14 @@
       "source": {
         "name": "markets",
         "description": "US, European and Japanese stock markets (index futures where available), gold futures and bitcoin as % change in one chart: 24h, 1 week or 12 months"
+      }
+    },
+    "mavet666/tarot": {
+      "name": "tarot",
+      "description": "Tarik tiga kartu tarot pixel art dan jelajahi makna tegak dan terbalik dalam empat susunan. Ketuk kartu untuk memilihnya atau membuka pembacaan lengkap.",
+      "source": {
+        "name": "tarot",
+        "description": "Draw three pixel-art tarot cards and explore upright and reversed meanings in four spreads. Tap a card to select it or open the full reading for details."
       }
     },
     "maximowvik/sysmon": {
@@ -2210,18 +2234,18 @@
     },
     "pedroeliascs/chats": {
       "name": "obrolan",
-      "description": "Obrolanmu dengan Claude Code, Codex, dan opencode: sematkan yang sering dibuka, sembunyikan sisanya, dan pilih tema. Sekali ketuk melanjutkan obrolan di terminal.",
+      "description": "Obrolanmu dengan Claude Code, Codex, dan opencode: beri nama, seret ke urutan yang kamu suka, sematkan yang sering dibuka, sembunyikan sisanya, dan pilih tema. Sekali ketuk melanjutkan obrolan.",
       "source": {
         "name": "chats",
-        "description": "Your chats with Claude Code, Codex and opencode: pin the ones you keep coming back to, hide the rest, and pick a theme. A tap resumes a chat in a terminal."
+        "description": "Your chats with Claude Code, Codex and opencode: name them, drag them into the order you like, pin the ones you keep coming back to, hide the rest, and pick a theme. A tap resumes a chat."
       }
     },
     "pedroeliascs/terminals": {
       "name": "terminal",
-      "description": "Sesi terminalmu yang dijaga tetap hidup oleh tmux: ketuk untuk membuka lagi di tempat terakhir, dengan programnya masih berjalan. Menampilkan apa yang dijalankan dan di mana.",
+      "description": "Sesi tmux-mu: beri nama, seret ke urutan yang kamu suka, dan sekali ketuk membuka lagi sesi di tempat kamu berhenti, programnya masih berjalan. Menunjukkan apa yang dijalankan tiap sesi dan di mana.",
       "source": {
         "name": "terminals",
-        "description": "Your terminal sessions, kept alive by tmux: a tap reopens one where you left it, with its program still running. Shows what each one is running and where."
+        "description": "Your tmux sessions: name them, drag them into the order you like, and a tap reopens one where you left it, with its program still running. Shows what each one runs and where."
       }
     },
     "petllama/gestures": {
@@ -2246,6 +2270,14 @@
       "source": {
         "name": "wallswap",
         "description": "Keeps the wallpaper fresh: a new image from NASA APOD, Bing, Wikimedia Commons, Wallhaven or your own folder in the phone or Linux, once a day, cropped to the phone, with credits, previous and keep"
+      }
+    },
+    "phoenixbyrd/moon-phase": {
+      "name": "fase bulan",
+      "description": "Fase bulan, seberapa banyak yang terang, dan kapan terbit dan terbenam, dengan kuartal berikutnya di balik satu ketukan.",
+      "source": {
+        "name": "moon phase",
+        "description": "The moon's phase, how much of it is lit, and when it rises and sets, with the next quarters behind a tap."
       }
     },
     "placq/life": {
@@ -2358,6 +2390,14 @@
       "source": {
         "name": "notes",
         "description": "Tasks, notes and meeting notes kept as text files, with optional two-way Google Drive sync"
+      }
+    },
+    "ras-glitch500/stopwatch": {
+      "name": "stopwatch",
+      "description": "Stopwatch sederhana: mulai, jeda, dan atur ulang dengan tampilan waktu yang jelas. Terus menghitung selama berjalan.",
+      "source": {
+        "name": "stopwatch",
+        "description": "A simple stopwatch: start, pause, and reset with a clear elapsed-time display. Keeps counting while running."
       }
     },
     "raskariaka/cloud-credit": {
@@ -4942,10 +4982,10 @@
     },
     "pedroeliascs/ai-hub": {
       "name": "pusat ai",
-      "description": "Halaman utama untuk agen codingmu: token yang terpakai hari ini, obrolan dengan favorit dan menu tekan lama, terminal tmux yang siap dibuka lagi, dan tema yang mengikuti launcher secara bawaan.",
+      "description": "Beranda untuk agen kodingmu: token yang terpakai hari ini, obrolan bernama dalam urutanmu sendiri, favorit dan menu tekan lama, terminal tmux untuk dibuka lagi, dan tema yang mengikuti launcher.",
       "source": {
         "name": "ai hub",
-        "description": "A home page for your coding agents: tokens spent today, your chats with favorites and a long-press menu, the tmux terminals waiting to be reopened, and a theme that follows the launcher by default."
+        "description": "A home page for your coding agents: tokens spent today, your chats named and in your own order, favorites and a long-press menu, the tmux terminals to reopen, and a theme that follows the launcher."
       }
     },
     "petrzpav/snow-globe": {

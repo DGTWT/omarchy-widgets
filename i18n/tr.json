@@ -384,6 +384,14 @@
         "description": "Now playing with synchronized lyrics from lrclib.net: cover art, track, artist, progress, controls, the line being sung, and a full-screen player."
       }
     },
+    "brunocorisco86/bud-buddy": {
+      "name": "bud buddy",
+      "description": "Bluetooth kulaklık ve ses çıkışı merkezi: dolan bir dış hatla pil göstergesi, tek dokunuşla oynat/duraklat, çıkış değiştirici ve tam ekran ses stüdyosu.",
+      "source": {
+        "name": "bud buddy",
+        "description": "Bluetooth earbuds & audio output hub with a progressive outline battery gauge, 1-tap play/pause, output switcher, and a full-screen volume studio."
+      }
+    },
     "brunozer0/cinearchive-recently-watched": {
       "name": "CineArchive — son izlenenler",
       "description": "Letterboxd'a kaydettiğin son üç film, herkese açık RSS akışından.",
@@ -1352,6 +1360,14 @@
         "description": "A pop-up home screen behind one 1×1 button: your apps in a 4×5 grid over a dock, folders, tabs and search as you type, keeping your pages clean"
       }
     },
+    "jano-creator-wibe/android-alarms": {
+      "name": "android alarmları",
+      "description": "Saat satırı için şeffaf, Android tarzı alarm kutucuğu: yanıp sönen iki noktalı saat, dokununca başlayan zamanlayıcı ve herhangi bir saat uygulamasındaki sonraki alarm. Dokununca o uygulamayı açar",
+      "source": {
+        "name": "android alarms",
+        "description": "A transparent Android-style alarm tile for the clock row: the time with a blinking colon, a tap-to-start timer, and the next alarm set in any clock app. Tap it to open that clock app"
+      }
+    },
     "jano-creator-wibe/pda": {
       "name": "pda",
       "description": "Bölge'den bir PDA: mobil sinyal ve Wi-Fi trafiği için iki piksel ekolayzer, bir Bluetooth durum satırı, telefonun şarjı ve sıcaklığı, koyu zeytin üzerine kehribar",
@@ -1722,10 +1738,10 @@
     },
     "madhermit/black-mage": {
       "name": "kara büyücü",
-      "description": "Ana ekran için piksel sanatı RPG: bir büyücü, okçu, druid ya da şövalye dünya haritasında dolaşır, zindanlara dalar ve boss'larla savaşır. Ev; hava durumuna, müziğe, postaya ve takvime tepki verir.",
+      "description": "Ana ekranın için piksel sanatlı bir RPG: bir büyücü, okçu, druid ya da şövalye üç diyarı gezer, zindanlara dalar ve boss'larla savaşır. Ev; hava durumuna, müziğine, e-postana ve takvimine tepki verir.",
       "source": {
         "name": "black mage",
-        "description": "A pixel-art role-playing game (RPG) for your home screen: a mage, archer, druid or knight walks a world map, raids dungeons and fights bosses. Home reacts to your weather, music, mail and calendar."
+        "description": "A pixel-art role-playing game (RPG) for your home screen: a mage, archer, druid or knight walks three lands, raids dungeons and fights bosses. Home reacts to your weather, music, mail and calendar."
       }
     },
     "madmasx/dino": {
@@ -1814,6 +1830,14 @@
       "source": {
         "name": "markets",
         "description": "US, European and Japanese stock markets (index futures where available), gold futures and bitcoin as % change in one chart: 24h, 1 week or 12 months"
+      }
+    },
+    "mavet666/tarot": {
+      "name": "tarot",
+      "description": "Piksel sanatlı üç tarot kartı çek ve düz ve ters anlamları dört açılımda keşfet. Seçmek ya da tam yorumu açmak için bir karta dokun.",
+      "source": {
+        "name": "tarot",
+        "description": "Draw three pixel-art tarot cards and explore upright and reversed meanings in four spreads. Tap a card to select it or open the full reading for details."
       }
     },
     "maximowvik/sysmon": {
@@ -2210,18 +2234,18 @@
     },
     "pedroeliascs/chats": {
       "name": "sohbetler",
-      "description": "Claude Code, Codex ve opencode ile sohbetlerin: sık döndüklerini sabitle, gerisini gizle ve bir tema seç. Bir dokunuş sohbeti terminalde sürdürür.",
+      "description": "Claude Code, Codex ve opencode ile sohbetlerin: onlara ad ver, istediğin sıraya sürükle, sık döndüklerini sabitle, gerisini gizle ve bir tema seç. Bir dokunuş sohbeti sürdürür.",
       "source": {
         "name": "chats",
-        "description": "Your chats with Claude Code, Codex and opencode: pin the ones you keep coming back to, hide the rest, and pick a theme. A tap resumes a chat in a terminal."
+        "description": "Your chats with Claude Code, Codex and opencode: name them, drag them into the order you like, pin the ones you keep coming back to, hide the rest, and pick a theme. A tap resumes a chat."
       }
     },
     "pedroeliascs/terminals": {
       "name": "terminaller",
-      "description": "tmux ile canlı tutulan terminal oturumların: dokununca biri kaldığın yerden, programı hâlâ çalışırken yeniden açılır. Her birinin ne çalıştırdığını ve nerede olduğunu gösterir.",
+      "description": "tmux oturumların: onlara ad ver, istediğin sıraya sürükle; bir dokunuş, programı hâlâ çalışırken birini kaldığın yerden yeniden açar. Her birinin ne çalıştırdığını ve nerede olduğunu gösterir.",
       "source": {
         "name": "terminals",
-        "description": "Your terminal sessions, kept alive by tmux: a tap reopens one where you left it, with its program still running. Shows what each one is running and where."
+        "description": "Your tmux sessions: name them, drag them into the order you like, and a tap reopens one where you left it, with its program still running. Shows what each one runs and where."
       }
     },
     "petllama/gestures": {
@@ -2246,6 +2270,14 @@
       "source": {
         "name": "wallswap",
         "description": "Keeps the wallpaper fresh: a new image from NASA APOD, Bing, Wikimedia Commons, Wallhaven or your own folder in the phone or Linux, once a day, cropped to the phone, with credits, previous and keep"
+      }
+    },
+    "phoenixbyrd/moon-phase": {
+      "name": "ay evresi",
+      "description": "Ay'ın evresi, ne kadarının aydınlık olduğu, ne zaman doğup battığı ve bir dokunuşla sonraki dördünler.",
+      "source": {
+        "name": "moon phase",
+        "description": "The moon's phase, how much of it is lit, and when it rises and sets, with the next quarters behind a tap."
       }
     },
     "placq/life": {
@@ -2358,6 +2390,14 @@
       "source": {
         "name": "notes",
         "description": "Tasks, notes and meeting notes kept as text files, with optional two-way Google Drive sync"
+      }
+    },
+    "ras-glitch500/stopwatch": {
+      "name": "kronometre",
+      "description": "Basit bir kronometre: başlat, duraklat ve sıfırla; geçen süre net görünür. Çalışırken saymaya devam eder.",
+      "source": {
+        "name": "stopwatch",
+        "description": "A simple stopwatch: start, pause, and reset with a clear elapsed-time display. Keeps counting while running."
       }
     },
     "raskariaka/cloud-credit": {
@@ -4942,10 +4982,10 @@
     },
     "pedroeliascs/ai-hub": {
       "name": "yapay zekâ merkezi",
-      "description": "Kodlama ajanların için bir ana sayfa: bugün harcanan token'lar, favorili sohbetlerin ve uzun basma menüsü, yeniden açılmayı bekleyen tmux terminalleri ve varsayılan olarak launcher'ı izleyen bir tema.",
+      "description": "Kodlama ajanların için ana sayfa: bugün harcanan token'lar, adlandırılmış ve kendi sırandaki sohbetlerin, favoriler ve uzun basma menüsü, yeniden açılacak tmux terminalleri ve launcher'ı izleyen tema.",
       "source": {
         "name": "ai hub",
-        "description": "A home page for your coding agents: tokens spent today, your chats with favorites and a long-press menu, the tmux terminals waiting to be reopened, and a theme that follows the launcher by default."
+        "description": "A home page for your coding agents: tokens spent today, your chats named and in your own order, favorites and a long-press menu, the tmux terminals to reopen, and a theme that follows the launcher."
       }
     },
     "petrzpav/snow-globe": {

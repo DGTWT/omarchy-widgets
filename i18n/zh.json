@@ -384,6 +384,14 @@
         "description": "Now playing with synchronized lyrics from lrclib.net: cover art, track, artist, progress, controls, the line being sung, and a full-screen player."
       }
     },
+    "brunocorisco86/bud-buddy": {
+      "name": "bud buddy",
+      "description": "蓝牙耳机与音频输出中心：轮廓逐渐填满的电量表、一键播放/暂停、输出切换，以及全屏音量工作室。",
+      "source": {
+        "name": "bud buddy",
+        "description": "Bluetooth earbuds & audio output hub with a progressive outline battery gauge, 1-tap play/pause, output switcher, and a full-screen volume studio."
+      }
+    },
     "brunozer0/cinearchive-recently-watched": {
       "name": "CineArchive — 最近观看",
       "description": "你在 Letterboxd 上记录的最近三部电影，来自其公开 RSS 订阅。",
@@ -1352,6 +1360,14 @@
         "description": "A pop-up home screen behind one 1×1 button: your apps in a 4×5 grid over a dock, folders, tabs and search as you type, keeping your pages clean"
       }
     },
+    "jano-creator-wibe/android-alarms": {
+      "name": "安卓闹钟",
+      "description": "放在时钟行的透明安卓风格闹钟卡片：冒号闪烁的时间、点按即开始的计时器，以及任意时钟应用里设置的下一个闹钟。点按打开该时钟应用",
+      "source": {
+        "name": "android alarms",
+        "description": "A transparent Android-style alarm tile for the clock row: the time with a blinking colon, a tap-to-start timer, and the next alarm set in any clock app. Tap it to open that clock app"
+      }
+    },
     "jano-creator-wibe/pda": {
       "name": "pda",
       "description": "来自禁区的 PDA：两条像素均衡器显示移动信号和 Wi-Fi 流量，一行蓝牙状态，以及手机电量和温度，暗橄榄底上的琥珀色",
@@ -1722,10 +1738,10 @@
     },
     "madhermit/black-mage": {
       "name": "black mage",
-      "description": "主屏幕上的像素风角色扮演游戏（RPG）：法师、弓箭手、德鲁伊或骑士在世界地图上冒险，闯地牢、战首领。家园会随你的天气、音乐、邮件和日历变化。",
+      "description": "主屏幕上的像素风角色扮演游戏（RPG）：法师、弓箭手、德鲁伊或骑士走遍三片大陆，闯地牢、战首领。家园会随你的天气、音乐、邮件和日历变化。",
       "source": {
         "name": "black mage",
-        "description": "A pixel-art role-playing game (RPG) for your home screen: a mage, archer, druid or knight walks a world map, raids dungeons and fights bosses. Home reacts to your weather, music, mail and calendar."
+        "description": "A pixel-art role-playing game (RPG) for your home screen: a mage, archer, druid or knight walks three lands, raids dungeons and fights bosses. Home reacts to your weather, music, mail and calendar."
       }
     },
     "madmasx/dino": {
@@ -1814,6 +1830,14 @@
       "source": {
         "name": "markets",
         "description": "US, European and Japanese stock markets (index futures where available), gold futures and bitcoin as % change in one chart: 24h, 1 week or 12 months"
+      }
+    },
+    "mavet666/tarot": {
+      "name": "塔罗",
+      "description": "抽三张像素风塔罗牌，在四种牌阵中探索正位与逆位的含义。点按一张牌即可选中它或打开完整解读。",
+      "source": {
+        "name": "tarot",
+        "description": "Draw three pixel-art tarot cards and explore upright and reversed meanings in four spreads. Tap a card to select it or open the full reading for details."
       }
     },
     "maximowvik/sysmon": {
@@ -2210,18 +2234,18 @@
     },
     "pedroeliascs/chats": {
       "name": "对话",
-      "description": "你与 Claude Code、Codex 和 opencode 的对话：置顶常用的，隐藏其余的，并选择主题。点按即可在终端中继续对话。",
+      "description": "你与 Claude Code、Codex 和 opencode 的对话：为它们命名，拖成你喜欢的顺序，置顶常用的，隐藏其余的，并选择主题。点按即可继续对话。",
       "source": {
         "name": "chats",
-        "description": "Your chats with Claude Code, Codex and opencode: pin the ones you keep coming back to, hide the rest, and pick a theme. A tap resumes a chat in a terminal."
+        "description": "Your chats with Claude Code, Codex and opencode: name them, drag them into the order you like, pin the ones you keep coming back to, hide the rest, and pick a theme. A tap resumes a chat."
       }
     },
     "pedroeliascs/terminals": {
       "name": "终端",
-      "description": "由 tmux 保持运行的终端会话：点按即可回到上次离开的地方，程序仍在运行。显示每个会话在运行什么、位于何处。",
+      "description": "你的 tmux 会话：为它们命名，拖成你喜欢的顺序，点按即可从上次离开的地方重新打开，程序仍在运行。显示每个会话运行的内容和所在位置。",
       "source": {
         "name": "terminals",
-        "description": "Your terminal sessions, kept alive by tmux: a tap reopens one where you left it, with its program still running. Shows what each one is running and where."
+        "description": "Your tmux sessions: name them, drag them into the order you like, and a tap reopens one where you left it, with its program still running. Shows what each one runs and where."
       }
     },
     "petllama/gestures": {
@@ -2246,6 +2270,14 @@
       "source": {
         "name": "wallswap",
         "description": "Keeps the wallpaper fresh: a new image from NASA APOD, Bing, Wikimedia Commons, Wallhaven or your own folder in the phone or Linux, once a day, cropped to the phone, with credits, previous and keep"
+      }
+    },
+    "phoenixbyrd/moon-phase": {
+      "name": "月相",
+      "description": "月相、月亮被照亮的比例、升起和落下的时间，点按查看接下来的几个月相。",
+      "source": {
+        "name": "moon phase",
+        "description": "The moon's phase, how much of it is lit, and when it rises and sets, with the next quarters behind a tap."
       }
     },
     "placq/life": {
@@ -2358,6 +2390,14 @@
       "source": {
         "name": "notes",
         "description": "Tasks, notes and meeting notes kept as text files, with optional two-way Google Drive sync"
+      }
+    },
+    "ras-glitch500/stopwatch": {
+      "name": "秒表",
+      "description": "简单的秒表：开始、暂停和重置，清楚显示已用时间。运行时持续计时。",
+      "source": {
+        "name": "stopwatch",
+        "description": "A simple stopwatch: start, pause, and reset with a clear elapsed-time display. Keeps counting while running."
       }
     },
     "raskariaka/cloud-credit": {
@@ -4942,10 +4982,10 @@
     },
     "pedroeliascs/ai-hub": {
       "name": "ai 中心",
-      "description": "为你的编程智能体准备的主页：今天消耗的 token、带收藏和长按菜单的对话、等待重新打开的 tmux 终端，以及默认跟随启动器的主题。",
+      "description": "编程智能体的主页：今日消耗的 token、按你自己顺序排列并命名的对话、收藏和长按菜单、可重新打开的 tmux 终端，以及跟随启动器的主题。",
       "source": {
         "name": "ai hub",
-        "description": "A home page for your coding agents: tokens spent today, your chats with favorites and a long-press menu, the tmux terminals waiting to be reopened, and a theme that follows the launcher by default."
+        "description": "A home page for your coding agents: tokens spent today, your chats named and in your own order, favorites and a long-press menu, the tmux terminals to reopen, and a theme that follows the launcher."
       }
     },
     "petrzpav/snow-globe": {

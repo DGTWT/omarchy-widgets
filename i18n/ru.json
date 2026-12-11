@@ -384,6 +384,14 @@
         "description": "Now playing with synchronized lyrics from lrclib.net: cover art, track, artist, progress, controls, the line being sung, and a full-screen player."
       }
     },
+    "brunocorisco86/bud-buddy": {
+      "name": "bud buddy",
+      "description": "Центр Bluetooth-наушников и аудиовыхода: заряд в виде заполняющегося контура, пауза и воспроизведение одним нажатием, переключатель выхода и полноэкранная студия громкости.",
+      "source": {
+        "name": "bud buddy",
+        "description": "Bluetooth earbuds & audio output hub with a progressive outline battery gauge, 1-tap play/pause, output switcher, and a full-screen volume studio."
+      }
+    },
     "brunozer0/cinearchive-recently-watched": {
       "name": "CineArchive — недавно просмотренное",
       "description": "Три последних фильма, отмеченных на Letterboxd, из его открытой RSS-ленты.",
@@ -1352,6 +1360,14 @@
         "description": "A pop-up home screen behind one 1×1 button: your apps in a 4×5 grid over a dock, folders, tabs and search as you type, keeping your pages clean"
       }
     },
+    "jano-creator-wibe/android-alarms": {
+      "name": "будильники android",
+      "description": "Прозрачная плитка будильника в стиле Android для ряда с часами: время с мигающим двоеточием, таймер по нажатию и ближайший будильник из любого приложения часов. Нажатие открывает это приложение",
+      "source": {
+        "name": "android alarms",
+        "description": "A transparent Android-style alarm tile for the clock row: the time with a blinking colon, a tap-to-start timer, and the next alarm set in any clock app. Tap it to open that clock app"
+      }
+    },
     "jano-creator-wibe/pda": {
       "name": "пда",
       "description": "ПДА из Зоны: два пиксельных эквалайзера для сотового сигнала и трафика Wi-Fi, строка статуса Bluetooth, заряд и температура телефона, янтарём на тёмно-оливковом",
@@ -1722,10 +1738,10 @@
     },
     "madhermit/black-mage": {
       "name": "чёрный маг",
-      "description": "Пиксельная RPG для домашнего экрана: маг, лучница, друид или рыцарь странствуют по карте мира, проходят подземелья и сражаются с боссами. Дом реагирует на погоду, музыку, почту и календарь.",
+      "description": "Пиксельная RPG для домашнего экрана: маг, лучница, друид или рыцарь странствует по трём землям, штурмует подземелья и бьётся с боссами. Дом реагирует на погоду, музыку, почту и календарь.",
       "source": {
         "name": "black mage",
-        "description": "A pixel-art role-playing game (RPG) for your home screen: a mage, archer, druid or knight walks a world map, raids dungeons and fights bosses. Home reacts to your weather, music, mail and calendar."
+        "description": "A pixel-art role-playing game (RPG) for your home screen: a mage, archer, druid or knight walks three lands, raids dungeons and fights bosses. Home reacts to your weather, music, mail and calendar."
       }
     },
     "madmasx/dino": {
@@ -1814,6 +1830,14 @@
       "source": {
         "name": "markets",
         "description": "US, European and Japanese stock markets (index futures where available), gold futures and bitcoin as % change in one chart: 24h, 1 week or 12 months"
+      }
+    },
+    "mavet666/tarot": {
+      "name": "таро",
+      "description": "Вытяните три пиксельные карты таро и изучите прямые и перевёрнутые значения в четырёх раскладах. Нажмите на карту, чтобы выбрать её или открыть полное толкование.",
+      "source": {
+        "name": "tarot",
+        "description": "Draw three pixel-art tarot cards and explore upright and reversed meanings in four spreads. Tap a card to select it or open the full reading for details."
       }
     },
     "maximowvik/sysmon": {
@@ -2210,18 +2234,18 @@
     },
     "pedroeliascs/chats": {
       "name": "чаты",
-      "description": "Ваши чаты с Claude Code, Codex и opencode: закрепляйте нужные, скрывайте остальные и выбирайте тему. Нажатие продолжает чат в терминале.",
+      "description": "Ваши чаты с Claude Code, Codex и opencode: дайте им имена, перетащите в нужном порядке, закрепите любимые, скройте остальные и выберите тему. Нажатие продолжает чат.",
       "source": {
         "name": "chats",
-        "description": "Your chats with Claude Code, Codex and opencode: pin the ones you keep coming back to, hide the rest, and pick a theme. A tap resumes a chat in a terminal."
+        "description": "Your chats with Claude Code, Codex and opencode: name them, drag them into the order you like, pin the ones you keep coming back to, hide the rest, and pick a theme. A tap resumes a chat."
       }
     },
     "pedroeliascs/terminals": {
       "name": "терминалы",
-      "description": "Ваши сессии терминала, которые держит tmux: нажатие открывает сессию там, где вы остановились, с запущенной программой. Показывает, что и где в ней работает.",
+      "description": "Ваши сессии tmux: дайте им имена, перетащите в нужном порядке, а нажатие снова откроет сессию там, где вы остановились, с запущенной программой. Показывает, что и где выполняет каждая.",
       "source": {
         "name": "terminals",
-        "description": "Your terminal sessions, kept alive by tmux: a tap reopens one where you left it, with its program still running. Shows what each one is running and where."
+        "description": "Your tmux sessions: name them, drag them into the order you like, and a tap reopens one where you left it, with its program still running. Shows what each one runs and where."
       }
     },
     "petllama/gestures": {
@@ -2246,6 +2270,14 @@
       "source": {
         "name": "wallswap",
         "description": "Keeps the wallpaper fresh: a new image from NASA APOD, Bing, Wikimedia Commons, Wallhaven or your own folder in the phone or Linux, once a day, cropped to the phone, with credits, previous and keep"
+      }
+    },
+    "phoenixbyrd/moon-phase": {
+      "name": "фаза луны",
+      "description": "Фаза Луны, какая её часть освещена, когда она восходит и заходит, а следующие четверти — по нажатию.",
+      "source": {
+        "name": "moon phase",
+        "description": "The moon's phase, how much of it is lit, and when it rises and sets, with the next quarters behind a tap."
       }
     },
     "placq/life": {
@@ -2358,6 +2390,14 @@
       "source": {
         "name": "notes",
         "description": "Tasks, notes and meeting notes kept as text files, with optional two-way Google Drive sync"
+      }
+    },
+    "ras-glitch500/stopwatch": {
+      "name": "секундомер",
+      "description": "Простой секундомер: старт, пауза и сброс с чётким отображением прошедшего времени. Продолжает считать, пока запущен.",
+      "source": {
+        "name": "stopwatch",
+        "description": "A simple stopwatch: start, pause, and reset with a clear elapsed-time display. Keeps counting while running."
       }
     },
     "raskariaka/cloud-credit": {
@@ -4942,10 +4982,10 @@
     },
     "pedroeliascs/ai-hub": {
       "name": "ии-центр",
-      "description": "Домашняя страница для агентов-программистов: токены за сегодня, чаты с избранным и меню по долгому нажатию, терминалы tmux для повторного открытия и тема в цвет лаунчера.",
+      "description": "Главная для ваших агентов-программистов: токены за сегодня, чаты с именами в вашем порядке, избранное и меню по долгому нажатию, терминалы tmux для повторного открытия и тема как у лаунчера.",
       "source": {
         "name": "ai hub",
-        "description": "A home page for your coding agents: tokens spent today, your chats with favorites and a long-press menu, the tmux terminals waiting to be reopened, and a theme that follows the launcher by default."
+        "description": "A home page for your coding agents: tokens spent today, your chats named and in your own order, favorites and a long-press menu, the tmux terminals to reopen, and a theme that follows the launcher."
       }
     },
     "petrzpav/snow-globe": {
