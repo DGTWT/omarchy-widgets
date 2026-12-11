@@ -5337,3 +5337,13 @@
 {"a": "mavet666/tarot", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 69, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "mavet666/tarot", "b": "audrius1986/danfoss-ally", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 69, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "mavet666/tarot", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 69, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "gama87/next-pump", "b": "bloknayrb/app-categories", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 70, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "gama87/next-pump", "b": "zukirugraphic/hiragana", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 70, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "gama87/next-pump", "b": "ras-glitch500/stopwatch", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 70, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "gama87/next-pump", "b": "aikudev/ask-chatgpt", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 70, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
+{"a": "gama87/next-pump", "b": "sergeylyadov93-collab/school", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 70, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
+{"a": "gama87/next-pump", "b": "jubudge/duolingo", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 70, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
+{"a": "gama87/next-pump", "b": "aniksander/clock", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 70, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "gama87/next-pump", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 70, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "gama87/next-pump", "b": "gamecrysis/net-ifaces", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 70, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "gama87/next-pump", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 70, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
