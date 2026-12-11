@@ -1840,7 +1840,7 @@
         "description": "A piggy bank clicker styled as a card: money drips in every second at an hourly rate, start and stop, a daily top-up, a goal and your real balance"
       }
     },
-    "mind-in-chaos/lcd-desk": {
+    "mind-in-chaos/lcd-clock-desk": {
       "name": "LCD-Desk",
       "description": "Ретро-настольные ЖК-часы, форк часов Madmasx. Призраки, затемнение, солнце, погода, отсчёты.",
       "source": {

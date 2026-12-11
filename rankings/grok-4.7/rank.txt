@@ -3,7 +3,7 @@
 # Generated, don't edit.
 boogercheeseonrye/weather-net  # 2360
 farzadhayat/week  # 2245
-mind-in-chaos/lcd-desk  # 2190
+mind-in-chaos/lcd-clock-desk  # 2190
 edevsiv/omazap  # 2122
 sougstron/yandex-weather  # 2080
 madmasx/lcd-clock  # 2016

@@ -1840,7 +1840,7 @@
         "description": "A piggy bank clicker styled as a card: money drips in every second at an hourly rate, start and stop, a daily top-up, a goal and your real balance"
       }
     },
-    "mind-in-chaos/lcd-desk": {
+    "mind-in-chaos/lcd-clock-desk": {
       "name": "LCD-Desk",
       "description": "复古 LCD 桌面时钟，派生自 Madmasx 的 LCD Digital Clock。带残影、夜间调暗、日出日落、天气和倒计时。",
       "source": {

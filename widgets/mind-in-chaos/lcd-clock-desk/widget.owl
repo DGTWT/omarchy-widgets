@@ -5,8 +5,8 @@ widget "lcd-clock-desk" {
 
   meta {
     owl: 18
-    description: "LCD Clock-desk"
-    version: "3.1.3"
+    description: "Retro LCD desk clock, fork of Madmasx's LCD Digital Clock. Ghosts, night dim, sun, weather, countdowns."
+    version: "3.1.4"
     author: "Mind-in-Chaos"
     license: "MIT"
     category: "time"
@@ -18,12 +18,13 @@ widget "lcd-clock-desk" {
   // Живая погода (температура, влажность), восход и закат — всё нативно, из
   // Android, без Linux: координаты телефона (android.location), запасной путь —
   // IP-геолокация; сам запрос open-meteo — http() из Android. При сбое сети
-  // http держит последнее значение, виджет не пустеет.
+  // http держит последнее значение, виджет не пустеет. Координаты округлены до ~1 км,
+  // а IP-геолокация запрашивается, только если координат телефона нет.
   source here = android.location
-  source geo = http("https://ipwho.is/") every 24h json
+  source geo = http(here.granted && here.available ? null : "https://ipwho.is/") every 24h json
   let wxLat = here.granted && here.available && here.lat != null ? here.lat : (geo == null ? null : geo.latitude)
   let wxLon = here.granted && here.available && here.lon != null ? here.lon : (geo == null ? null : geo.longitude)
-  source met = http(wxLat == null || wxLon == null ? null : "https://api.open-meteo.com/v1/forecast?latitude=${fixed(wxLat, 4)}&longitude=${fixed(wxLon, 4)}&current=temperature_2m,weather_code,relative_humidity_2m&daily=sunrise,sunset&forecast_days=1&timezone=auto") every 20m json
+  source met = http(wxLat == null || wxLon == null ? null : "https://api.open-meteo.com/v1/forecast?latitude=${fixed(wxLat, 2)}&longitude=${fixed(wxLon, 2)}&current=temperature_2m,weather_code,relative_humidity_2m&daily=sunrise,sunset&forecast_days=1&timezone=auto") every 20m json
 
   // ---- Настраиваемые параметры (тап по виджету открывает настройки) ----
   state showSeconds = true persist

@@ -4347,16 +4347,16 @@
 {"a": "aikudev/beach-octopus", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "aikudev/beach-octopus", "b": "simonschubert/free-games", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
 {"a": "aikudev/beach-octopus", "b": "simonschubert/today", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 47, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
-{"a": "mind-in-chaos/lcd-desk", "b": "aypex-agent/sigye", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
-{"a": "mind-in-chaos/lcd-desk", "b": "salmun-nister/sunswitch", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
-{"a": "mind-in-chaos/lcd-desk", "b": "lucassynnott/year-left", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
-{"a": "mind-in-chaos/lcd-desk", "b": "noor-shalaby/hijri-days-until", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
-{"a": "mind-in-chaos/lcd-desk", "b": "rcrohmana/classic-clock", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
-{"a": "mind-in-chaos/lcd-desk", "b": "wolfguy001/tty-clock", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
-{"a": "mind-in-chaos/lcd-desk", "b": "madmasx/lcd-clock", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
-{"a": "mind-in-chaos/lcd-desk", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
-{"a": "mind-in-chaos/lcd-desk", "b": "simonschubert/free-games", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
-{"a": "mind-in-chaos/lcd-desk", "b": "simonschubert/today", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "mind-in-chaos/lcd-clock-desk", "b": "aypex-agent/sigye", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "mind-in-chaos/lcd-clock-desk", "b": "salmun-nister/sunswitch", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "mind-in-chaos/lcd-clock-desk", "b": "lucassynnott/year-left", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "mind-in-chaos/lcd-clock-desk", "b": "noor-shalaby/hijri-days-until", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "mind-in-chaos/lcd-clock-desk", "b": "rcrohmana/classic-clock", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "mind-in-chaos/lcd-clock-desk", "b": "wolfguy001/tty-clock", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "mind-in-chaos/lcd-clock-desk", "b": "madmasx/lcd-clock", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "mind-in-chaos/lcd-clock-desk", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "mind-in-chaos/lcd-clock-desk", "b": "simonschubert/free-games", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "mind-in-chaos/lcd-clock-desk", "b": "simonschubert/today", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "edevsiv/omazap", "b": "bloknayrb/app-categories", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "edevsiv/omazap", "b": "jaquesbody/feed-the-agent", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "edevsiv/omazap", "b": "simonschubert/habits", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 47, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
@@ -4416,7 +4416,7 @@
 {"a": "hdelo0204-crypto/shoebill", "b": "hdelo0204-crypto/tiger", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 48, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "hdelo0204-crypto/shoebill", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 48, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "hdelo0204-crypto/shoebill", "b": "iosue-iulianus/vice-tracker", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 48, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
-{"a": "hdelo0204-crypto/shoebill", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 48, "model": "claude-sonnet", "looks": 0.5, "useful": 0.0}
+{"a": "hdelo0204-crypto/shoebill", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 48, "model": "claude-sonnet", "looks": 0.5, "useful": 0.0}
 {"a": "paulnero/vscode-pets", "b": "reymarch995/cava-visualizer", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 49, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "paulnero/vscode-pets", "b": "edevsiv/artico-agentes", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 49, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "paulnero/vscode-pets", "b": "rcrohmana/stackfall", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 49, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
@@ -4426,7 +4426,7 @@
 {"a": "paulnero/vscode-pets", "b": "madhermit/black-mage", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 49, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
 {"a": "paulnero/vscode-pets", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 49, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "paulnero/vscode-pets", "b": "madmasx/dino", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 49, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
-{"a": "paulnero/vscode-pets", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 49, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
+{"a": "paulnero/vscode-pets", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 49, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
 {"a": "tim-dev-py/spider", "b": "reymarch995/cava-visualizer", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 49, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tim-dev-py/spider", "b": "edevsiv/artico-agentes", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 49, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tim-dev-py/spider", "b": "rcrohmana/stackfall", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 49, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
@@ -4436,7 +4436,7 @@
 {"a": "tim-dev-py/spider", "b": "madhermit/black-mage", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 49, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "tim-dev-py/spider", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 49, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tim-dev-py/spider", "b": "madmasx/dino", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 49, "model": "claude-sonnet", "looks": 0.5, "useful": 0.0}
-{"a": "tim-dev-py/spider", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 49, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "tim-dev-py/spider", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 49, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "landonthegr8/cymatics", "b": "igoruuu/visualizer", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 50, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "landonthegr8/cymatics", "b": "nicomaure/neon-ytdlp", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 50, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
 {"a": "landonthegr8/cymatics", "b": "breadleaves/verse", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 50, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
@@ -4446,7 +4446,7 @@
 {"a": "landonthegr8/cymatics", "b": "simple-rail/toca-discos", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 50, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "landonthegr8/cymatics", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 50, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "landonthegr8/cymatics", "b": "madness807/stargate", "ab": {"looks": "B", "useful": "tie"}, "ba": {"looks": "A", "useful": "A"}, "round": 50, "model": "claude-sonnet", "looks": 0.0, "useful": 0.25}
-{"a": "landonthegr8/cymatics", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 50, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "landonthegr8/cymatics", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 50, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "aniksander/clock", "b": "bloknayrb/app-categories", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 51, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "aniksander/clock", "b": "jaquesbody/feed-the-agent", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 51, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "aniksander/clock", "b": "simonschubert/habits", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 51, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
@@ -4456,7 +4456,7 @@
 {"a": "aniksander/clock", "b": "cipriandrei10/google-calendar", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 51, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
 {"a": "aniksander/clock", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 51, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "aniksander/clock", "b": "vitalii-khomenko/sudoku", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 51, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
-{"a": "aniksander/clock", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 51, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
+{"a": "aniksander/clock", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 51, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
 {"a": "goroh88-ai/battery-temperature", "b": "nkr-404-notfound/bitaxe-gamma-monitor", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 51, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "goroh88-ai/battery-temperature", "b": "idamaprexx-sys/kipas-angin", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 51, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "goroh88-ai/battery-temperature", "b": "landonthegr8/recent20", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 51, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
@@ -4466,7 +4466,7 @@
 {"a": "goroh88-ai/battery-temperature", "b": "simonschubert/fetch", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 51, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "goroh88-ai/battery-temperature", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 51, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "goroh88-ai/battery-temperature", "b": "sthetank/dawgwatch", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 51, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
-{"a": "goroh88-ai/battery-temperature", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 51, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "goroh88-ai/battery-temperature", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 51, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "tuchnyak/globe", "b": "reymarch995/cava-visualizer", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 52, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tuchnyak/globe", "b": "simple-rail/led-falante", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 52, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tuchnyak/globe", "b": "madmasx/duolingo", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "tie"}, "round": 52, "model": "claude-sonnet", "looks": 1.0, "useful": 0.25}
@@ -4476,7 +4476,7 @@
 {"a": "tuchnyak/globe", "b": "madhermit/black-mage", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "tie", "useful": "A"}, "round": 52, "model": "claude-sonnet", "looks": 0.25, "useful": 0.0}
 {"a": "tuchnyak/globe", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 52, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tuchnyak/globe", "b": "vitalii-khomenko/sudoku", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 52, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
-{"a": "tuchnyak/globe", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 52, "model": "claude-sonnet", "looks": 0.5, "useful": 0.0}
+{"a": "tuchnyak/globe", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 52, "model": "claude-sonnet", "looks": 0.5, "useful": 0.0}
 {"a": "sadrec/moscow-air-alert", "b": "fresh3nough/potus", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 52, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "sadrec/moscow-air-alert", "b": "derekross/nostr-inbox", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 52, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "sadrec/moscow-air-alert", "b": "en3r0/bible-verse", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 52, "model": "claude-sonnet", "looks": 0.5, "useful": 0.0}
@@ -4486,7 +4486,7 @@
 {"a": "sadrec/moscow-air-alert", "b": "simonschubert/hacker-news", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 52, "model": "claude-sonnet", "looks": 0.5, "useful": 0.0}
 {"a": "sadrec/moscow-air-alert", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 52, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "sadrec/moscow-air-alert", "b": "aikudev/beach-octopus", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 52, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
-{"a": "sadrec/moscow-air-alert", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 52, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "sadrec/moscow-air-alert", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 52, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "roman-prizrakjj/codex-limits", "b": "zachatrocity/herdr-control", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 52, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "roman-prizrakjj/codex-limits", "b": "ghostonthe3rdfloor/agents", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 52, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "roman-prizrakjj/codex-limits", "b": "thedavidcoen/xai", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 52, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
@@ -4496,7 +4496,7 @@
 {"a": "roman-prizrakjj/codex-limits", "b": "thedavidcoen/terminal-profiles", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 52, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "roman-prizrakjj/codex-limits", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 52, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "roman-prizrakjj/codex-limits", "b": "aikudev/beach-octopus", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "A"}, "round": 52, "model": "claude-sonnet", "looks": 0.0, "useful": 0.5}
-{"a": "roman-prizrakjj/codex-limits", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 52, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "roman-prizrakjj/codex-limits", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 52, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "v-yagutkin/dots", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 52, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "v-yagutkin/dots", "b": "boogercheeseonrye/snes", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 52, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "v-yagutkin/dots", "b": "hdelo0204-crypto/ultimate-tic-tac-toe", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 52, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
@@ -4506,7 +4506,7 @@
 {"a": "v-yagutkin/dots", "b": "vitalii-khomenko/chess", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 52, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "v-yagutkin/dots", "b": "zachatrocity/herdr-control", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 52, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "v-yagutkin/dots", "b": "aikudev/beach-octopus", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "A"}, "round": 52, "model": "claude-sonnet", "looks": 0.0, "useful": 0.5}
-{"a": "v-yagutkin/dots", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 52, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "v-yagutkin/dots", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 52, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "qqq1ew/omagram", "b": "bloknayrb/app-categories", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 52, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "qqq1ew/omagram", "b": "jaquesbody/feed-the-agent", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 52, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "qqq1ew/omagram", "b": "weebowiz/dev-logs", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 52, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
@@ -4516,7 +4516,7 @@
 {"a": "qqq1ew/omagram", "b": "aniksander/clock", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "B"}, "round": 52, "model": "claude-sonnet", "looks": 0.0, "useful": 0.5}
 {"a": "qqq1ew/omagram", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 52, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "qqq1ew/omagram", "b": "simonschubert/free-games", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 52, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
-{"a": "qqq1ew/omagram", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 52, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "qqq1ew/omagram", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 52, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "palvenok/app-folder", "b": "rabfulton/victron", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "tie", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 0.75, "useful": 1.0}
 {"a": "palvenok/app-folder", "b": "im0001gt/tesla", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
 {"a": "palvenok/app-folder", "b": "ghostonthe3rdfloor/paginated-app-dock", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "tie"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 0.75}
@@ -4526,7 +4526,7 @@
 {"a": "palvenok/app-folder", "b": "simonschubert/home-assistant", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
 {"a": "palvenok/app-folder", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "palvenok/app-folder", "b": "cbarland/spreedy", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
-{"a": "palvenok/app-folder", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "palvenok/app-folder", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "tuchnyak/claude-rings", "b": "zachatrocity/herdr-control", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tuchnyak/claude-rings", "b": "kingdompaulo/ai-stars", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tuchnyak/claude-rings", "b": "alorse/claude", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
@@ -4536,7 +4536,7 @@
 {"a": "tuchnyak/claude-rings", "b": "thedavidcoen/terminal-profiles", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 0.5, "useful": 0.0}
 {"a": "tuchnyak/claude-rings", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tuchnyak/claude-rings", "b": "iosue-iulianus/vice-tracker", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
-{"a": "tuchnyak/claude-rings", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "tuchnyak/claude-rings", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "tuchnyak/disk-bars", "b": "nkr-404-notfound/bitaxe-gamma-monitor", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tuchnyak/disk-bars", "b": "gbenselum/dns", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tuchnyak/disk-bars", "b": "rat0sh1/private-space", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
@@ -4546,7 +4546,7 @@
 {"a": "tuchnyak/disk-bars", "b": "simonschubert/fetch", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "tuchnyak/disk-bars", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tuchnyak/disk-bars", "b": "cbarland/spreedy", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
-{"a": "tuchnyak/disk-bars", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "tuchnyak/disk-bars", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "merzeria/distro-news", "b": "fresh3nough/potus", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "merzeria/distro-news", "b": "sadrec/moscow-air-alert", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 0.5}
 {"a": "merzeria/distro-news", "b": "en3r0/bible-verse", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
@@ -4556,7 +4556,7 @@
 {"a": "merzeria/distro-news", "b": "simonschubert/hacker-news", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "merzeria/distro-news", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "merzeria/distro-news", "b": "iosue-iulianus/vice-tracker", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
-{"a": "merzeria/distro-news", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "merzeria/distro-news", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "rene007ry/neon-radio", "b": "igoruuu/visualizer", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "rene007ry/neon-radio", "b": "rabfulton/parliament", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "rene007ry/neon-radio", "b": "breadleaves/verse", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
@@ -4566,7 +4566,7 @@
 {"a": "rene007ry/neon-radio", "b": "simple-rail/toca-discos", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
 {"a": "rene007ry/neon-radio", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "rene007ry/neon-radio", "b": "cbarland/spreedy", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
-{"a": "rene007ry/neon-radio", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
+{"a": "rene007ry/neon-radio", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
 {"a": "tuchnyak/yerevan-air-quality", "b": "arkivx0/radar-wallpaper", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tuchnyak/yerevan-air-quality", "b": "fresh3nough/doomsday-clock", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
 {"a": "tuchnyak/yerevan-air-quality", "b": "arkivx0/nws-radar", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 0.5, "useful": 0.0}
@@ -4576,7 +4576,7 @@
 {"a": "tuchnyak/yerevan-air-quality", "b": "simonschubert/today", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "tuchnyak/yerevan-air-quality", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 53, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tuchnyak/yerevan-air-quality", "b": "rcrohmana/breakout", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
-{"a": "tuchnyak/yerevan-air-quality", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "tuchnyak/yerevan-air-quality", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 53, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "qqq1ew/asf-control", "b": "bloknayrb/app-categories", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "qqq1ew/asf-control", "b": "tusshar2000/ppt-maker", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "qqq1ew/asf-control", "b": "weebowiz/dev-logs", "ab": {"looks": "A", "useful": "tie"}, "ba": {"looks": "B", "useful": "tie"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 0.5}
@@ -4586,7 +4586,7 @@
 {"a": "qqq1ew/asf-control", "b": "aniksander/clock", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "qqq1ew/asf-control", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "qqq1ew/asf-control", "b": "vitalii-khomenko/sudoku", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.5, "useful": 0.0}
-{"a": "qqq1ew/asf-control", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "qqq1ew/asf-control", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "futtawuh/dns-invaders", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "futtawuh/dns-invaders", "b": "boogercheeseonrye/snes", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 0.5}
 {"a": "futtawuh/dns-invaders", "b": "hdelo0204-crypto/ultimate-tic-tac-toe", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "tie"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 0.75}
@@ -4596,7 +4596,7 @@
 {"a": "futtawuh/dns-invaders", "b": "vitalii-khomenko/chess", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "futtawuh/dns-invaders", "b": "zachatrocity/herdr-control", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "futtawuh/dns-invaders", "b": "madness807/stargate", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
-{"a": "futtawuh/dns-invaders", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "futtawuh/dns-invaders", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "tuchnyak/folder", "b": "bloknayrb/app-categories", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tuchnyak/folder", "b": "tusshar2000/ppt-maker", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tuchnyak/folder", "b": "weebowiz/dev-logs", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
@@ -4606,7 +4606,7 @@
 {"a": "tuchnyak/folder", "b": "aniksander/clock", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
 {"a": "tuchnyak/folder", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tuchnyak/folder", "b": "vitalii-khomenko/sudoku", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
-{"a": "tuchnyak/folder", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "tuchnyak/folder", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "tuchnyak/pixel-books", "b": "igoruuu/visualizer", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "tie"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 0.75}
 {"a": "tuchnyak/pixel-books", "b": "rabfulton/parliament", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "tuchnyak/pixel-books", "b": "breadleaves/verse", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
@@ -4616,7 +4616,7 @@
 {"a": "tuchnyak/pixel-books", "b": "simple-rail/toca-discos", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "tuchnyak/pixel-books", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 0.5}
 {"a": "tuchnyak/pixel-books", "b": "vitalii-khomenko/sudoku", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
-{"a": "tuchnyak/pixel-books", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "tuchnyak/pixel-books", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "tuchnyak/pixel-pin", "b": "arkivx0/radar-wallpaper", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "tie"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 0.75}
 {"a": "tuchnyak/pixel-pin", "b": "tuchnyak/yerevan-air-quality", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "tuchnyak/pixel-pin", "b": "simonschubert/earthquakes", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
@@ -4626,7 +4626,7 @@
 {"a": "tuchnyak/pixel-pin", "b": "simonschubert/today", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "tuchnyak/pixel-pin", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tuchnyak/pixel-pin", "b": "vitalii-khomenko/sudoku", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
-{"a": "tuchnyak/pixel-pin", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "tuchnyak/pixel-pin", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "tuchnyak/pixel-taxi", "b": "reymarch995/cava-visualizer", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tuchnyak/pixel-taxi", "b": "simple-rail/led-falante", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "tie"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.75}
 {"a": "tuchnyak/pixel-taxi", "b": "rcrohmana/stackfall", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
@@ -4636,7 +4636,7 @@
 {"a": "tuchnyak/pixel-taxi", "b": "madhermit/black-mage", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "tuchnyak/pixel-taxi", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tuchnyak/pixel-taxi", "b": "cbarland/spreedy", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
-{"a": "tuchnyak/pixel-taxi", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "tuchnyak/pixel-taxi", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "tuchnyak/pixel-vinyl", "b": "igoruuu/visualizer", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tuchnyak/pixel-vinyl", "b": "rabfulton/parliament", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "tuchnyak/pixel-vinyl", "b": "breadleaves/verse", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
@@ -4646,7 +4646,7 @@
 {"a": "tuchnyak/pixel-vinyl", "b": "simple-rail/toca-discos", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "tuchnyak/pixel-vinyl", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tuchnyak/pixel-vinyl", "b": "vitalii-khomenko/sudoku", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
-{"a": "tuchnyak/pixel-vinyl", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "tuchnyak/pixel-vinyl", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "lev333-loh/reel-deck", "b": "igoruuu/visualizer", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "lev333-loh/reel-deck", "b": "rabfulton/parliament", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "lev333-loh/reel-deck", "b": "breadleaves/verse", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
@@ -4656,7 +4656,7 @@
 {"a": "lev333-loh/reel-deck", "b": "simple-rail/toca-discos", "ab": {"looks": "B", "useful": "tie"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 0.5, "useful": 0.75}
 {"a": "lev333-loh/reel-deck", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "lev333-loh/reel-deck", "b": "vitalii-khomenko/sudoku", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
-{"a": "lev333-loh/reel-deck", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
+{"a": "lev333-loh/reel-deck", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
 {"a": "jenekf/shift-calendar", "b": "bloknayrb/app-categories", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "jenekf/shift-calendar", "b": "tusshar2000/ppt-maker", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "jenekf/shift-calendar", "b": "weebowiz/dev-logs", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
@@ -4666,7 +4666,7 @@
 {"a": "jenekf/shift-calendar", "b": "aniksander/clock", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "jenekf/shift-calendar", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "jenekf/shift-calendar", "b": "vitalii-khomenko/sudoku", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
-{"a": "jenekf/shift-calendar", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "jenekf/shift-calendar", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "jenekf/to-do-list", "b": "bloknayrb/app-categories", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "jenekf/to-do-list", "b": "tusshar2000/ppt-maker", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "jenekf/to-do-list", "b": "weebowiz/dev-logs", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
@@ -4676,7 +4676,7 @@
 {"a": "jenekf/to-do-list", "b": "aniksander/clock", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
 {"a": "jenekf/to-do-list", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "jenekf/to-do-list", "b": "vitalii-khomenko/sudoku", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
-{"a": "jenekf/to-do-list", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "jenekf/to-do-list", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 54, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "mikijikipiki/kopilka", "b": "reymarch995/cava-visualizer", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "mikijikipiki/kopilka", "b": "fresh3nough/youtube-volleyball", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "B", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 0.5, "useful": 0.5}
 {"a": "mikijikipiki/kopilka", "b": "madmasx/duolingo", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
@@ -4686,7 +4686,7 @@
 {"a": "mikijikipiki/kopilka", "b": "madhermit/black-mage", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "mikijikipiki/kopilka", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 0.5}
 {"a": "mikijikipiki/kopilka", "b": "cbarland/spreedy", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
-{"a": "mikijikipiki/kopilka", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "mikijikipiki/kopilka", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "fortrest-jr/music-remote", "b": "igoruuu/visualizer", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "fortrest-jr/music-remote", "b": "tuchnyak/pixel-vinyl", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
 {"a": "fortrest-jr/music-remote", "b": "lucypyrefeet/hololive-streams", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 0.5, "useful": 1.0}
@@ -4696,7 +4696,7 @@
 {"a": "fortrest-jr/music-remote", "b": "simple-rail/toca-discos", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 0.5}
 {"a": "fortrest-jr/music-remote", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 0.5}
 {"a": "fortrest-jr/music-remote", "b": "cbarland/spreedy", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
-{"a": "fortrest-jr/music-remote", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "fortrest-jr/music-remote", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "leprosmoar/owl-manager", "b": "nkr-404-notfound/bitaxe-gamma-monitor", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 0.5}
 {"a": "leprosmoar/owl-manager", "b": "justqrius/matrix-terminal", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
 {"a": "leprosmoar/owl-manager", "b": "allapknoafk/arch-wiki", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 0.5}
@@ -4706,7 +4706,7 @@
 {"a": "leprosmoar/owl-manager", "b": "simonschubert/fetch", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "leprosmoar/owl-manager", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "leprosmoar/owl-manager", "b": "cbarland/spreedy", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 0.5}
-{"a": "leprosmoar/owl-manager", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "leprosmoar/owl-manager", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "defiraider/phone-thermal", "b": "nkr-404-notfound/bitaxe-gamma-monitor", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "defiraider/phone-thermal", "b": "justqrius/matrix-terminal", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
 {"a": "defiraider/phone-thermal", "b": "allapknoafk/arch-wiki", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
@@ -4716,7 +4716,7 @@
 {"a": "defiraider/phone-thermal", "b": "simonschubert/fetch", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "defiraider/phone-thermal", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "defiraider/phone-thermal", "b": "cbarland/spreedy", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
-{"a": "defiraider/phone-thermal", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "defiraider/phone-thermal", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "tuchnyak/pixel-crystal", "b": "bloknayrb/app-categories", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tuchnyak/pixel-crystal", "b": "tusshar2000/ppt-maker", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
 {"a": "tuchnyak/pixel-crystal", "b": "daileng/note", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
@@ -4726,7 +4726,7 @@
 {"a": "tuchnyak/pixel-crystal", "b": "aniksander/clock", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "tuchnyak/pixel-crystal", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tuchnyak/pixel-crystal", "b": "madness807/stargate", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 0.5}
-{"a": "tuchnyak/pixel-crystal", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "tuchnyak/pixel-crystal", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "zeddex31/todo", "b": "bloknayrb/app-categories", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "zeddex31/todo", "b": "tusshar2000/ppt-maker", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "zeddex31/todo", "b": "daileng/note", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
@@ -4736,7 +4736,7 @@
 {"a": "zeddex31/todo", "b": "aniksander/clock", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
 {"a": "zeddex31/todo", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "zeddex31/todo", "b": "madness807/stargate", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
-{"a": "zeddex31/todo", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 0.5}
+{"a": "zeddex31/todo", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 0.5}
 {"a": "farzadhayat/week", "b": "bloknayrb/app-categories", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "farzadhayat/week", "b": "tusshar2000/ppt-maker", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "farzadhayat/week", "b": "daileng/note", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
@@ -4746,7 +4746,7 @@
 {"a": "farzadhayat/week", "b": "aniksander/clock", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
 {"a": "farzadhayat/week", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "farzadhayat/week", "b": "madness807/stargate", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
-{"a": "farzadhayat/week", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
+{"a": "farzadhayat/week", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 55, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
 {"a": "idamaprexx-sys/cpu-monitor", "b": "nkr-404-notfound/bitaxe-gamma-monitor", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 56, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "idamaprexx-sys/cpu-monitor", "b": "jrpixel666/layout-saver", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "A"}, "round": 56, "model": "claude-sonnet", "looks": 1.0, "useful": 0.5}
 {"a": "idamaprexx-sys/cpu-monitor", "b": "rat0sh1/private-space", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 56, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
@@ -4803,7 +4803,7 @@
 {"a": "jenekf/clock", "b": "simonschubert/year-progress", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 56, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "jenekf/clock", "b": "gregoftheweb/sky", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "B"}, "round": 56, "model": "claude-sonnet", "looks": 0.0, "useful": 0.5}
 {"a": "jenekf/clock", "b": "itutu-media/imasa", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 56, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
-{"a": "jenekf/clock", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 56, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "jenekf/clock", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 56, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "jenekf/clock", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 56, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "jenekf/clock", "b": "rcrohmana/codex-quota", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 56, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "jenekf/clock", "b": "simonschubert/today", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 56, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
@@ -4953,7 +4953,7 @@
 {"a": "erickwendel/world-clock", "b": "jenekf/clock", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 60, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "erickwendel/world-clock", "b": "rcrohmana/classic-clock", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 60, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "erickwendel/world-clock", "b": "dgtwt/chroma-clock", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 60, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
-{"a": "erickwendel/world-clock", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 60, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "erickwendel/world-clock", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 60, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "erickwendel/world-clock", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 60, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "erickwendel/world-clock", "b": "simonschubert/releases", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 60, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "erickwendel/world-clock", "b": "simonschubert/today", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "tie", "useful": "A"}, "round": 60, "model": "claude-sonnet", "looks": 0.75, "useful": 0.0}
@@ -5106,7 +5106,7 @@
 {"a": "mola-maker/aurora-moon", "b": "madhermit/black-mage", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 62, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "mola-maker/aurora-moon", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 62, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "mola-maker/aurora-moon", "b": "mr-ples/script-launcher", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 62, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
-{"a": "mola-maker/aurora-moon", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 62, "model": "claude-sonnet", "looks": 0.5, "useful": 0.0}
+{"a": "mola-maker/aurora-moon", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 62, "model": "claude-sonnet", "looks": 0.5, "useful": 0.0}
 {"a": "pedroeliascs/chats", "b": "zachatrocity/herdr-control", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 62, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "pedroeliascs/chats", "b": "kingdompaulo/ai-stars", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 62, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "pedroeliascs/chats", "b": "amirinanto-r37/go-limit", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 62, "model": "claude-sonnet", "looks": 0.5, "useful": 1.0}
@@ -5116,7 +5116,7 @@
 {"a": "pedroeliascs/chats", "b": "thedavidcoen/terminal-profiles", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 62, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "pedroeliascs/chats", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 62, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "pedroeliascs/chats", "b": "simonschubert/lobsters", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 62, "model": "claude-sonnet", "looks": 0.5, "useful": 0.0}
-{"a": "pedroeliascs/chats", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 62, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "pedroeliascs/chats", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 62, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "pedroeliascs/terminals", "b": "zachatrocity/herdr-control", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 62, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "pedroeliascs/terminals", "b": "kingdompaulo/ai-stars", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 62, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "pedroeliascs/terminals", "b": "amirinanto-r37/go-limit", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 62, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
@@ -5126,7 +5126,7 @@
 {"a": "pedroeliascs/terminals", "b": "thedavidcoen/terminal-profiles", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "B"}, "round": 62, "model": "claude-sonnet", "looks": 0.0, "useful": 0.5}
 {"a": "pedroeliascs/terminals", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 62, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "pedroeliascs/terminals", "b": "simonschubert/lobsters", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 62, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
-{"a": "pedroeliascs/terminals", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 62, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "pedroeliascs/terminals", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 62, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "pahtinovmn/hourly-frame", "b": "rabfulton/victron", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 63, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "pahtinovmn/hourly-frame", "b": "im0001gt/tesla", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 63, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "pahtinovmn/hourly-frame", "b": "abinanthankv/vacuum", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 63, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
@@ -5176,7 +5176,7 @@
 {"a": "jeboaa/schumann", "b": "simonschubert/today", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 63, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
 {"a": "jeboaa/schumann", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 63, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "jeboaa/schumann", "b": "mr-ples/script-launcher", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 63, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
-{"a": "jeboaa/schumann", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 63, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
+{"a": "jeboaa/schumann", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 63, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
 {"a": "flaviojmendes/stocks", "b": "superjey/carburant", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 63, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "flaviojmendes/stocks", "b": "fresh3nough/tech-funds", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 63, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "flaviojmendes/stocks", "b": "zyanmd/currency", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 63, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
@@ -5203,7 +5203,7 @@
 {"a": "tim-dev-py/flipclock", "b": "noor-shalaby/hijri-days-until", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 64, "model": "claude-sonnet", "looks": 0.5, "useful": 1.0}
 {"a": "tim-dev-py/flipclock", "b": "gregoftheweb/sky", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 64, "model": "claude-sonnet", "looks": 0.5, "useful": 1.0}
 {"a": "tim-dev-py/flipclock", "b": "madmasx/lcd-clock", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 64, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
-{"a": "tim-dev-py/flipclock", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 64, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "tim-dev-py/flipclock", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 64, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "tim-dev-py/flipclock", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 64, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tim-dev-py/flipclock", "b": "jeboaa/magic-globe", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 64, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "tim-dev-py/flipclock", "b": "simonschubert/today", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 64, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
@@ -5216,7 +5216,7 @@
 {"a": "v-yagutkin/sea-battle", "b": "madhermit/black-mage", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 65, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "v-yagutkin/sea-battle", "b": "zachatrocity/herdr-control", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 65, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "v-yagutkin/sea-battle", "b": "qqq1ew/asf-control", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 65, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
-{"a": "v-yagutkin/sea-battle", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 65, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "v-yagutkin/sea-battle", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 65, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "sergeylyadov93-collab/school", "b": "bloknayrb/app-categories", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 66, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "sergeylyadov93-collab/school", "b": "allapknoafk/kiwix", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 66, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "sergeylyadov93-collab/school", "b": "tarikyolak/notes", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 66, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
@@ -5226,7 +5226,7 @@
 {"a": "sergeylyadov93-collab/school", "b": "aniksander/clock", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "A"}, "round": 66, "model": "claude-sonnet", "looks": 0.0, "useful": 0.5}
 {"a": "sergeylyadov93-collab/school", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 66, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "sergeylyadov93-collab/school", "b": "mr-ples/script-launcher", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 66, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
-{"a": "sergeylyadov93-collab/school", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 66, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "sergeylyadov93-collab/school", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 66, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "thefifedawg/vpn-toggle", "b": "nkr-404-notfound/bitaxe-gamma-monitor", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 66, "model": "claude-sonnet", "looks": 0.5, "useful": 1.0}
 {"a": "thefifedawg/vpn-toggle", "b": "idamaprexx-sys/kipas-angin", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 66, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
 {"a": "thefifedawg/vpn-toggle", "b": "rat0sh1/private-space", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 66, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
@@ -5236,7 +5236,7 @@
 {"a": "thefifedawg/vpn-toggle", "b": "simonschubert/fetch", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 66, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
 {"a": "thefifedawg/vpn-toggle", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 66, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "thefifedawg/vpn-toggle", "b": "audrius1986/danfoss-ally", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 66, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
-{"a": "thefifedawg/vpn-toggle", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 66, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "thefifedawg/vpn-toggle", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 66, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "thaf-cgn/app-startfeld", "b": "bloknayrb/app-categories", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 67, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "thaf-cgn/app-startfeld", "b": "allapknoafk/kiwix", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 67, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "thaf-cgn/app-startfeld", "b": "simonschubert/todo", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 67, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
@@ -5246,4 +5246,4 @@
 {"a": "thaf-cgn/app-startfeld", "b": "aniksander/clock", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "A"}, "round": 67, "model": "claude-sonnet", "looks": 0.0, "useful": 0.5}
 {"a": "thaf-cgn/app-startfeld", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 67, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "thaf-cgn/app-startfeld", "b": "mr-ples/script-launcher", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 67, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
-{"a": "thaf-cgn/app-startfeld", "b": "mind-in-chaos/lcd-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 67, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "thaf-cgn/app-startfeld", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 67, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}

@@ -1,6 +1,6 @@
 # The store's widgets, best first, with their Elo, as tools/rank.py rates them; CI publishes them
 # in this order after order.txt's pins, and puts widgets not in it yet in the middle. Generated, don't edit.
-mind-in-chaos/lcd-desk  # 2341
+mind-in-chaos/lcd-clock-desk  # 2341
 simonschubert/today  # 2333
 sougstron/yandex-weather  # 2277
 simple-rail/toca-discos  # 2166
