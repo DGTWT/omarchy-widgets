@@ -734,3 +734,13 @@
 {"a": "iskanderal/old-style-newspapers", "b": "xtalia/empty", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 39, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
 {"a": "iskanderal/old-style-newspapers", "b": "simonschubert/omarchy", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 39, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
 {"a": "iskanderal/old-style-newspapers", "b": "simonschubert/letterpress", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 39, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "aikudev/ascii-music-player", "b": "im0001gt/amp", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 40, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "aikudev/ascii-music-player", "b": "simonschubert/sleeve", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 40, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "aikudev/ascii-music-player", "b": "omnium8/voice-full", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 40, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "aikudev/ascii-music-player", "b": "rystedtcreative/rivian", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 40, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "aikudev/ascii-music-player", "b": "scarsface0/game-deals", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "A"}, "round": 40, "model": "claude-sonnet", "looks": 1.0, "useful": 0.5}
+{"a": "aikudev/ascii-music-player", "b": "zachatrocity/feed", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 40, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
+{"a": "aikudev/ascii-music-player", "b": "hermes-os/glasshaus", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 40, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
+{"a": "aikudev/ascii-music-player", "b": "simonschubert/control", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 40, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
+{"a": "aikudev/ascii-music-player", "b": "zyanmd/nexus", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 40, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
+{"a": "aikudev/ascii-music-player", "b": "simonschubert/letterpress", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 40, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
