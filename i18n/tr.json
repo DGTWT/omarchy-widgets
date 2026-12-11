@@ -4564,6 +4564,14 @@
         "description": "Daily dashboard with a live news feed, weather, web search, and a Linux system and coding agent monitor"
       }
     },
+    "aikudev/ascii-music-player": {
+      "name": "ascii müzik çalar",
+      "description": "Tam ekran, renkli ASCII müzik çalar: albüm kapağı canlı ASCII olarak, kapaktan alınan renk paleti, tepki veren EQ çubukları, eğme paralaksı, ileri sarma, ses ve oynatma kontrolleri.",
+      "source": {
+        "name": "ASCII Music Player",
+        "description": "Full-screen full-color ASCII music player: live album art in ASCII, adaptive color palette from cover art, reactive EQ bars, tilt parallax, seek, volume & transport controls."
+      }
+    },
     "aikudev/music-notification": {
       "name": "müzik bildirim",
       "description": "Tam ekran medya oynatıcı, ses & çıkış kontrolleri ve satır içi yanıt, erteleme ve uygulama filtreli etkileşimli bildirim yöneticisi",

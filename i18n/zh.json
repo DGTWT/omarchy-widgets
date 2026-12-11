@@ -4564,6 +4564,14 @@
         "description": "Daily dashboard with a live news feed, weather, web search, and a Linux system and coding agent monitor"
       }
     },
+    "aikudev/ascii-music-player": {
+      "name": "ascii 音乐播放器",
+      "description": "全屏彩色 ASCII 音乐播放器：专辑封面实时转为 ASCII，配色取自封面，随音乐跳动的均衡器，倾斜视差，拖动进度、音量和播放控制。",
+      "source": {
+        "name": "ASCII Music Player",
+        "description": "Full-screen full-color ASCII music player: live album art in ASCII, adaptive color palette from cover art, reactive EQ bars, tilt parallax, seek, volume & transport controls."
+      }
+    },
     "aikudev/music-notification": {
       "name": "音乐与通知",
       "description": "全屏媒体播放器、音量和输出控制，以及可交互的通知管理器，支持直接回复、稍后提醒和应用筛选",

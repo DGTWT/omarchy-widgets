@@ -4564,6 +4564,14 @@
         "description": "Daily dashboard with a live news feed, weather, web search, and a Linux system and coding agent monitor"
       }
     },
+    "aikudev/ascii-music-player": {
+      "name": "ascii-musikplayer",
+      "description": "Vollbild-Musikplayer in farbiger ASCII-Kunst: Albumcover live als ASCII, Farbpalette aus dem Cover, reagierende EQ-Balken, Neige-Parallaxe, Spulen, Lautstärke und Wiedergabesteuerung.",
+      "source": {
+        "name": "ASCII Music Player",
+        "description": "Full-screen full-color ASCII music player: live album art in ASCII, adaptive color palette from cover art, reactive EQ bars, tilt parallax, seek, volume & transport controls."
+      }
+    },
     "aikudev/music-notification": {
       "name": "musik-benachrichtigungen",
       "description": "Medienplayer im Vollbild, Lautstärke- und Ausgabesteuerung und interaktive Benachrichtigungsverwaltung mit Direktantwort, Schlummern und App-Filtern",
