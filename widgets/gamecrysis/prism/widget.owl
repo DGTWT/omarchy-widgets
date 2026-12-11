@@ -12,7 +12,7 @@ widget "prism" {
   meta {
     owl: 23
     description: "A live spectrum visualizer for VisBridge: twenty palettes, six styles, four backdrops, presets and a settings screen, sized to any tile. Needs the VisBridge app for the live spectrum."
-    version: "1.1.0"
+    version: "1.1.1"
     license: "MIT"
     category: "media"
   }
@@ -251,7 +251,9 @@ widget "prism" {
     || any(target, v => v > 0.02) || any(smooth, v => v > 0.02)
     || (holdPeaks && any(peak, v => v > 0.02))
 
-  fps: moving ? (modes.saver == true ? 20 : (pixel ? 30 : 60)) : 0
+  // The stand-in wave (music without VisBridge, or the demo) needs no more than 30 fps.
+  let standIn = !active && (demo || (idleWave && playing))
+  fps: moving ? (modes.saver == true ? 20 : (pixel || standIn ? 30 : 60)) : 0
 
   on vis each {
     if value != null {

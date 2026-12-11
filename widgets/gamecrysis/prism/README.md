@@ -10,3 +10,7 @@ A live spectrum visualizer for omalauncher: 20 palettes, 6 styles (bars, segment
 Without VisBridge the widget still runs and draws its idle wave or the demo mode; the tile says "VisBridge isn't installed" and offers a button to download it. With it installed, "Open VisBridge" opens the app.
 
 Tap the tile to open the settings screen.
+
+## Credits
+
+The settings screen and the VisBridge hookup build on [live-visualizer](../../lev333-loh/live-visualizer/) by lev333-loh (MIT), who also makes VisBridge.
