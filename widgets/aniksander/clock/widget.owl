@@ -3,11 +3,21 @@ widget "clock" {
   minSize: 3x2
   padding: 12
 
-  meta { owl: 18; description: "A dot-matrix clock: round dot-matrix numerals in the theme's colours, on a dot grid, with the date and next alarm. Tap the time to set an alarm, the date to open the calendar."; version: "2.3.1"; license: "MIT"; category: "productivity" }
+  meta { owl: 18; description: "A dot-matrix clock: round dot-matrix numerals in the theme's colours, on a dot grid, with the date and next alarm. Tap the time to set an alarm, the date to open the calendar."; version: "2.4.0"; license: "MIT"; category: "productivity" }
 
   strings {
     en { alarm: "ALARM" }
+    id { alarm: "ALARM" }
+    es { alarm: "ALARMA" }
+    pt { alarm: "ALARME" }
+    de { alarm: "WECKER" }
+    zh { alarm: "闹钟" }
     ru { alarm: "БУДИЛЬНИК" }
+    ja { alarm: "アラーム" }
+    uk { alarm: "БУДИЛЬНИК" }
+    fr { alarm: "ALARME" }
+    tr { alarm: "ALARM" }
+    it { alarm: "SVEGLIA" }
   }
 
   // No Linux and no commands: the phone's clock and alarm, and one web font

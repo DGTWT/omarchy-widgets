@@ -6,14 +6,221 @@ widget "lcd-clock-desk" {
   meta {
     owl: 18
     description: "Retro LCD desk clock, fork of Madmasx's LCD Digital Clock. Ghosts, night dim, sun, weather, countdowns."
-    version: "3.1.4"
+    version: "3.2.0"
     author: "Mind-in-Chaos"
     license: "MIT"
     category: "time"
   }
 
+  strings {
+    en {
+      sec: "Seconds"; on: "on"; off: "off"; timeFmt: "Time"; h24: "24h"; h12: "12h"
+      dateFmt: "Format"; dateOn: "Date"; auto: "AUTO"; dmy: "DD/MM"; mdy: "MM/DD"
+      lang: "Language"; style: "Font"; clean: "Clean"; retro: "Retro"; tilt: "Tilt"; casio: "Casio"; straight: "Upright"
+      ghost: "Ghosts"; no: "off"; colon: "Colon"; stat: "static"; blink: "blinks"; nosec: "no seconds"
+      sun: "Sunrise/sunset"; ny: "New year"; wx: "Weather"
+      mark: "Days until a date: salary, birthday and more. Day only = monthly; day and month = yearly; a dash = off."
+      markIcon: "Icon"; markDay: "Day"; markMonth: "Month"; test: "Test"
+      geo: "Allow location for weather"; night: "Night dim"
+      by: "Developed by Mind-in-Chaos (Git)"; base: "Based on Madmasx's LCD Digital Clock"
+      note: "Colors follow the active Omarchy theme; nothing is hard-coded."
+      note2: "An ! after a word intensifies it: Rain! = heavy rain, Thunderstorm! = severe storm."
+      // на табло: день недели, погода, Новый год
+      wMon: "MON"; wTue: "TUE"; wWed: "WED"; wThu: "THU"; wFri: "FRI"; wSat: "SAT"; wSun: "SUN"
+      clear: "Clear"; cloudy: "Cloudy"; overcast: "Overcast"; fog: "Fog"; drizzle: "Drizzle"; iceDrizzle: "Freezing drizzle"
+      rain: "Rain"; iceRain: "Freezing rain"; snow: "Snow"; grains: "Snow grains"; shower: "Shower"; snowShower: "Snow showers"
+      storm: "Thunderstorm"; hny: "HNY"
+    }
+    id {
+      sec: "Detik"; on: "aktif"; off: "mati"; timeFmt: "Waktu"; h24: "24j"; h12: "12j"
+      dateFmt: "Format"; dateOn: "Tanggal"; auto: "OTOMATIS"; dmy: "HH/BB"; mdy: "BB/HH"
+      lang: "Bahasa"; style: "Huruf"; clean: "Bersih"; retro: "Retro"; tilt: "Miring"; casio: "Casio"; straight: "Tegak"
+      ghost: "Bayangan"; no: "mati"; colon: "Titik dua"; stat: "diam"; blink: "berkedip"; nosec: "tanpa detik"
+      sun: "Terbit/terbenam"; ny: "Tahun baru"; wx: "Cuaca"
+      mark: "Hari menuju tanggal: gajian, ulang tahun, dan lainnya. Hanya hari = tiap bulan; hari dan bulan = tiap tahun; tanda pisah = mati."
+      markIcon: "Ikon"; markDay: "Hari"; markMonth: "Bulan"; test: "Tes"
+      geo: "Izinkan lokasi untuk cuaca"; night: "Redup malam"
+      by: "Dibuat oleh Mind-in-Chaos (Git)"; base: "Berdasarkan LCD Digital Clock karya Madmasx"
+      note: "Warna mengikuti tema Omarchy yang aktif; tidak ada yang dipatok di kode."
+      note2: "Tanda ! setelah kata menguatkannya: Hujan! = hujan lebat, Badai petir! = badai petir hebat."
+      wMon: "SEN"; wTue: "SEL"; wWed: "RAB"; wThu: "KAM"; wFri: "JUM"; wSat: "SAB"; wSun: "MIN"
+      clear: "Cerah"; cloudy: "Berawan"; overcast: "Mendung"; fog: "Kabut"; drizzle: "Gerimis"; iceDrizzle: "Gerimis beku"
+      rain: "Hujan"; iceRain: "Hujan beku"; snow: "Salju"; grains: "Butir salju"; shower: "Hujan lokal"; snowShower: "Hujan salju"
+      storm: "Badai petir"; hny: "THN BARU"
+    }
+    es {
+      sec: "Segundos"; on: "sí"; off: "no"; timeFmt: "Hora"; h24: "24h"; h12: "12h"
+      dateFmt: "Formato"; dateOn: "Fecha"; auto: "Auto"; dmy: "DD/MM"; mdy: "MM/DD"
+      lang: "Idioma"; style: "Fuente"; clean: "Limpia"; retro: "Retro"; tilt: "Inclinación"; casio: "Casio"; straight: "Recto"
+      ghost: "Fantasmas"; no: "no"; colon: "Separador"; stat: "fijo"; blink: "parpadea"; nosec: "sin segundos"
+      sun: "Salida/puesta"; ny: "Año nuevo"; wx: "Clima"
+      mark: "Días hasta la fecha: sueldo, cumpleaños y demás. Solo el día = cada mes; día y mes = cada año; el guion = apagado."
+      markIcon: "Icono"; markDay: "Día"; markMonth: "Mes"; test: "Prueba"
+      geo: "Permitir la ubicación para el clima"; night: "Atenuación"
+      by: "Desarrollado por Mind-in-Chaos (Git)"; base: "Basado en el reloj LCD Digital Clock de Madmasx"
+      note: "Los colores se adaptan automáticamente al tema activo de Omarchy."
+      note2: "«!» tras la palabra refuerza: Lluvia! = lluvia fuerte, Tormenta! = tormenta fuerte."
+      wMon: "LUN"; wTue: "MAR"; wWed: "MIE"; wThu: "JUE"; wFri: "VIE"; wSat: "SAB"; wSun: "DOM"
+      clear: "Sol"; cloudy: "Nubes"; overcast: "Nublado"; fog: "Niebla"; drizzle: "Llovizna"; iceDrizzle: "Llovizna helada"
+      rain: "Lluvia"; iceRain: "Lluvia helada"; snow: "Nieve"; grains: "Granizo"; shower: "Chubasco"; snowShower: "Nevada"
+      storm: "Tormenta"; hny: "AÑO"
+    }
+    pt {
+      sec: "Segundos"; on: "sim"; off: "não"; timeFmt: "Hora"; h24: "24h"; h12: "12h"
+      dateFmt: "Formato"; dateOn: "Data"; auto: "Auto"; dmy: "DD/MM"; mdy: "MM/DD"
+      lang: "Idioma"; style: "Fonte"; clean: "Limpa"; retro: "Retrô"; tilt: "Inclinação"; casio: "Casio"; straight: "Reto"
+      ghost: "Fantasmas"; no: "não"; colon: "Dois-pontos"; stat: "fixo"; blink: "pisca"; nosec: "sem segundos"
+      sun: "Nascer/pôr do sol"; ny: "Ano novo"; wx: "Clima"
+      mark: "Dias até uma data: salário, aniversário e mais. Só o dia = todo mês; dia e mês = todo ano; o traço = desligado."
+      markIcon: "Ícone"; markDay: "Dia"; markMonth: "Mês"; test: "Teste"
+      geo: "Permitir a localização para o clima"; night: "Escurecer à noite"
+      by: "Desenvolvido por Mind-in-Chaos (Git)"; base: "Baseado no LCD Digital Clock de Madmasx"
+      note: "As cores seguem o tema ativo do Omarchy; nada é fixo no código."
+      note2: "Um ! depois da palavra reforça: Chuva! = chuva forte, Trovoada! = trovoada forte."
+      wMon: "SEG"; wTue: "TER"; wWed: "QUA"; wThu: "QUI"; wFri: "SEX"; wSat: "SÁB"; wSun: "DOM"
+      clear: "Limpo"; cloudy: "Nublado"; overcast: "Encoberto"; fog: "Nevoeiro"; drizzle: "Chuvisco"; iceDrizzle: "Chuvisco gelado"
+      rain: "Chuva"; iceRain: "Chuva gelada"; snow: "Neve"; grains: "Neve granulada"; shower: "Aguaceiro"; snowShower: "Nevada"
+      storm: "Trovoada"; hny: "ANO"
+    }
+    de {
+      sec: "Sekunden"; on: "an"; off: "aus"; timeFmt: "Zeit"; h24: "24h"; h12: "12h"
+      dateFmt: "Format"; dateOn: "Datum"; auto: "AUTO"; dmy: "TT/MM"; mdy: "MM/TT"
+      lang: "Sprache"; style: "Schrift"; clean: "Schlicht"; retro: "Retro"; tilt: "Neigung"; casio: "Casio"; straight: "Gerade"
+      ghost: "Geister"; no: "aus"; colon: "Doppelpunkt"; stat: "fest"; blink: "blinkt"; nosec: "ohne Sekunden"
+      sun: "Sonne auf/unter"; ny: "Neujahr"; wx: "Wetter"
+      mark: "Tage bis zu einem Datum: Gehalt, Geburtstag und mehr. Nur Tag = monatlich; Tag und Monat = jährlich; Strich = aus."
+      markIcon: "Symbol"; markDay: "Tag"; markMonth: "Monat"; test: "Test"
+      geo: "Standort fürs Wetter erlauben"; night: "Nachtdimmung"
+      by: "Entwickelt von Mind-in-Chaos (Git)"; base: "Basiert auf Madmasx' LCD Digital Clock"
+      note: "Die Farben folgen dem aktiven Omarchy-Theme; nichts ist fest eingebaut."
+      note2: "Ein ! nach dem Wort verstärkt es: Regen! = Starkregen, Gewitter! = schweres Gewitter."
+      wMon: "MO"; wTue: "DI"; wWed: "MI"; wThu: "DO"; wFri: "FR"; wSat: "SA"; wSun: "SO"
+      clear: "Klar"; cloudy: "Bewölkt"; overcast: "Bedeckt"; fog: "Nebel"; drizzle: "Niesel"; iceDrizzle: "Eisniesel"
+      rain: "Regen"; iceRain: "Eisregen"; snow: "Schnee"; grains: "Griesel"; shower: "Schauer"; snowShower: "Schneeschauer"
+      storm: "Gewitter"; hny: "NEUJAHR"
+    }
+    zh {
+      sec: "秒"; on: "开"; off: "关"; timeFmt: "时间"; h24: "24小时"; h12: "12小时"
+      dateFmt: "格式"; dateOn: "日期"; auto: "自动"; dmy: "日/月"; mdy: "月/日"
+      lang: "语言"; style: "字体"; clean: "简洁"; retro: "复古"; tilt: "倾斜"; casio: "卡西欧"; straight: "竖直"
+      ghost: "残影"; no: "关"; colon: "冒号"; stat: "常亮"; blink: "闪烁"; nosec: "无秒时闪"
+      sun: "日出/日落"; ny: "新年"; wx: "天气"
+      mark: "距某日的天数：发薪日、生日等。只选日 = 每月；选日和月 = 每年；横线 = 关闭。"
+      markIcon: "图标"; markDay: "日"; markMonth: "月"; test: "测试"
+      geo: "允许定位以显示天气"; night: "夜间调暗"
+      by: "由 Mind-in-Chaos 开发 (Git)"; base: "基于 Madmasx 的 LCD Digital Clock"
+      note: "颜色跟随当前的 Omarchy 主题，没有写死的颜色。"
+      note2: "词后的 ! 表示更强：雨! = 大雨，雷暴! = 强雷暴。"
+      wMon: "周一"; wTue: "周二"; wWed: "周三"; wThu: "周四"; wFri: "周五"; wSat: "周六"; wSun: "周日"
+      clear: "晴"; cloudy: "多云"; overcast: "阴"; fog: "雾"; drizzle: "毛毛雨"; iceDrizzle: "冻毛毛雨"
+      rain: "雨"; iceRain: "冻雨"; snow: "雪"; grains: "米雪"; shower: "阵雨"; snowShower: "阵雪"
+      storm: "雷暴"; hny: "新年"
+    }
+    ru {
+      sec: "Секунды"; on: "вкл"; off: "выкл"; timeFmt: "Время"; h24: "24ч"; h12: "12ч"
+      dateFmt: "Формат"; dateOn: "Дата"; auto: "АВТО"; dmy: "ДД/ММ"; mdy: "ММ/ДД"
+      lang: "Язык"; style: "Шрифт"; clean: "Чистый"; retro: "Ретро"; tilt: "Наклон"; casio: "Касио"; straight: "Прямо"
+      ghost: "Призраки"; no: "нет"; colon: "Двоеточие"; stat: "статично"; blink: "мигает"; nosec: "без секунд"
+      sun: "Восход/закат"; ny: "До НГ"; wx: "Погода"
+      mark: "Дни до события: зарплата, день рождения и прочее. Выбран только день — ежемесячный цикл; день и месяц — ежегодно; прочерк — выключено."
+      markIcon: "Иконка"; markDay: "День"; markMonth: "Месяц"; test: "Тест"
+      geo: "Разрешить геолокацию для погоды"; night: "Затемнение"
+      by: "Разработано Mind-in-Chaos (Git)"; base: "За основу взяты часы LCD Digital Clock от Madmasx"
+      note: "Цвета подстраиваются под активную тему Omarchy."
+      note2: "«!» после слова — усиление: Дождь! = сильный дождь, Гроза! = сильная гроза."
+      wMon: "ПН"; wTue: "ВТ"; wWed: "СР"; wThu: "ЧТ"; wFri: "ПТ"; wSat: "СБ"; wSun: "ВС"
+      clear: "Ясно"; cloudy: "Облачно"; overcast: "Пасмурно"; fog: "Туман"; drizzle: "Морось"; iceDrizzle: "Ледяная морось"
+      rain: "Дождь"; iceRain: "Ледяной дождь"; snow: "Снег"; grains: "Крупа"; shower: "Ливень"; snowShower: "Снегопад"
+      storm: "Гроза"; hny: "НГ"
+    }
+    ja {
+      sec: "秒"; on: "オン"; off: "オフ"; timeFmt: "時刻"; h24: "24時間"; h12: "12時間"
+      dateFmt: "形式"; dateOn: "日付"; auto: "自動"; dmy: "日/月"; mdy: "月/日"
+      lang: "言語"; style: "フォント"; clean: "シンプル"; retro: "レトロ"; tilt: "傾き"; casio: "カシオ"; straight: "まっすぐ"
+      ghost: "ゴースト"; no: "オフ"; colon: "コロン"; stat: "点灯"; blink: "点滅"; nosec: "秒なし時"
+      sun: "日の出/日の入り"; ny: "新年"; wx: "天気"
+      mark: "記念日までの日数：給料日、誕生日など。日だけ = 毎月、日と月 = 毎年、ダッシュ = オフ。"
+      markIcon: "アイコン"; markDay: "日"; markMonth: "月"; test: "テスト"
+      geo: "天気のために位置情報を許可"; night: "夜間減光"
+      by: "開発: Mind-in-Chaos (Git)"; base: "Madmasx の LCD Digital Clock がベース"
+      note: "色は使用中の Omarchy テーマに合わせて変わります。"
+      note2: "語の後の ! は強さを表します：雨! = 大雨、雷雨! = 激しい雷雨。"
+      wMon: "月"; wTue: "火"; wWed: "水"; wThu: "木"; wFri: "金"; wSat: "土"; wSun: "日"
+      clear: "晴れ"; cloudy: "薄曇り"; overcast: "曇り"; fog: "霧"; drizzle: "霧雨"; iceDrizzle: "凍る霧雨"
+      rain: "雨"; iceRain: "凍る雨"; snow: "雪"; grains: "霧雪"; shower: "にわか雨"; snowShower: "にわか雪"
+      storm: "雷雨"; hny: "新年"
+    }
+    uk {
+      sec: "Секунди"; on: "увімк"; off: "вимк"; timeFmt: "Час"; h24: "24г"; h12: "12г"
+      dateFmt: "Формат"; dateOn: "Дата"; auto: "АВТО"; dmy: "ДД/ММ"; mdy: "ММ/ДД"
+      lang: "Мова"; style: "Шрифт"; clean: "Чистий"; retro: "Ретро"; tilt: "Нахил"; casio: "Касіо"; straight: "Прямо"
+      ghost: "Привиди"; no: "ні"; colon: "Двокрапка"; stat: "статично"; blink: "блимає"; nosec: "без секунд"
+      sun: "Схід/захід"; ny: "До НР"; wx: "Погода"
+      mark: "Дні до події: зарплата, день народження тощо. Вибрано лише день — щомісяця; день і місяць — щороку; прочерк — вимкнено."
+      markIcon: "Іконка"; markDay: "День"; markMonth: "Місяць"; test: "Тест"
+      geo: "Дозволити геолокацію для погоди"; night: "Затемнення"
+      by: "Розроблено Mind-in-Chaos (Git)"; base: "За основу взято годинник LCD Digital Clock від Madmasx"
+      note: "Кольори підлаштовуються під активну тему Omarchy."
+      note2: "«!» після слова — посилення: Дощ! = сильний дощ, Гроза! = сильна гроза."
+      wMon: "ПН"; wTue: "ВТ"; wWed: "СР"; wThu: "ЧТ"; wFri: "ПТ"; wSat: "СБ"; wSun: "НД"
+      clear: "Ясно"; cloudy: "Хмарно"; overcast: "Похмуро"; fog: "Туман"; drizzle: "Мряка"; iceDrizzle: "Крижана мряка"
+      rain: "Дощ"; iceRain: "Крижаний дощ"; snow: "Сніг"; grains: "Крупа"; shower: "Злива"; snowShower: "Снігопад"
+      storm: "Гроза"; hny: "НР"
+    }
+    fr {
+      sec: "Secondes"; on: "oui"; off: "non"; timeFmt: "Heure"; h24: "24h"; h12: "12h"
+      dateFmt: "Format"; dateOn: "Date"; auto: "AUTO"; dmy: "JJ/MM"; mdy: "MM/JJ"
+      lang: "Langue"; style: "Police"; clean: "Nette"; retro: "Rétro"; tilt: "Inclinaison"; casio: "Casio"; straight: "Droite"
+      ghost: "Fantômes"; no: "non"; colon: "Deux-points"; stat: "fixe"; blink: "clignote"; nosec: "sans secondes"
+      sun: "Lever/coucher"; ny: "Nouvel an"; wx: "Météo"
+      mark: "Jours avant une date : salaire, anniversaire, etc. Jour seul = chaque mois ; jour et mois = chaque année ; tiret = désactivé."
+      markIcon: "Icône"; markDay: "Jour"; markMonth: "Mois"; test: "Test"
+      geo: "Autoriser la position pour la météo"; night: "Atténuation nuit"
+      by: "Développé par Mind-in-Chaos (Git)"; base: "Basé sur LCD Digital Clock de Madmasx"
+      note: "Les couleurs suivent le thème Omarchy actif ; rien n'est codé en dur."
+      note2: "Un ! après le mot l'intensifie : Pluie! = forte pluie, Orage! = violent orage."
+      wMon: "LUN"; wTue: "MAR"; wWed: "MER"; wThu: "JEU"; wFri: "VEN"; wSat: "SAM"; wSun: "DIM"
+      clear: "Dégagé"; cloudy: "Nuageux"; overcast: "Couvert"; fog: "Brouillard"; drizzle: "Bruine"; iceDrizzle: "Bruine givrante"
+      rain: "Pluie"; iceRain: "Pluie givrante"; snow: "Neige"; grains: "Grésil"; shower: "Averse"; snowShower: "Averse de neige"
+      storm: "Orage"; hny: "NOUVEL AN"
+    }
+    tr {
+      sec: "Saniye"; on: "açık"; off: "kapalı"; timeFmt: "Saat"; h24: "24s"; h12: "12s"
+      dateFmt: "Biçim"; dateOn: "Tarih"; auto: "OTO"; dmy: "GG/AA"; mdy: "AA/GG"
+      lang: "Dil"; style: "Yazı tipi"; clean: "Sade"; retro: "Retro"; tilt: "Eğim"; casio: "Casio"; straight: "Düz"
+      ghost: "Hayalet"; no: "kapalı"; colon: "İki nokta"; stat: "sabit"; blink: "yanıp söner"; nosec: "saniyesiz"
+      sun: "Gün doğumu/batımı"; ny: "Yılbaşı"; wx: "Hava"
+      mark: "Bir tarihe kalan gün: maaş, doğum günü ve dahası. Yalnızca gün = her ay; gün ve ay = her yıl; tire = kapalı."
+      markIcon: "Simge"; markDay: "Gün"; markMonth: "Ay"; test: "Test"
+      geo: "Hava durumu için konuma izin ver"; night: "Gece karartma"
+      by: "Geliştiren: Mind-in-Chaos (Git)"; base: "Madmasx'in LCD Digital Clock saatine dayanır"
+      note: "Renkler etkin Omarchy temasını izler; hiçbiri sabit değil."
+      note2: "Kelimeden sonraki ! şiddeti gösterir: Yağmur! = şiddetli yağmur, Fırtına! = şiddetli fırtına."
+      wMon: "PZT"; wTue: "SAL"; wWed: "ÇAR"; wThu: "PER"; wFri: "CUM"; wSat: "CMT"; wSun: "PAZ"
+      clear: "Açık"; cloudy: "Bulutlu"; overcast: "Kapalı"; fog: "Sis"; drizzle: "Çisenti"; iceDrizzle: "Donan çisenti"
+      rain: "Yağmur"; iceRain: "Donan yağmur"; snow: "Kar"; grains: "Kar tanesi"; shower: "Sağanak"; snowShower: "Kar sağanağı"
+      storm: "Fırtına"; hny: "YENİ YIL"
+    }
+    it {
+      sec: "Secondi"; on: "sì"; off: "no"; timeFmt: "Ora"; h24: "24h"; h12: "12h"
+      dateFmt: "Formato"; dateOn: "Data"; auto: "AUTO"; dmy: "GG/MM"; mdy: "MM/GG"
+      lang: "Lingua"; style: "Carattere"; clean: "Pulito"; retro: "Retrò"; tilt: "Inclinazione"; casio: "Casio"; straight: "Dritto"
+      ghost: "Fantasmi"; no: "no"; colon: "Due punti"; stat: "fissi"; blink: "lampeggiano"; nosec: "senza secondi"
+      sun: "Alba/tramonto"; ny: "Capodanno"; wx: "Meteo"
+      mark: "Giorni a una data: stipendio, compleanno e altro. Solo il giorno = ogni mese; giorno e mese = ogni anno; il trattino = spento."
+      markIcon: "Icona"; markDay: "Giorno"; markMonth: "Mese"; test: "Test"
+      geo: "Consenti la posizione per il meteo"; night: "Attenua di notte"
+      by: "Sviluppato da Mind-in-Chaos (Git)"; base: "Basato su LCD Digital Clock di Madmasx"
+      note: "I colori seguono il tema Omarchy attivo; niente è fisso nel codice."
+      note2: "Un ! dopo la parola la rafforza: Pioggia! = pioggia forte, Temporale! = temporale forte."
+      wMon: "LUN"; wTue: "MAR"; wWed: "MER"; wThu: "GIO"; wFri: "VEN"; wSat: "SAB"; wSun: "DOM"
+      clear: "Sereno"; cloudy: "Nuvoloso"; overcast: "Coperto"; fog: "Nebbia"; drizzle: "Pioviggine"; iceDrizzle: "Pioviggine gelata"
+      rain: "Pioggia"; iceRain: "Pioggia gelata"; snow: "Neve"; grains: "Nevischio"; shower: "Rovescio"; snowShower: "Rovescio di neve"
+      storm: "Temporale"; hny: "CAPODANNO"
+    }
+  }
+
   source now = clock every 1s
-  source sys = android.system every 5m
 
   // Живая погода (температура, влажность), восход и закат — всё нативно, из
   // Android, без Linux: координаты телефона (android.location), запасной путь —
@@ -33,7 +240,7 @@ widget "lcd-clock-desk" {
   state useTilt = true persist
   state ghostMode = "1" persist      // призрачная разметка: нет / 1 — еле заметно / 2 — ощутимо / 3 — ярче
   state textStyle = "clean" persist  // "clean" | "segment"
-  state langPref = "auto" persist    // "auto" | "ru" | "es" | "en"
+  state langPref = "auto" persist    // "auto" — язык телефона | "en" — слова на табло по-английски
   state colonBlink = "nosec" persist // "off" | "on" | "nosec" — мигание двоеточия
   state nightMode = "off" persist    // ночное затемнение: нет / 1 — слабое / 2 — сильное
   state showSun = true persist       // ячейки восхода и заката
@@ -45,19 +252,16 @@ widget "lcd-clock-desk" {
   state markMonth = 0 persist        // месяц события: 0 — ежемесячный цикл
   state testOn = false               // тест: демо-кадры на плитке, по кадру в секунду
 
-  // ---- Определение языка (системного или выбранного вручную) ----
-  let rawLocale = sys == null ? "" : (sys.locale ?? "")
-  let loc = lower(rawLocale)
-  let autoRu = startsWith(loc, "ru") || startsWith(loc, "rus")
-  let autoEs = !autoRu && (startsWith(loc, "es") || startsWith(loc, "spa"))
-  // Пустая локаль → английский; остальной неизвестный язык → английский
-  let autoLang = autoRu ? "ru" : (autoEs ? "es" : "en")
-  let lang = langPref == "auto" ? (trim(rawLocale) == "" ? "en" : autoLang) : langPref
-  let isRu = lang == "ru"
-  let isEs = lang == "es"
-  let langName = lang == "ru" ? "РУС" : (lang == "es" ? "ESP" : "ENG")
+  // ---- Язык: тексты из strings идут на языке телефона ----
+  // Слова на табло (день недели, погода, НГ) можно оставить английскими.
+  // Ретро-шрифт рисует только латиницу и кириллицу: для китайского и японского
+  // он берёт английские слова.
+  let cjk = lang() == "zh" || lang() == "ja"
+  let lcdEn = langPref == "en" || (cjk && textStyle != "clean")
+  let lcdWide = cjk && !lcdEn
+  let langName = lcdEn ? "ENG" : upper(lang())
 
-  let isDmy = dateOrder == "auto" ? (isRu || isEs) : (dateOrder == "dmy")
+  let isDmy = dateOrder == "auto" ? !(lang() == "en" || cjk) : (dateOrder == "dmy")
 
   // ---- Значения времени ----
   let h24 = num(fmtTime(now, "H"))
@@ -72,20 +276,11 @@ widget "lcd-clock-desk" {
   let secondStr = secondNum < 10 ? "0" + str(secondNum) : str(secondNum)
 
   // ---- День недели и дата на языке виджета ----
-  // fmtTime отдаёт сокращение на языке телефона; приводим его к каноничному
-  // английскому коду (понимая английские, испанские и русские варианты),
-  // а дальше рисуем название на выбранном языке.
-  let wdRaw = upper(fmtTime(now, "EEE"))
-  let wdAsc = replace(replace(replace(replace(replace(wdRaw, "Á", "A"), "É", "E"), "Í", "I"), "Ó", "O"), "Ú", "U")
-  let wdCanon = get({
-    "MON":"MON","TUE":"TUE","WED":"WED","THU":"THU","FRI":"FRI","SAT":"SAT","SUN":"SUN",
-    "LUN":"MON","MAR":"TUE","MIE":"WED","JUE":"THU","VIE":"FRI","SAB":"SAT","DOM":"SUN",
-    "ПН":"MON","ВТ":"TUE","СР":"WED","ЧТ":"THU","ПТ":"FRI","СБ":"SAT","ВС":"SUN",
-    "Пн":"MON","Вт":"TUE","Ср":"WED","Чт":"THU","Пт":"FRI","Сб":"SAT","Вс":"SUN"
-  }, wdAsc, "MON")
-  let wdRu = { "MON":"ПН","TUE":"ВТ","WED":"СР","THU":"ЧТ","FRI":"ПТ","SAT":"СБ","SUN":"ВС" }
-  let wdEs = { "MON":"LUN","TUE":"MAR","WED":"MIE","THU":"JUE","FRI":"VIE","SAT":"SAB","SUN":"DOM" }
-  let weekday = isRu ? get(wdRu, wdCanon, "ПН") : (isEs ? get(wdEs, wdCanon, "LUN") : wdCanon)
+  // Английское сокращение берётся у fmtTime с языком "en" — оно одно на любом
+  // телефоне; дальше рисуем название из strings.
+  let wdCanon = upper(fmtTime(now, "EEE", null, "en"))
+  let wdLoc = { "MON": str.wMon, "TUE": str.wTue, "WED": str.wWed, "THU": str.wThu, "FRI": str.wFri, "SAT": str.wSat, "SUN": str.wSun }
+  let weekday = lcdEn ? wdCanon : get(wdLoc, wdCanon, str.wMon)
   let month = fmtTime(now, "MM")
   let dayNum = fmtTime(now, "dd")
   let dateNumStr = isDmy ? dayNum + "/" + month : month + "/" + dayNum
@@ -96,21 +291,13 @@ widget "lcd-clock-desk" {
   let wcode = wnow == null ? null : num(wnow.weather_code)
   let humP = wnow == null ? null : num(wnow.relative_humidity_2m)
 
-  let wmapRu = {
-    "0":"Ясно", "1":"Ясно", "2":"Облачно", "3":"Пасмурно",
-    "45":"Туман", "48":"Туман", "51":"Морось", "53":"Морось", "55":"Морось",
-    "56":"Ледяная морось", "57":"Ледяная морось", "61":"Дождь", "63":"Дождь", "65":"Дождь!",
-    "66":"Ледяной дождь", "67":"Ледяной дождь", "71":"Снег", "73":"Снег", "75":"Снег!",
-    "77":"Крупа", "80":"Ливень", "81":"Ливень", "82":"Ливень!",
-    "85":"Снегопад", "86":"Снегопад", "95":"Гроза", "96":"Гроза!", "99":"Гроза!"
-  }
-  let wmapEs = {
-    "0":"Sol", "1":"Sol", "2":"Nubes", "3":"Nublado",
-    "45":"Niebla", "48":"Niebla", "51":"Llovizna", "53":"Llovizna", "55":"Llovizna",
-    "56":"Llovizna helada", "57":"Llovizna helada", "61":"Lluvia", "63":"Lluvia", "65":"Lluvia!",
-    "66":"Lluvia helada", "67":"Lluvia helada", "71":"Nieve", "73":"Nieve", "75":"Nieve!",
-    "77":"Granizo", "80":"Chubasco", "81":"Chubasco", "82":"Chubasco!",
-    "85":"Nevada", "86":"Nevada", "95":"Tormenta", "96":"Tormenta!", "99":"Tormenta!"
+  let wmapLoc = {
+    "0":str.clear, "1":str.clear, "2":str.cloudy, "3":str.overcast,
+    "45":str.fog, "48":str.fog, "51":str.drizzle, "53":str.drizzle, "55":str.drizzle,
+    "56":str.iceDrizzle, "57":str.iceDrizzle, "61":str.rain, "63":str.rain, "65":str.rain + "!",
+    "66":str.iceRain, "67":str.iceRain, "71":str.snow, "73":str.snow, "75":str.snow + "!",
+    "77":str.grains, "80":str.shower, "81":str.shower, "82":str.shower + "!",
+    "85":str.snowShower, "86":str.snowShower, "95":str.storm, "96":str.storm + "!", "99":str.storm + "!"
   }
   let wmapEn = {
     "0":"Clear", "1":"Clear", "2":"Cloudy", "3":"Overcast",
@@ -120,8 +307,8 @@ widget "lcd-clock-desk" {
     "77":"Snow grains", "80":"Shower", "81":"Shower", "82":"Shower!",
     "85":"Snow showers", "86":"Snow showers", "95":"Thunderstorm", "96":"Thunderstorm!", "99":"Thunderstorm!"
   }
-  let wmap = isRu ? wmapRu : (isEs ? wmapEs : wmapEn)
-  let condDefault = isRu ? "Ясно" : (isEs ? "Despejado" : "Clear")
+  let wmap = lcdEn ? wmapEn : wmapLoc
+  let condDefault = lcdEn ? "Clear" : str.clear
 
   // ---- Солнце: восход/закат и день/ночь для иконок ----
   let dly = met == null ? null : met.daily
@@ -189,7 +376,11 @@ widget "lcd-clock-desk" {
     "0":"abcdef","1":"bc","2":"abdeg","3":"abcdg","4":"bcfg","5":"acdfg","6":"acdefg","7":"abc","8":"abcdefg","9":"abcdfg","-":"g",
     "A":"abcefg","B":"cdefg","C":"adef","D":"bcdeg","E":"adefg","F":"aefg","G":"acdef","H":"bcefg","I":"bc","J":"bcd","K":"ef","L":"def","M":"bcef","N":"bcef","O":"abcdef","P":"abefg","Q":"abcfg","R":"abefg","S":"acdfg","T":"defg","U":"bcdef","V":"","W":"bcef","X":"","Y":"bcdfg","Z":"abdeg",
     "А":"abcefg","Б":"acdefg","В":"abcdefg","Г":"aef","Д":"","Е":"adefg","З":"abcdg","Ж":"fbce","И":"bcef","Й":"bcef","К":"ef","Л":"abc","М":"bcef","Н":"bcefg","О":"abcdef","П":"abcef","Р":"abefg","С":"adef","Т":"a","У":"","Ф":"abcdef","Х":"","Ц":"bcdef","Ч":"bcfg","Ш":"bcdef","Ь":"cdefg","Я":"abcfg",
-    "Ñ":"bcef", ":":"", "!":""
+    "Ñ":"bcef", ":":"", "!":"",
+    // буквы с диакритикой рисуются как базовые; украинские І/Ї/Є/Ґ и Щ
+    "Á":"abcefg","À":"abcefg","Â":"abcefg","Ã":"abcefg","Ä":"abcefg","Ç":"adef","É":"adefg","È":"adefg","Ê":"adefg","Ë":"adefg",
+    "Í":"bc","Î":"bc","İ":"bc","Ó":"abcdef","Ô":"abcdef","Õ":"abcdef","Ö":"abcdef","Ú":"bcdef","Ù":"bcdef","Û":"bcdef","Ü":"bcdef",
+    "Ğ":"acdef","Ş":"acdfg","І":"bc","Ї":"bc","Є":"adefg","Ґ":"aef","Ё":"adefg","Щ":"bcdef"
   }
   let segExtra = {
     "K": [[0, 0.5, 1, 0], [0, 0.5, 1, 1]],
@@ -214,7 +405,8 @@ widget "lcd-clock-desk" {
     "Ñ": [[0, 0, 1, 1], [0.3, 0.08, 0.7, 0.2]],
     ":": [[0.5, 0.18, 0.5, 0.4], [0.5, 0.6, 0.5, 0.82]],
     "!": [[0.5, 0.06, 0.5, 0.52], [0.5, 0.72, 0.5, 0.78]],
-    "Ц": [[0.85, 0.55, 1, 0.95]]
+    "Ц": [[0.85, 0.55, 1, 0.95]],
+    "Щ": [[0.85, 0.55, 1, 0.95]]
   }
 
   // Цвета считаются из активной темы Omarchy; ночью (22:00–7:00) можно
@@ -320,7 +512,7 @@ widget "lcd-clock-desk" {
   let sunBv = sunEff ? (fr != null ? (fr.sun == null ? null : sub(fr.sun, 6, 11)) : sunBr) : null
   let nyDaysE = fr != null ? fr.ny : nyDays
   let nyVal = !nyEff || nyDaysE == null ? null : (nyDaysE == "0"
-    ? (isRu ? "НГ" : (isEs ? "AÑO" : "HNY"))
+    ? (lcdEn ? "HNY" : str.hny)
     : nyDaysE)
 
   // Двоеточие: в тесте — по кадру, вживую — по настройке и чётности секунды
@@ -537,7 +729,7 @@ widget "lcd-clock-desk" {
       let calIx = xR - iconS / 2
       // двоеточие-разделитель прицеплено к числу даты (по типографскому правилу
       // оно прижимается к тому, что перед ним), день недели — правее
-      let weekdayW = textStyle == "clean" ? len(weekday) * 0.62 * valSz : segH * (0.8 * (len(weekday) - 1) + 0.62)
+      let weekdayW = textStyle == "clean" ? len(weekday) * (lcdWide ? 1.0 : 0.62) * valSz : segH * (0.8 * (len(weekday) - 1) + 0.62)
       let dateNumX = timeRx - weekdayW - rowG
 
       // --- ёлочка дней до Нового года ---
@@ -833,73 +1025,21 @@ widget "lcd-clock-desk" {
     }
   }
 
-  // ---- Тексты интерфейса на языке виджета ----
-  let L = isRu
-    ? { appName: "LCD Clock-desk",
-        sec: "Секунды", on: "вкл", off: "выкл",
-        timeFmt: "Время", h24: "24ч", h12: "12ч",
-        dateFmt: "Формат", dateOn: "Дата", auto: "АВТО", dmy: "ДД/ММ", mdy: "ММ/ДД",
-        lang: "Язык", style: "Шрифт", clean: "Чистый", retro: "Ретро",
-        tilt: "Наклон", casio: "Касио", straight: "Прямо",
-        ghost: "Призраки", no: "нет",
-        colon: "Двоеточие", stat: "статично", blink: "мигает", nosec: "без секунд",
-        sun: "Восход/закат", ny: "До НГ", wx: "Погода",
-        mark: "Дни до события: зарплата, день рождения и прочее. Выбран только день — ежемесячный цикл; день и месяц — ежегодно; прочерк — выключено.",
-        markIcon: "Иконка", markDay: "День", markMonth: "Месяц", dash: "—",
-        test: "Тест",
-        geo: "Разрешить геолокацию для погоды",
-        night: "Затемнение", by: "Разработано Mind-in-Chaos (Git)", base: "За основу взяты часы LCD Digital Clock от Madmasx",
-        note: "Цвета подстраиваются под активную тему Omarchy.",
-        note2: "«!» после слова — усиление: Дождь! = сильный дождь, Гроза! = сильная гроза." }
-    : (isEs
-    ? { appName: "LCD Clock-desk",
-        sec: "Segundos", on: "sí", off: "no",
-        timeFmt: "Hora", h24: "24h", h12: "12h",
-        dateFmt: "Formato", dateOn: "Fecha", auto: "Auto", dmy: "DD/MM", mdy: "MM/DD",
-        lang: "Idioma", style: "Fuente", clean: "Limpia", retro: "Retro",
-        tilt: "Inclinación", casio: "Casio", straight: "Recto",
-        ghost: "Fantasma", no: "no",
-        colon: "Separador", stat: "fijo", blink: "parpadea", nosec: "sin segundos",
-        sun: "Salida/puesta", ny: "Año nuevo", wx: "Clima",
-        mark: "Días hasta la fecha: sueldo, cumpleaños y demás. Solo el día = cada mes; día y mes = cada año; el guion = apagado.",
-        markIcon: "Icono", markDay: "Día", markMonth: "Mes", dash: "—",
-        test: "Prueba",
-        geo: "Permitir la ubicación para el clima",
-        night: "Atenuación", by: "Desarrollado por Mind-in-Chaos (Git)", base: "Basado en el reloj LCD Digital Clock de Madmasx",
-        note: "Los colores se adaptan automáticamente al tema activo de Omarchy.",
-        note2: "«!» tras la palabra refuerza: Lluvia! = lluvia fuerte, Tormenta! = tormenta fuerte." }
-    : { appName: "LCD Clock-desk",
-        sec: "Seconds", on: "on", off: "off",
-        timeFmt: "Time", h24: "24h", h12: "12h",
-        dateFmt: "Format", dateOn: "Date", auto: "AUTO", dmy: "DD/MM", mdy: "MM/DD",
-        lang: "Language", style: "Font", clean: "Clean", retro: "Retro",
-        tilt: "Tilt", casio: "Casio", straight: "Upright",
-        ghost: "Ghosts", no: "off",
-        colon: "Colon", stat: "static", blink: "blinks", nosec: "no seconds",
-        sun: "Sunrise/sunset", ny: "New year", wx: "Weather",
-        mark: "Days until a date: salary, birthday and more. Day only = monthly; day and month = yearly; a dash = off.",
-        markIcon: "Icon", markDay: "Day", markMonth: "Month", dash: "—",
-        test: "Test",
-        geo: "Allow location for weather",
-        night: "Night dim", by: "Developed by Mind-in-Chaos (Git)", base: "Based on Madmasx's LCD Digital Clock",
-        note: "Colors follow the active Omarchy theme; nothing is hard-coded.",
-        note2: "An ! after a word intensifies it: Rain! = heavy rain, Storm! = severe storm." })
-
   // ---- Экран настроек ----
   screen {
-    title: L.appName
+    title: "LCD Clock-desk"
     Column {
       scroll: true
       gap: 10
       padding: 16
       // Авторство: одна широкая кнопка, тап открывает GitHub автора.
       Button {
-        text: L.by
+        text: str.by
         fill: width
         onTap: url("https://github.com/Mind-in-Chaos")
       }
       Text {
-        text: L.base
+        text: str.base
         style: small
         color: muted
       }
@@ -929,84 +1069,84 @@ widget "lcd-clock-desk" {
       Row {
         gap: 10
         Button {
-          text: L.sec + ": " + (showSeconds ? L.on : L.off)
+          text: str.sec + ": " + (showSeconds ? str.on : str.off)
           onTap: showSeconds = !showSeconds
         }
         Spacer { weight: 1 }
         Button {
-          text: L.timeFmt + ": " + (use24h ? L.h24 : L.h12)
+          text: str.timeFmt + ": " + (use24h ? str.h24 : str.h12)
           onTap: use24h = !use24h
         }
       }
       Row {
         gap: 10
         Button {
-          text: L.lang + ": " + (langPref == "auto" ? L.auto + " (" + langName + ")" : langName)
-          onTap: langPref = langPref == "auto" ? "ru" : (langPref == "ru" ? "es" : (langPref == "es" ? "en" : "auto"))
+          text: str.lang + ": " + (langPref != "en" ? str.auto + " (" + langName + ")" : langName)
+          onTap: langPref = langPref == "en" ? "auto" : "en"
         }
         Spacer { weight: 1 }
         Button {
-          text: L.style + ": " + (textStyle == "clean" ? L.clean : L.retro)
+          text: str.style + ": " + (textStyle == "clean" ? str.clean : str.retro)
           onTap: textStyle = textStyle == "clean" ? "segment" : "clean"
         }
       }
       Row {
         gap: 10
         Button {
-          text: L.tilt + ": " + (useTilt ? L.casio : L.straight)
+          text: str.tilt + ": " + (useTilt ? str.casio : str.straight)
           onTap: useTilt = !useTilt
         }
         Spacer { weight: 1 }
         Button {
-          text: L.ghost + ": " + (ghostLevel == 1 ? "1" : (ghostLevel == 2 ? "2" : (ghostLevel == 3 ? "3" : L.no)))
+          text: str.ghost + ": " + (ghostLevel == 1 ? "1" : (ghostLevel == 2 ? "2" : (ghostLevel == 3 ? "3" : str.no)))
           onTap: ghostMode = ghostLevel == 0 ? "1" : (ghostLevel == 1 ? "2" : (ghostLevel == 2 ? "3" : "off"))
         }
       }
       Row {
         gap: 10
         Button {
-          text: L.night + ": " + (nightLevel == 1 ? "1" : (nightLevel == 2 ? "2" : L.no))
+          text: str.night + ": " + (nightLevel == 1 ? "1" : (nightLevel == 2 ? "2" : str.no))
           onTap: nightMode = nightLevel == 0 ? "1" : (nightLevel == 1 ? "2" : "off")
         }
         Spacer { weight: 1 }
         Button {
-          text: L.wx + ": " + (showWx ? L.on : L.off)
+          text: str.wx + ": " + (showWx ? str.on : str.off)
           onTap: showWx = !showWx
         }
       }
       Row {
         gap: 10
         Button {
-          text: L.dateFmt + ": " + (dateOrder == "auto" ? L.auto + " (" + (isDmy ? L.dmy : L.mdy) + ")" : (dateOrder == "dmy" ? L.dmy : L.mdy))
+          text: str.dateFmt + ": " + (dateOrder == "auto" ? str.auto + " (" + (isDmy ? str.dmy : str.mdy) + ")" : (dateOrder == "dmy" ? str.dmy : str.mdy))
           onTap: dateOrder = dateOrder == "auto" ? "dmy" : (dateOrder == "dmy" ? "mdy" : "auto")
         }
         Spacer { weight: 1 }
         Button {
-          text: L.dateOn + ": " + (dateOn ? L.on : L.off)
+          text: str.dateOn + ": " + (dateOn ? str.on : str.off)
           onTap: dateOn = !dateOn
         }
       }
       Row {
         gap: 10
         Button {
-          text: L.sun + ": " + (showSun ? L.on : L.off)
+          text: str.sun + ": " + (showSun ? str.on : str.off)
           onTap: showSun = !showSun
         }
         Spacer { weight: 1 }
         Button {
-          text: L.ny + ": " + (showNY ? L.on : L.off)
+          text: str.ny + ": " + (showNY ? str.on : str.off)
           onTap: showNY = !showNY
         }
       }
       if !here.granted {
         Button {
-          text: L.geo
+          text: str.geo
           fill: width
           onTap: location("request")
         }
       }
       Text {
-        text: L.mark
+        text: str.mark
         style: small
         color: muted
       }
@@ -1014,7 +1154,7 @@ widget "lcd-clock-desk" {
         gap: 8
         height: 44
         Text {
-          text: L.markIcon
+          text: str.markIcon
           style: label
           color: foreground
           width: 60
@@ -1043,7 +1183,7 @@ widget "lcd-clock-desk" {
         gap: 8
         height: 44
         Text {
-          text: L.markDay + ": " + (markDay == 0 ? L.dash : str(markDay))
+          text: str.markDay + ": " + (markDay == 0 ? "—" : str(markDay))
           style: label
           color: foreground
           width: 100
@@ -1061,7 +1201,7 @@ widget "lcd-clock-desk" {
         gap: 8
         height: 44
         Text {
-          text: L.markMonth + ": " + (markMonth == 0 ? L.dash : str(markMonth))
+          text: str.markMonth + ": " + (markMonth == 0 ? "—" : str(markMonth))
           style: label
           color: foreground
           width: 100
@@ -1078,23 +1218,23 @@ widget "lcd-clock-desk" {
       Row {
         gap: 10
         Button {
-          text: L.colon + ": " + (colonBlink == "on" ? L.blink : (colonBlink == "nosec" ? L.nosec : L.stat))
+          text: str.colon + ": " + (colonBlink == "on" ? str.blink : (colonBlink == "nosec" ? str.nosec : str.stat))
           onTap: colonBlink = colonBlink == "nosec" ? "on" : (colonBlink == "on" ? "off" : "nosec")
         }
         Spacer { weight: 1 }
         Button {
-          text: L.test + ": " + (testOn ? L.on : L.off)
+          text: str.test + ": " + (testOn ? str.on : str.off)
           onTap: testOn = !testOn
         }
       }
       Spacer { size: 6 }
       Text {
-        text: L.note
+        text: str.note
         style: small
         color: muted
       }
       Text {
-        text: L.note2
+        text: str.note2
         style: small
         color: muted
       }
