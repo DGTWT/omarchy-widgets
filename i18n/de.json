@@ -888,6 +888,14 @@
         "description": "35 public DNS servers by live ping: ad blocking, speed, privacy, family. Auto mode picks the fastest, for Linux and, over ADB, the phone's Private DNS."
       }
     },
+    "gama87/next-pump": {
+      "name": "nächste tankstelle",
+      "description": "Ein Tankbuch, das nur die letzten 3 Ziffern deines Kilometerstands braucht, den Rest ergänzt und die Strecke bis zum nächsten Tanken zeigt. Alle Einheiten, mehrere Autos, offline.",
+      "source": {
+        "name": "next pump",
+        "description": "A fuel log that asks only for the last 3 digits of your odometer, fills in the rest, and shows the road to your next fill-up. Any units, several cars, offline."
+      }
+    },
     "gamecrysis/net-ifaces": {
       "name": "netzwerk-interfaces",
       "description": "Zeigt die Netzwerk-Interfaces und ihre IPv4-Adressen, mit einem schnellen Ping- oder TCP-Test",
