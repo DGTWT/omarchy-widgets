@@ -7,7 +7,7 @@ widget "chats" {
   meta {
     owl: 16
     description: "Your chats with Claude Code, Codex and opencode: name them, drag them into the order you like, pin the ones you keep coming back to, hide the rest, and pick a theme. A tap resumes a chat."
-    version: "1.2.0"
+    version: "1.2.1"
     license: "MIT"
     category: "dev"
   }
@@ -584,7 +584,8 @@ widget "chats" {
                         let land = clamp(f + round(dragged / rowH), 0, len(ids) - 1)
                         if land != f {
                           let rest = remove(ids, f)
-                          let next = flatten([take(rest, land), [s.id], drop(rest, land)])
+                          // chats it doesn't show (hidden, filtered out or past the first 60) keep their place after these
+                          let next = flatten([take(rest, land), [s.id], drop(rest, land), (len(manual) == 0 ? map(sessions, x => x.id) : manual).filter(x => !contains(ids, x))])
                           haptic()
                           run("f=~/.config/omalauncher/ai-hub.json; [ -s $f ] || echo '{}' > $f; jq --argjson o ${sh(toJson(next))} '.order = $o' $f > $f.tmp && mv $f.tmp $f; for w in 00-ai-hub 40-chats; do owl-send ~/.config/omalauncher/widgets/$w.owl refresh; done 2>/dev/null")
                         }
@@ -677,7 +678,3 @@ widget "chats" {
     }
   }
 }
-
-// p1
-
-// p2

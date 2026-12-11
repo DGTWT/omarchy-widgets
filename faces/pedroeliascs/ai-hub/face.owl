@@ -4,7 +4,7 @@ face "ai hub" {
   meta {
     owl: 24
     description: "A home page for your coding agents: tokens spent today, your chats named and in your own order, favorites and a long-press menu, the tmux terminals to reopen, and a theme that follows the launcher."
-    version: "1.2.0"
+    version: "1.2.1"
     license: "MIT"
     category: "dev"
   }
@@ -629,7 +629,8 @@ face "ai hub" {
                         let land = clamp(f + round(dragged / rowH), 0, len(ids) - 1)
                         if land != f {
                           let rest = remove(ids, f)
-                          let next = flatten([take(rest, land), [c.id], drop(rest, land)])
+                          // chats it doesn't show (hidden, or past its first 30) keep their place after these
+                          let next = flatten([take(rest, land), [c.id], drop(rest, land), (len(manual) == 0 ? map(all, x => x.id) : manual).filter(x => !contains(ids, x))])
                           haptic()
                           run("f=~/.config/omalauncher/ai-hub.json; [ -s $f ] || echo '{}' > $f; jq --argjson o ${sh(toJson(next))} '.order = $o' $f > $f.tmp && mv $f.tmp $f; for w in 00-ai-hub 40-chats; do owl-send ~/.config/omalauncher/widgets/$w.owl refresh; done 2>/dev/null")
                         }
