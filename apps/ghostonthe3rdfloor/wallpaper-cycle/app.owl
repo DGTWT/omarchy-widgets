@@ -9,7 +9,7 @@ app "wallpaper cycle" {
   // loop as it cycles, by the file() source the instant a change lands while this app is open
   // (no polling), and by keepalive to catch external changes on its heartbeat.
 
-  meta { description: "Auto-cycle theme wallpapers with per-theme time, order and resume position; marks the wallpaper on screen; add or exclude images, and save the theme's accent color to Documents"; version: "2.10"; license: "MIT"; category: "system"; owl: 16 }
+  meta { description: "Auto-cycle theme wallpapers with per-theme time, order and resume position; marks the wallpaper on screen; add or exclude images, and save the theme's accent color to Documents"; version: "2.10.1"; license: "MIT"; category: "system"; owl: 16 }
   title: str.appTitle
   icon: """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
     <rect width="256" height="256" rx="56" fill="#1A1B26"/>
@@ -62,9 +62,9 @@ app "wallpaper cycle" {
   source status = file("~/.cache/omalauncher/wallpaper-cycle.status")
   source wallpapers = file("~/.cache/omalauncher/wallpaper-cycle.list") json
   source curTheme = cmd("sed -n 's/^theme[[:space:]]*=[[:space:]]\"\\(.*\\)\"/\\1/p' \"$HOME/.config/omalauncher/style/style.toml\" 2>/dev/null | tail -n 1") every 10s
-  // The applied wallpaper, polled every 5s: style.toml's file() event can lag behind the launcher's own repaint,
-  // and a tap's run() refreshes sources when it finishes, so the mark moves within a second of a tap.
-  source curBg = cmd("sed -n 's/^background[[:space:]]*=[[:space:]]\"\\(.*\\)\"/\\1/p' \"$HOME/.config/omalauncher/style/style.toml\" 2>/dev/null | tail -n 1") every 5s
+  // The applied wallpaper, polled every 30s as a backstop: style.toml's file() event (bgNow) can lag behind the
+  // launcher's own repaint, and a tap's run() refreshes sources when it finishes, so the mark moves within a second of a tap.
+  source curBg = cmd("sed -n 's/^background[[:space:]]*=[[:space:]]\"\\(.*\\)\"/\\1/p' \"$HOME/.config/omalauncher/style/style.toml\" 2>/dev/null | tail -n 1") every 30s
   // Push sources: style.toml notices a wallpaper change the moment it lands while the app is open,
   // and the Documents file shows what was last written. Off screen the loop and keepalive cover it.
   source styleFile = file("~/.config/omalauncher/style/style.toml")
@@ -101,7 +101,7 @@ app "wallpaper cycle" {
   // must not keep showing a state the saved config doesn't have.
   state ticks = 0
   state lastTap = 0
-  // Which wallpaper is on screen. style.toml answers (curBg, polled every 5s), except for the
+  // Which wallpaper is on screen. style.toml answers (bgNow, and curBg every 30s), except for the
   // moment right after this app taps "next": mark the wallpaper the app just applied until the
   // file confirms it, or for 30 seconds if the command was dropped.
   state liveOpt = ""
