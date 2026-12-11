@@ -38,8 +38,10 @@ probe); `coreutils` for the few shell steps that write the finder out.
 - `~/.config/tgproxy` — the locks and the sources you switched off or added.
 
 No account and no server of ours: the phone talks to the sites that publish the lists, to the proxies
-themselves, and to `ipinfo.io` for the country of a proxy address. Nothing about you leaves the
-phone, and no token is used anywhere.
+themselves, to `api.ipify.org` to check that a browser proxy really carries traffic, and to
+`ipinfo.io` for the country of a proxy address. The search sends nothing about you, and no token is
+used anywhere. Once you use a public proxy, though, what you send through it passes a stranger's
+server: use them for what is blocked, not for logins or anything private.
 
 An empty list means the first search has not finished yet: it takes up to half a minute on first
 open, and the app says so while it runs.

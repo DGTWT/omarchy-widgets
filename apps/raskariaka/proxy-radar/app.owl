@@ -4,7 +4,7 @@ app "proxy radar" {
   // through the proxy, for browsers with an HTTPS request through it.
   // The finder itself is the Python below: the source writes it into the app's cache folder and runs
   // it from there, so the app is one file with nothing to install but the packages underneath.
-  meta { owl: 21; description: "Working proxies: MTProto for Telegram and socks5/http for browsers, each one probed for real, with locks, a count of its own for every kind and a breakdown per source; no helper to install"; version: "3.0"; license: "MIT"; category: "system" }
+  meta { owl: 21; description: "Working proxies: MTProto for Telegram and socks5/http for browsers, each one probed for real, with locks, a count of its own for every kind and a breakdown per source"; version: "3.0.1"; license: "MIT"; category: "system" }
 
   title: view == "src" ? str.sourcesTitle : str.appTitle
   back: view == "src"
@@ -206,8 +206,7 @@ DEAD_TTL = 6 * 3600           # столько помним «не ответи�
 WEB_DEAD_TTL = 45 * 60        # браузерные оживают быстрее — помним их короче, иначе
                               # за несколько поисков хорошие списки вычерпываются на часы
 
-UA = ("Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) "
-      "Chrome/124.0 Safari/537.36")
+UA = "proxy-radar/3.0.1 (omalauncher app)"
 
 # Сайты со свежими прокси. fmt — как читать ответ, kind — что за прокси.
 SOURCES = [
