@@ -724,3 +724,13 @@
 {"a": "simonschubert/battle-manga", "b": "omnium8/voice-full", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 38, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "simonschubert/battle-manga", "b": "alebiary/islamic", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 38, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
 {"a": "simonschubert/battle-manga", "b": "simonschubert/letterpress", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 38, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "iskanderal/old-style-newspapers", "b": "jenskock/news", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 39, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
+{"a": "iskanderal/old-style-newspapers", "b": "leprosmoar/vozdushnaya-trevoga", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "A"}, "round": 39, "model": "claude-sonnet", "looks": 1.0, "useful": 0.5}
+{"a": "iskanderal/old-style-newspapers", "b": "zachatrocity/feed", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 39, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
+{"a": "iskanderal/old-style-newspapers", "b": "husseinelmotayam-alt/news", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 39, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
+{"a": "iskanderal/old-style-newspapers", "b": "agayev033/discover", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 39, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
+{"a": "iskanderal/old-style-newspapers", "b": "simonschubert/broadsheet", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 39, "model": "claude-sonnet", "looks": 0.5, "useful": 0.0}
+{"a": "iskanderal/old-style-newspapers", "b": "omnium8/voice-full", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 39, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "iskanderal/old-style-newspapers", "b": "xtalia/empty", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 39, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
+{"a": "iskanderal/old-style-newspapers", "b": "simonschubert/omarchy", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 39, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
+{"a": "iskanderal/old-style-newspapers", "b": "simonschubert/letterpress", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 39, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
