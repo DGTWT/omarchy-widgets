@@ -386,10 +386,10 @@
     },
     "brunocorisco86/bud-buddy": {
       "name": "bud buddy",
-      "description": "Bluetooth kulaklık ve ses çıkışı merkezi: cihaza özel pil göstergeleri, tek dokunuşla oynat/duraklat, çıkış değiştirici ve tam ekran ses stüdyosu.",
+      "description": "Bluetooth kulaklık ve ses çıkışı merkezi: cihaza özel pil göstergeleri, çalan parça için LED kayan yazı, çıkış değiştirici ve tam ekran ses stüdyosu.",
       "source": {
         "name": "bud buddy",
-        "description": "Bluetooth earbuds & audio output hub with progressive device-specific battery gauges, 1-tap play/pause, output switcher, and a full-screen volume studio."
+        "description": "Bluetooth earbuds & audio output hub with progressive device-specific battery gauges, LED dot-matrix media ticker, output switcher, and a full-screen volume studio."
       }
     },
     "brunozer0/cinearchive-recently-watched": {
@@ -886,6 +886,14 @@
       "source": {
         "name": "fast-dns",
         "description": "35 public DNS servers by live ping: ad blocking, speed, privacy, family. Auto mode picks the fastest, for Linux and, over ADB, the phone's Private DNS."
+      }
+    },
+    "gama87/hourly-weather": {
+      "name": "saatlik hava",
+      "description": "Bugünün havası saat saat: dokuz tahmin modelinin birleşimi ve ülkenin noktalı haritası. O saatin haritası için bir saate dokun ya da günü oynat.",
+      "source": {
+        "name": "hourly weather",
+        "description": "Today's weather hour by hour, blended from nine forecast models, with a dot map of the country. Tap an hour to see the map then, or play the day."
       }
     },
     "gama87/next-pump": {
@@ -4962,6 +4970,14 @@
       "source": {
         "name": "currency",
         "description": "Full-page currency converter for BRL, RUB, USD, EUR, AED, GEL, TRY and ARS: type in any row and all the others update at once"
+      }
+    },
+    "melzlord/network": {
+      "name": "Ağ",
+      "description": "IP adreslerini, VPN durumunu, Wi-Fi, mobil veri ve Bluetooth sesini gör, ping testi yap. Genel IP ipify.org üzerinden alınır.",
+      "source": {
+        "name": "Network",
+        "description": "View IP addresses, VPN status, Wi-Fi, mobile data, and Bluetooth audio, and run ping checks. The public IP comes from ipify.org."
       }
     },
     "monoidxs/ronin": {

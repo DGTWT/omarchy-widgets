@@ -386,10 +386,10 @@
     },
     "brunocorisco86/bud-buddy": {
       "name": "bud buddy",
-      "description": "蓝牙耳机与音频输出中心：随设备类型变化的电量图示、一键播放/暂停、输出切换，以及全屏音量工作室。",
+      "description": "蓝牙耳机与音频输出中心：随设备类型变化的电量图示、LED 点阵滚动曲名、输出切换，以及全屏音量工作室。",
       "source": {
         "name": "bud buddy",
-        "description": "Bluetooth earbuds & audio output hub with progressive device-specific battery gauges, 1-tap play/pause, output switcher, and a full-screen volume studio."
+        "description": "Bluetooth earbuds & audio output hub with progressive device-specific battery gauges, LED dot-matrix media ticker, output switcher, and a full-screen volume studio."
       }
     },
     "brunozer0/cinearchive-recently-watched": {
@@ -886,6 +886,14 @@
       "source": {
         "name": "fast-dns",
         "description": "35 public DNS servers by live ping: ad blocking, speed, privacy, family. Auto mode picks the fastest, for Linux and, over ADB, the phone's Private DNS."
+      }
+    },
+    "gama87/hourly-weather": {
+      "name": "逐时天气",
+      "description": "今天的逐小时天气，综合九个预报模型，并配有全国点阵地图。点按某个小时查看当时的地图，或播放全天变化。",
+      "source": {
+        "name": "hourly weather",
+        "description": "Today's weather hour by hour, blended from nine forecast models, with a dot map of the country. Tap an hour to see the map then, or play the day."
       }
     },
     "gama87/next-pump": {
@@ -4962,6 +4970,14 @@
       "source": {
         "name": "currency",
         "description": "Full-page currency converter for BRL, RUB, USD, EUR, AED, GEL, TRY and ARS: type in any row and all the others update at once"
+      }
+    },
+    "melzlord/network": {
+      "name": "网络",
+      "description": "查看 IP 地址、VPN 状态、Wi-Fi、移动数据和蓝牙音频，并可进行 ping 测试。公网 IP 来自 ipify.org。",
+      "source": {
+        "name": "Network",
+        "description": "View IP addresses, VPN status, Wi-Fi, mobile data, and Bluetooth audio, and run ping checks. The public IP comes from ipify.org."
       }
     },
     "monoidxs/ronin": {

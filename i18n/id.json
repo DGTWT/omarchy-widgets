@@ -386,10 +386,10 @@
     },
     "brunocorisco86/bud-buddy": {
       "name": "bud buddy",
-      "description": "Pusat earbud Bluetooth & output audio: indikator baterai sesuai jenis perangkat, putar/jeda sekali ketuk, pengalih output, dan studio volume layar penuh.",
+      "description": "Pusat earbud Bluetooth & output audio: indikator baterai sesuai jenis perangkat, teks berjalan LED untuk media, pengalih output, dan studio volume layar penuh.",
       "source": {
         "name": "bud buddy",
-        "description": "Bluetooth earbuds & audio output hub with progressive device-specific battery gauges, 1-tap play/pause, output switcher, and a full-screen volume studio."
+        "description": "Bluetooth earbuds & audio output hub with progressive device-specific battery gauges, LED dot-matrix media ticker, output switcher, and a full-screen volume studio."
       }
     },
     "brunozer0/cinearchive-recently-watched": {
@@ -886,6 +886,14 @@
       "source": {
         "name": "fast-dns",
         "description": "35 public DNS servers by live ping: ad blocking, speed, privacy, family. Auto mode picks the fastest, for Linux and, over ADB, the phone's Private DNS."
+      }
+    },
+    "gama87/hourly-weather": {
+      "name": "cuaca per jam",
+      "description": "Cuaca hari ini jam demi jam, gabungan sembilan model prakiraan, dengan peta titik negara. Ketuk satu jam untuk melihat petanya, atau putar sepanjang hari.",
+      "source": {
+        "name": "hourly weather",
+        "description": "Today's weather hour by hour, blended from nine forecast models, with a dot map of the country. Tap an hour to see the map then, or play the day."
       }
     },
     "gama87/next-pump": {
@@ -4962,6 +4970,14 @@
       "source": {
         "name": "currency",
         "description": "Full-page currency converter for BRL, RUB, USD, EUR, AED, GEL, TRY and ARS: type in any row and all the others update at once"
+      }
+    },
+    "melzlord/network": {
+      "name": "Jaringan",
+      "description": "Lihat alamat IP, status VPN, Wi-Fi, data seluler, dan audio Bluetooth, serta jalankan tes ping. IP publik diambil dari ipify.org.",
+      "source": {
+        "name": "Network",
+        "description": "View IP addresses, VPN status, Wi-Fi, mobile data, and Bluetooth audio, and run ping checks. The public IP comes from ipify.org."
       }
     },
     "monoidxs/ronin": {

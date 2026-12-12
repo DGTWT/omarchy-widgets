@@ -386,10 +386,10 @@
     },
     "brunocorisco86/bud-buddy": {
       "name": "bud buddy",
-      "description": "Bluetooth-наушники и вывод звука в одном месте: индикатор заряда под тип устройства, пуск/пауза одним касанием, выбор выхода и полноэкранная студия громкости.",
+      "description": "Bluetooth-наушники и вывод звука в одном месте: индикатор заряда под тип устройства, бегущая LED-строка с названием трека, выбор выхода и полноэкранная студия громкости.",
       "source": {
         "name": "bud buddy",
-        "description": "Bluetooth earbuds & audio output hub with progressive device-specific battery gauges, 1-tap play/pause, output switcher, and a full-screen volume studio."
+        "description": "Bluetooth earbuds & audio output hub with progressive device-specific battery gauges, LED dot-matrix media ticker, output switcher, and a full-screen volume studio."
       }
     },
     "brunozer0/cinearchive-recently-watched": {
@@ -886,6 +886,14 @@
       "source": {
         "name": "fast-dns",
         "description": "35 public DNS servers by live ping: ad blocking, speed, privacy, family. Auto mode picks the fastest, for Linux and, over ADB, the phone's Private DNS."
+      }
+    },
+    "gama87/hourly-weather": {
+      "name": "погода по часам",
+      "description": "Погода на сегодня по часам: сводка девяти моделей прогноза и точечная карта страны. Коснитесь часа, чтобы увидеть карту на это время, или проиграйте весь день.",
+      "source": {
+        "name": "hourly weather",
+        "description": "Today's weather hour by hour, blended from nine forecast models, with a dot map of the country. Tap an hour to see the map then, or play the day."
       }
     },
     "gama87/next-pump": {
@@ -4612,14 +4620,6 @@
     }
   },
   "faces": {
-    "melzlord/network": {
-      "name": "Сеть",
-      "description": "IP-адреса, состояние VPN и Wi‑Fi, мобильный трафик, Bluetooth-аудио и проверка связи через ping.",
-      "source": {
-        "name": "Network",
-        "description": "View IP addresses, VPN status, Wi-Fi, mobile data, and Bluetooth audio, and run ping checks."
-      }
-    },
     "agayev033/agent-deck": {
       "name": "пульт агентов",
       "description": "Главный экран для управления ИИ-агентами и их процессами, с ярлыками недавних ИИ-приложений.",
@@ -4970,6 +4970,14 @@
       "source": {
         "name": "currency",
         "description": "Full-page currency converter for BRL, RUB, USD, EUR, AED, GEL, TRY and ARS: type in any row and all the others update at once"
+      }
+    },
+    "melzlord/network": {
+      "name": "Сеть",
+      "description": "IP-адреса, состояние VPN и Wi‑Fi, мобильный трафик, Bluetooth-аудио и проверка связи через ping. Внешний IP определяется через ipify.org.",
+      "source": {
+        "name": "Network",
+        "description": "View IP addresses, VPN status, Wi-Fi, mobile data, and Bluetooth audio, and run ping checks. The public IP comes from ipify.org."
       }
     },
     "monoidxs/ronin": {

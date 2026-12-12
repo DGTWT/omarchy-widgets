@@ -386,10 +386,10 @@
     },
     "brunocorisco86/bud-buddy": {
       "name": "bud buddy",
-      "description": "Bluetooth-Kopfhörer und Audioausgabe an einem Ort: Akkuanzeige passend zum Gerät, Wiedergabe/Pause mit einem Tipp, Wechsel der Ausgabe und ein Lautstärkestudio im Vollbild.",
+      "description": "Bluetooth-Kopfhörer und Audioausgabe an einem Ort: Akkuanzeige passend zum Gerät, LED-Laufschrift für die Wiedergabe, Wechsel der Ausgabe und ein Lautstärkestudio im Vollbild.",
       "source": {
         "name": "bud buddy",
-        "description": "Bluetooth earbuds & audio output hub with progressive device-specific battery gauges, 1-tap play/pause, output switcher, and a full-screen volume studio."
+        "description": "Bluetooth earbuds & audio output hub with progressive device-specific battery gauges, LED dot-matrix media ticker, output switcher, and a full-screen volume studio."
       }
     },
     "brunozer0/cinearchive-recently-watched": {
@@ -886,6 +886,14 @@
       "source": {
         "name": "fast-dns",
         "description": "35 public DNS servers by live ping: ad blocking, speed, privacy, family. Auto mode picks the fastest, for Linux and, over ADB, the phone's Private DNS."
+      }
+    },
+    "gama87/hourly-weather": {
+      "name": "wetter stündlich",
+      "description": "Das Wetter von heute Stunde für Stunde, gemischt aus neun Vorhersagemodellen, mit einer Punktkarte des Landes. Tipp auf eine Stunde für die Karte dazu oder spiel den Tag ab.",
+      "source": {
+        "name": "hourly weather",
+        "description": "Today's weather hour by hour, blended from nine forecast models, with a dot map of the country. Tap an hour to see the map then, or play the day."
       }
     },
     "gama87/next-pump": {
@@ -4962,6 +4970,14 @@
       "source": {
         "name": "currency",
         "description": "Full-page currency converter for BRL, RUB, USD, EUR, AED, GEL, TRY and ARS: type in any row and all the others update at once"
+      }
+    },
+    "melzlord/network": {
+      "name": "Netzwerk",
+      "description": "IP-Adressen, VPN-Status, WLAN, mobile Daten und Bluetooth-Audio auf einen Blick, dazu Ping-Tests. Die öffentliche IP kommt von ipify.org.",
+      "source": {
+        "name": "Network",
+        "description": "View IP addresses, VPN status, Wi-Fi, mobile data, and Bluetooth audio, and run ping checks. The public IP comes from ipify.org."
       }
     },
     "monoidxs/ronin": {
