@@ -1128,3 +1128,13 @@
 {"a": "jcenters/tv-remote", "b": "simonschubert/idle-lemonade", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "B"}, "round": 48, "model": "claude-sonnet", "looks": 0.0, "useful": 0.5}
 {"a": "jcenters/tv-remote", "b": "simonschubert/runeclash", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 48, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
 {"a": "jcenters/tv-remote", "b": "simonschubert/skyline-bay", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 48, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "jaquesbody/scribio", "b": "brunozer0/cinearchive", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 49, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "jaquesbody/scribio", "b": "jcenters/tv-remote", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 49, "model": "claude-sonnet", "looks": 0.5, "useful": 1.0}
+{"a": "jaquesbody/scribio", "b": "nikitaseroun-ux/now-playing", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 49, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "jaquesbody/scribio", "b": "simonschubert/couch", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 49, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "jaquesbody/scribio", "b": "simonschubert/climbing", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 49, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "jaquesbody/scribio", "b": "serkonnet/full-screen-clock", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 49, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "jaquesbody/scribio", "b": "perminder-klair/solitaire", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 49, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
+{"a": "jaquesbody/scribio", "b": "simonschubert/crypto-market", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 49, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
+{"a": "jaquesbody/scribio", "b": "vanyapoker/corsair", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 49, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
+{"a": "jaquesbody/scribio", "b": "simonschubert/skyline-bay", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 49, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
