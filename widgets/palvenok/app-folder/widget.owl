@@ -2,13 +2,15 @@ widget "app folder" {
   meta {
     owl: 21
     description: "Organize selected apps in a customizable, searchable home-screen folder."
-    version: "1.4.1"
+    version: "1.4.2"
     license: "MIT"
     category: "home"
   }
   requires { pacman: [] }
   size: 1x1
   minSize: 1x1
+  // one cell has room for the icons and the name only without the usual padding
+  padding: 4
 
   strings {
     en {

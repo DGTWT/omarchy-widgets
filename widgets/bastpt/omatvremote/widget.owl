@@ -24,7 +24,7 @@ widget "omatv remote" {
   // reaches it without stretching. The layout switch picks how much remote shows at all: simple
   // is the pad over a row of back, home and mute and two rows of transport and volume keys; full
   // is everything.
-  meta { owl: 11; description: "A remote for an Android TV or Google TV box over the TV's own remote-control service: pair once, then drive it from the tile"; version: "1.1"; license: "Apache-2.0"; category: "media" }
+  meta { owl: 11; description: "A remote for an Android TV or Google TV box over the TV's own remote-control service: pair once, then drive it from the tile"; version: "1.1.1"; license: "Apache-2.0"; category: "media" }
 
   size: 6x3
   minSize: 4x3
@@ -2150,7 +2150,9 @@ python3 "$H/tvremote.py" stop >/dev/null 2>&1
 
   // The tile's own key size, from the tile: five keys and their gaps across its width, and what
   // its height leaves once the line of state above them has taken its share.
-  let t = clamp(min(((tileWidth ?? 340) - 24) / 5.64, (tileHeight ?? 170) - 46), 26, 72)
+  // A narrow tile stacks them in two rows, so they stay big enough to hit.
+  let two = (tileWidth ?? 340) < 230
+  let t = clamp(min(((tileWidth ?? 340) - 44) / (two ? 3.32 : 5.64), ((tileHeight ?? 170) - 70) / (two ? 2.16 : 1)), 26, 72)
 
   // The last thing the daemon logged, split into "ok"/"err" and the words after it.
   let lmode = split(lg, "|")[0]
@@ -2316,17 +2318,42 @@ python3 "$H/tvremote.py" stop >/dev/null 2>&1
       Spacer { weight: 1 }
       Text { text: say; style: small; color: mode == "on" ? green : muted; maxLines: 1 }
     }
-    Row {
-      fill: width
-      gap: t * 0.16
-      align: center
-      justify: center
-      weight: 1
-      Key { press: "POWER"; g: "power"; hot: true; size: t; ring: 1 }
-      Key { press: "VOLUME_UP"; g: "vol +"; size: t; ring: 1 }
-      Key { press: "VOLUME_DOWN"; g: "vol −"; size: t; ring: 1 }
-      Key { press: "MEDIA_PLAY_PAUSE"; g: play ? "pause" : "play"; size: t; ring: 1; flip: true }
-      Key { press: "MUTE"; g: "mute"; size: t; ring: 1 }
+    if two {
+      Column {
+        weight: 1
+        justify: center
+        gap: t * 0.16
+        Row {
+          fill: width
+          gap: t * 0.16
+          align: center
+          justify: center
+          Key { press: "POWER"; g: "power"; hot: true; size: t; ring: 1 }
+          Key { press: "VOLUME_UP"; g: "vol +"; size: t; ring: 1 }
+          Key { press: "VOLUME_DOWN"; g: "vol −"; size: t; ring: 1 }
+        }
+        Row {
+          fill: width
+          gap: t * 0.16
+          align: center
+          justify: center
+          Key { press: "MEDIA_PLAY_PAUSE"; g: play ? "pause" : "play"; size: t; ring: 1; flip: true }
+          Key { press: "MUTE"; g: "mute"; size: t; ring: 1 }
+        }
+      }
+    } else {
+      Row {
+        fill: width
+        gap: t * 0.16
+        align: center
+        justify: center
+        weight: 1
+        Key { press: "POWER"; g: "power"; hot: true; size: t; ring: 1 }
+        Key { press: "VOLUME_UP"; g: "vol +"; size: t; ring: 1 }
+        Key { press: "VOLUME_DOWN"; g: "vol −"; size: t; ring: 1 }
+        Key { press: "MEDIA_PLAY_PAUSE"; g: play ? "pause" : "play"; size: t; ring: 1; flip: true }
+        Key { press: "MUTE"; g: "mute"; size: t; ring: 1 }
+      }
     }
   }
 
