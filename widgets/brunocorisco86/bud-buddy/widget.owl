@@ -15,12 +15,12 @@
 widget "bud buddy" {
   size: 3x3
   minSize: 2x2
-  fps: med.playing && tickerScroll ? (m.saver ? 16 : 30) : 1
+  fps: tickerAnimating ? 20 : 1
 
   meta {
     owl: 25
     description: "Bluetooth earbuds & audio output hub with progressive device-specific battery gauges, LED dot-matrix media ticker, output switcher, and a full-screen volume studio."
-    version: "1.3"
+    version: "1.3.1"
     license: "MIT"
     category: "system"
   }
@@ -232,7 +232,6 @@ widget "bud buddy" {
   let dim = alpha(foreground, 0.62)
   let ringerText = m.ringer == "vibrate" ? str.vibrate : (m.ringer == "silent" ? str.silent : str.normal)
   let hasNowPlaying = med.available && med.title != null && med.title != ""
-  let tickerAnimating = med.playing && tickerScroll
 
   // Responsive breakpoints based on tile size in dp
   let tw = tileWidth ?? 210
@@ -334,7 +333,11 @@ widget "bud buddy" {
     .replace("Ó", "O").replace("Ò", "O").replace("Ô", "O").replace("Õ", "O").replace("Ö", "O")
     .replace("Ú", "U").replace("Ù", "U").replace("Û", "U").replace("Ü", "U")
     .replace("Ç", "C").replace("Ñ", "N")
-    .replace("–", "-").replace("—", "-").replace("’", "'").replace("‘", "'")
+    .replace("–", "-").replace("—", "-").replace("’", "'").replace("‘", "'").replace("…", "...").replace("“", "\"").replace("”", "\"")
+  // A title with letters the LED font lacks (Cyrillic, Chinese, Japanese…) shows as plain text instead of blanks
+  let tickerDrawable = !any(range(len(tickerClean)), i => get(ledFont, sub(tickerClean, i, i + 1)) == null)
+  // Battery saver holds the ticker still
+  let tickerAnimating = med.playing && tickerScroll && !m.saver && tickerDrawable
   let tickerStaticCols = flatten(range(len(tickerClean)).map(i => flatten([get(ledFont, sub(tickerClean, i, i + 1), [0, 0]), [0]])))
   let tickerLoopStr = "${tickerClean} ••• "
   let tickerLoopCols = flatten(range(len(tickerLoopStr)).map(i => flatten([get(ledFont, sub(tickerLoopStr, i, i + 1), [0, 0]), [0]])))
@@ -523,7 +526,9 @@ widget "bud buddy" {
 
   // LED Dot Matrix Ticker Tape component (100% GPU shader, inherits active Omarchy theme colors)
   component LedTicker(playing = false, speed = 18) {
-    if playing {
+    if !tickerDrawable {
+      Text { text: mediaLabel; font: mono; fontSize: 12; color: med.playing ? accent : foreground; maxLines: 1; align: center; padding: [6, 0]; fill: width }
+    } else if playing {
       Shader {
         fill: true
         fallback: alpha(background, 0.88)
