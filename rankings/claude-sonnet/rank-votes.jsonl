@@ -5347,3 +5347,13 @@
 {"a": "gama87/next-pump", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 70, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "gama87/next-pump", "b": "gamecrysis/net-ifaces", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 70, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
 {"a": "gama87/next-pump", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 70, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
+{"a": "gama87/hourly-weather", "b": "arkivx0/radar-wallpaper", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 71, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "gama87/hourly-weather", "b": "fresh3nough/doomsday-clock", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 71, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "gama87/hourly-weather", "b": "arkivx0/nws-radar", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 71, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "gama87/hourly-weather", "b": "jdblackwell/spacex", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 71, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "gama87/hourly-weather", "b": "simonschubert/forecast", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 71, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "gama87/hourly-weather", "b": "simonschubert/next-bus", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 71, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "gama87/hourly-weather", "b": "simonschubert/today", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 71, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
+{"a": "gama87/hourly-weather", "b": "aypex-agent/cataclysm", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 71, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "gama87/hourly-weather", "b": "idamaprexx-sys/cpu-monitor", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 71, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "gama87/hourly-weather", "b": "mind-in-chaos/lcd-clock-desk", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 71, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}

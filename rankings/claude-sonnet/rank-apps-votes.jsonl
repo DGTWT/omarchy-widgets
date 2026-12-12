@@ -1138,3 +1138,13 @@
 {"a": "jaquesbody/scribio", "b": "simonschubert/crypto-market", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 49, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
 {"a": "jaquesbody/scribio", "b": "vanyapoker/corsair", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 49, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
 {"a": "jaquesbody/scribio", "b": "simonschubert/skyline-bay", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 49, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "phoenixbyrd/irc", "b": "placq/send-files", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 50, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "phoenixbyrd/irc", "b": "cuggewii2-88/kosakata", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 50, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "phoenixbyrd/irc", "b": "ssalentin/koffan", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 50, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "phoenixbyrd/irc", "b": "liapunartem/agy-chat", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "tie"}, "round": 50, "model": "claude-sonnet", "looks": 1.0, "useful": 0.75}
+{"a": "phoenixbyrd/irc", "b": "hirschnase/bandplan-dl", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 50, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "phoenixbyrd/irc", "b": "madness807/libre", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 50, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "phoenixbyrd/irc", "b": "simonschubert/notes", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 50, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "phoenixbyrd/irc", "b": "simonschubert/climbing", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 50, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "phoenixbyrd/irc", "b": "simonschubert/glider", "ab": {"looks": "B", "useful": "A"}, "ba": {"looks": "A", "useful": "B"}, "round": 50, "model": "claude-sonnet", "looks": 0.0, "useful": 1.0}
+{"a": "phoenixbyrd/irc", "b": "simonschubert/skyline-bay", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 50, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}

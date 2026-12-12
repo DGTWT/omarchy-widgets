@@ -744,3 +744,13 @@
 {"a": "aikudev/ascii-music-player", "b": "simonschubert/control", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 40, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
 {"a": "aikudev/ascii-music-player", "b": "zyanmd/nexus", "ab": {"looks": "A", "useful": "B"}, "ba": {"looks": "B", "useful": "A"}, "round": 40, "model": "claude-sonnet", "looks": 1.0, "useful": 0.0}
 {"a": "aikudev/ascii-music-player", "b": "simonschubert/letterpress", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 40, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "melzlord/network", "b": "landonthegr8/sensorium", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 41, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "melzlord/network", "b": "landonthegr8/cockpit", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 41, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "melzlord/network", "b": "allapknoafk/glass-system", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 41, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "melzlord/network", "b": "rat0sh1/tty0", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 41, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "melzlord/network", "b": "ghostonthe3rdfloor/app-drawer", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 41, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "melzlord/network", "b": "simonschubert/control", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 41, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "melzlord/network", "b": "zyanmd/nexus", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 41, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "melzlord/network", "b": "omnium8/voice-full", "ab": {"looks": "A", "useful": "A"}, "ba": {"looks": "B", "useful": "B"}, "round": 41, "model": "claude-sonnet", "looks": 1.0, "useful": 1.0}
+{"a": "melzlord/network", "b": "zenodefault/night-city", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 41, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
+{"a": "melzlord/network", "b": "simonschubert/letterpress", "ab": {"looks": "B", "useful": "B"}, "ba": {"looks": "A", "useful": "A"}, "round": 41, "model": "claude-sonnet", "looks": 0.0, "useful": 0.0}
