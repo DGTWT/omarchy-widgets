@@ -20,7 +20,7 @@ widget "bud buddy" {
   meta {
     owl: 25
     description: "Bluetooth earbuds & audio output hub with progressive device-specific battery gauges, LED dot-matrix media ticker, output switcher, and a full-screen volume studio."
-    version: "1.4.0"
+    version: "1.4.1"
     license: "MIT"
     category: "system"
   }
@@ -190,6 +190,8 @@ widget "bud buddy" {
   let btOn = m.bluetooth ?? isBt
   // Phone speaker (any reason): show the phone itself, with the phone's battery
   let isPhone = v.output != null && outType == "speaker"
+  // Bluetooth being off only empties the gauge when it isn't showing the phone
+  let gaugeOff = !btOn && !isPhone
   let bat = isBt ? v.output.battery : (isPhone ? pb.level : null)
   let hasBat = bat != null
   let granted = v.output.granted ?? true
@@ -221,7 +223,7 @@ widget "bud buddy" {
     : (!btOn ? str.btOff : (v.output.name ?? outTypeLabel))
 
   // Semantic highlight color driven by Bluetooth status and battery level
-  let batColor = !btOn ? red
+  let batColor = gaugeOff ? red
     : !isBt && !isPhone ? muted
     : !hasBat ? accent
     : bat <= 15 ? red
@@ -229,7 +231,7 @@ widget "bud buddy" {
     : accent
 
   // Normalized fill fraction (0..1) for the progressive outline clip
-  let fillFrac = !btOn ? 0
+  let fillFrac = gaugeOff ? 0
     : !isBt && !isPhone ? 0
     : hasBat ? clamp(bat / 100, 0, 1)
     : 1
@@ -588,9 +590,9 @@ widget "bud buddy" {
       let glowW = hero ? 8.5 : 5.5
       let detailW = hero ? 2.0 : 1.4
 
-      let baseStroke = alpha(foreground, previewFrac != null ? 0.28 : (btOn ? 0.24 : 0.15))
-      let detailStroke = alpha(foreground, previewFrac != null ? 0.18 : (btOn ? 0.16 : 0.10))
-      let faintStroke = alpha(foreground, previewFrac != null ? 0.14 : (btOn ? 0.12 : 0.08))
+      let baseStroke = alpha(foreground, previewFrac != null ? 0.28 : (gaugeOff ? 0.15 : 0.24))
+      let detailStroke = alpha(foreground, previewFrac != null ? 0.18 : (gaugeOff ? 0.10 : 0.16))
+      let faintStroke = alpha(foreground, previewFrac != null ? 0.14 : (gaugeOff ? 0.08 : 0.12))
       let activeCol = previewFrac != null ? accent : batColor
 
       // Ambient radial glow behind device while Bluetooth audio is active
@@ -770,7 +772,7 @@ widget "bud buddy" {
       }
 
       // Diagonal slash when Bluetooth radio is off
-      if previewFrac == null && !btOn {
+      if previewFrac == null && gaugeOff {
         line(cx - s * 0.32, cy - s * 0.32, cx + s * 0.32, cy + s * 0.32, stroke: alpha(red, 0.8), width: litW, cap: round)
       }
     }
@@ -1055,7 +1057,7 @@ widget "bud buddy" {
           CyberBattery {
             level: hasBat ? bat : null
             tint: batColor
-            off: !btOn
+            off: gaugeOff
             batW: batSz
           }
         }
@@ -1347,7 +1349,7 @@ widget "bud buddy" {
               fill: width
               gap: 8
               for opt in iconChoices {
-                let selected = activeIcon == opt.id
+                let selected = savedIcon == opt.id
                 Row {
                   fill: width
                   align: center
