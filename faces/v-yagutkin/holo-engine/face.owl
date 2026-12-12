@@ -32,7 +32,7 @@ face "Holo Engine" {
   meta {
     owl: 29
     description: "Modular fullscreen sci-fi holographic face with 8 interactive modes (Clock, Phantom, Singularity, Swarm, Terra, Reactor, Orbital, Cube), 10 themes & 3D gyroscope."
-    version: "1.3"
+    version: "1.3.1"
     license: "MIT"
     category: "time"
   }
@@ -230,11 +230,14 @@ face "Holo Engine" {
   // 1. CORE: ADAPTIVE FRAME RATE & NATIVE ANDROID SOURCES
   // =========================================================================
   // Automatically pauses when face is off-screen or display is off.
+  // Fast only for the boot, a glitch or a finger on the scene; a slow drift needs no more than 20.
   fps: (modes.saver || powerSave)
-    ? (bootT < 1.5 ? 20 : 12)
+    ? (bootT < 1.5 ? 20 : 10)
     : (liteMode
-      ? (bootT < 1.5 ? 24 : 18)
-      : (bootT < 1.5 || glitchLevel > 0.05 || (motionParallax && motion.available) ? 40 : (animSpeed > 1.3 ? 30 : 24)))
+      ? (bootT < 1.5 ? 24 : 15)
+      : (bootT < 1.5 || glitchLevel > 0.05 || touchDown || len(heroTouches) > 0 || modeMoving ? 40 : 20))
+  // What a tap set moving, until it settles.
+  let modeMoving = singSurge > 0.01 || swarmScatter > 0.01 || abs(swarmTouchForce) > 0.02 || terraScan > 0.01 || abs(terraVelLon) > 0.05 || abs(terraZoomTarget - terraZoom) > 0.02 || reactorPulse > 0.01 || orbitalPulse > 0.01 || abs(orbitalPerturb) > 0.02 || phantomTrans < 1.0 || poseId != 0
 
   source now = clock every 1s
   source modes = android.modes
