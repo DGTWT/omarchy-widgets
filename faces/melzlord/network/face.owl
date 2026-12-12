@@ -2,7 +2,7 @@ face "Network" {
   page: 0
   background: background
   padding: 0
-  meta { owl: 30; description: "View IP addresses, VPN status, Wi-Fi, mobile data, and Bluetooth audio, and run ping checks."; version: "1.0"; license: "MIT"; category: "system" }
+  meta { owl: 30; description: "View IP addresses, VPN status, Wi-Fi, mobile data, and Bluetooth audio, and run ping checks. The public IP comes from ipify.org."; version: "1.0.1"; license: "MIT"; category: "system" }
   requires { pacman: ["iproute2", "jq", "bash", "iputils"] }
 
   strings {
@@ -99,7 +99,7 @@ ip -j address | jq -c '[.[] | select(.ifname != "lo") | select(.flags | index("U
   name: .ifname,
   ips: [.addr_info[] | select(.scope == "global") | {address: .local, family}],
   tunnel: (.ifname | test("^(tun|tap|wg)[0-9]+$"))
-}]'""") every 10s json status
+}]'""") every 30s json status
   source public = http("https://api.ipify.org?format=json") every 5m json status
   source now = clock every 1s
   source traffic = android.network every 2s
