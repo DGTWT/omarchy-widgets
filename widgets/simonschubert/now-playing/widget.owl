@@ -184,12 +184,12 @@ widget "now-playing" {
         Row {
           align: center
           gap: 12
-          Art { src: null; d: art }
+          if !half { Art { src: null; d: art } }
           Column {
             weight: 1
             gap: 2
             Text { text: str.nothing; style: body; color: muted }
-            Text { text: str.start; style: small; color: muted; maxLines: 1 }
+            Text { text: str.start; style: small; color: muted; maxLines: half ? 2 : 1 }
           }
         }
       }

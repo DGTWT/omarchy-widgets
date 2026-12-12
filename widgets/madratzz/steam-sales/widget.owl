@@ -157,7 +157,7 @@ print(json.dumps(out))
           style: small; color: "#dfe6ee"; maxLines: 1
         }
         Row { gap: tiny ? 3 : narrow ? 6 : 12; align: bottom; padding: [0, 4, 0, 0]
-          if !narrow { Text { text: on ? "ends in" : "starts in"; style: small; color: "#b8c4d0"; padding: [0, 0, 0, 5] } }
+          if (tileWidth ?? 400) >= 340 { Text { text: on ? "ends in" : "starts in"; style: small; color: "#b8c4d0"; padding: [0, 0, 0, 5] } }
           if d > 0 { Unit { n: d; label: "d" } }
           Unit { n: h; label: "h" }
           Unit { n: m; label: "m" }

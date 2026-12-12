@@ -37,6 +37,7 @@ widget "launches" {
 
   // A digit is 0.6 of its size wide; a narrow tile takes the countdown down to what fits.
   let narrow = (tileWidth ?? 999) < 170
+  let stacked = tall || narrow
   let left = next == null ? "…" : t <= 0 ? str.liftoff : "T-${t >= 86400 ? str.days(floor(t / 86400)) : ""}${pad(floor(t % 86400 / 3600), 2, "0")}:${pad(floor(t % 3600 / 60), 2, "0")}:${pad(floor(t % 60), 2, "0")}"
 
   onTap: url(next.url ?? "https://spacelaunchnow.me")
@@ -57,9 +58,9 @@ widget "launches" {
     Column {
       scroll: true
       weight: 1
-      gap: tall ? 8 : 2
+      gap: stacked ? 8 : 2
       for l in upcoming.drop(1) key l.id {
-        if tall {
+        if stacked {
           Column {
             onTap: url(l.url)
             gap: 0

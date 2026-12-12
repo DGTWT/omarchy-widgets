@@ -811,8 +811,8 @@ widget "ticktick" {
         if token == null && !demo {
           Column {
             weight: 1
-            scroll: small
-            justify: center
+            scroll: small || (inScreen && (screenHeight ?? 999) < 500)
+            justify: small || (inScreen && (screenHeight ?? 999) < 500) ? "start" : "center"
             align: center
             gap: small ? 6 : 12
             padding: small ? 8 : 16

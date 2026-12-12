@@ -125,6 +125,7 @@ widget "tailscale-devices" {
           Text {
             text: "configuration required"
             style: title
+            fontSize: narrow ? 14 : null
             color: muted
             align: center
             maxLines: 2

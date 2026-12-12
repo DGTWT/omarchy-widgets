@@ -157,10 +157,15 @@ widget "clear sky" {
       align: center
       Text { text: "no observing site yet"; style: body; bold: true; align: center }
       Text { text: "add a Clear Sky Chart to see tonight's clouds, seeing and darkness"; style: small; color: muted; align: center; maxLines: 2 }
-      Row {
-        justify: center
+      if narrow {
         Button { text: "search"; onTap: { view = "chart"; screen() } }
-        Button { text: "browse states"; onTap: { view = "states"; screen() } }
+        Button { text: "states"; onTap: { view = "states"; screen() } }
+      } else {
+        Row {
+          justify: center
+          Button { text: "search"; onTap: { view = "chart"; screen() } }
+          Button { text: "browse states"; onTap: { view = "states"; screen() } }
+        }
       }
     }
   } else {

@@ -42,7 +42,7 @@ widget "Hourly weather" {
     clip: true
     align: center
     if place == null {
-      Text { text: "☁ Toque para configurar"; fontSize: 11; align: center; maxLines: 2 }
+      Text { text: "☁ Toque para configurar"; fontSize: (tileWidth ?? 999) < 100 ? 9 : 11; align: center; maxLines: 4 }
     } else if len(shown) == 0 {
       Text { text: forecast == null ? "Carregando…" : "Sem previsão · toque"; fontSize: 10; align: center; maxLines: 2 }
     } else {

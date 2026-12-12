@@ -157,7 +157,7 @@ widget "caffeine" {
   let w = tileWidth ?? 210
   let h = tileHeight ?? 280
   let compact = h < 170
-  let verySmall = h < 120
+  let verySmall = h < 108
   let narrow = w < 175
   // the amount as large as the height allows: below 200 dp the curve needs the room, below 130 the buttons do
   let mgSize = verySmall || h < 130 ? 24 : (h < 200 ? 30 : (narrow ? 32 : 38))

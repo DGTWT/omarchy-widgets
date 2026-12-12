@@ -135,7 +135,7 @@ widget "quran" {
     if !short { Text { text: verse.transliteration; style: small; italic: true; color: muted; align: center; maxLines: 4 } }
     Text { text: verse.meaning; fontSize: long ? 13 : short ? 15 : 16; color: foreground; align: center; maxLines: long ? 5 : 4 }
     Text { text: verse.reference; style: label; color: accent; align: center }
-    if !tight { Text { text: "Read · reflect · carry it with you"; style: small; color: muted; align: center; maxLines: 1 } }
+    if !tight && (tileHeight ?? 999) >= 300 { Text { text: "Read · reflect · carry it with you"; style: small; color: muted; align: center; maxLines: 1 } }
   }
 
   screen {

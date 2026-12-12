@@ -225,7 +225,7 @@ OWLDC
   let slim = w < 5
   let pad = tiny ? 4 : short ? 6 : 10
   let gap = tiny ? 2 : short ? 4 : 8
-  let headH = tiny ? 42 : short ? 64 : slim ? 94 : 114
+  let headH = tiny ? 42 : short ? 64 : slim ? 94 : 126
   let gridW = tiny ? 0 : short ? (slim ? 72 : 96) : slim ? 110 : 150
   let gridH = tiny ? 0 : short ? 56 : slim ? 80 : 100
   let showGrid = !tiny && gridW > 0

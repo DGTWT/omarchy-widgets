@@ -111,7 +111,7 @@ widget "urc" {
   let narrow = (cols ?? 6) < 6
   // Low tiles show fewer teams, so the matches fit: 98 dp are headings, a team takes 20, a match 19.
   let room = (tileHeight ?? 999) - 98
-  let teams = clamp(floor((room - 19 * len(games)) / 20), 2, 5)
+  let teams = clamp(floor((room - 19 * len(games)) / 20), 1, 5)
   // With results, a narrow tile's middle column has to hold a score.
   let anyScore = games.any(g => g.state != "pre")
   // The round's first and last day in the chosen zone (civil-from-days, step by step).

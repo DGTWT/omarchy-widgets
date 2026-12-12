@@ -278,7 +278,7 @@ widget "exposure" {
       color: status == "failed" ? yellow : view != null && view.nVulns > 0 ? red : muted
       maxLines: 1
     }
-    if !(narrow && short && view != null && view.nPorts > 0) { Text { text: settling ? "" : join((narrow ? [netLabel, isp] : [isp, kindShort]).filter(s => s != null), " · "); style: small; color: muted; maxLines: 1 } }
+    if !(narrow && short) { Text { text: settling ? "" : join((narrow ? [netLabel, isp] : [isp, kindShort]).filter(s => s != null), " · "); style: small; color: muted; maxLines: 1 } }
     Text { text: settling || ip == null ? "" : join([ip, country].filter(s => s != null), " · "); style: small; font: mono; color: muted; maxLines: 1 }
     if view != null && view.nPorts > 0 {
       Text { text: join(view.ports.take(24).map(p => str(p)), " "); style: small; font: mono; color: sev; maxLines: (rows ?? 3) >= 3 ? 2 : 1 }

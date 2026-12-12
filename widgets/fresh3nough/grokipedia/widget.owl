@@ -497,7 +497,7 @@ PY
   let ageStr = age == null ? "…" : age < 90 ? "live" : age < 3600 ? "${max(floor(age / 60), 1)}m" : "${floor(age / 3600)}h"
   let hasNote = cur != null && cur.note != null && cur.note != "" && cur.note != cur.blurb
   let th = tileHeight ?? 0
-  let tall = th > 0 ? th >= 320 : ((rows ?? 6) >= 6)
+  let tall = th > 0 ? th >= 380 : ((rows ?? 6) >= 6)
   // A landscape tile at its smallest has room for a few lines and the links only.
   let short = th > 0 && th < 240
   // Too narrow for the hint line and the long link names.
