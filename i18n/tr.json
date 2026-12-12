@@ -386,10 +386,10 @@
     },
     "brunocorisco86/bud-buddy": {
       "name": "bud buddy",
-      "description": "Bluetooth kulaklık ve ses çıkışı merkezi: dolan bir dış hatla pil göstergesi, tek dokunuşla oynat/duraklat, çıkış değiştirici ve tam ekran ses stüdyosu.",
+      "description": "Bluetooth kulaklık ve ses çıkışı merkezi: cihaza özel pil göstergeleri, tek dokunuşla oynat/duraklat, çıkış değiştirici ve tam ekran ses stüdyosu.",
       "source": {
         "name": "bud buddy",
-        "description": "Bluetooth earbuds & audio output hub with a progressive outline battery gauge, 1-tap play/pause, output switcher, and a full-screen volume studio."
+        "description": "Bluetooth earbuds & audio output hub with progressive device-specific battery gauges, 1-tap play/pause, output switcher, and a full-screen volume studio."
       }
     },
     "brunozer0/cinearchive-recently-watched": {
@@ -4032,6 +4032,14 @@
       "source": {
         "name": "bandplan-dl",
         "description": "Amateur radio band plan for Germany after IARU Region 1 and the AFuV: HF, 6 m, 2 m, 70 cm and 23 cm, with license class, mode and a frequency check. In German"
+      }
+    },
+    "jaquesbody/scribio": {
+      "name": "scribio",
+      "description": "Bağlantıları, dosyaları, fotoğrafları veya metni sesli okur; kitaplık, sıra ve dökümler içerir. Metin Google'ın ses hizmetine ya da seninkine, X bağlantıları FxTwitter'a, site simgeleri Google'a gider",
+      "source": {
+        "name": "scribio",
+        "description": "Reads links, files, photos or text aloud, with a library, queue and transcripts. Text goes to Google's speech service or your own; X links go through FxTwitter, site icons through Google"
       }
     },
     "jcenters/tv-remote": {
