@@ -474,6 +474,7 @@ widget "caffeine" {
               weight: 1
               Text { text: "ACTIVE IN BODY"; style: label; color: dim }
               Text {
+                fontSize: 38   // the line is as tall as this, not as its largest span
                 spans: [
                   {text: "${activeRound}", fontSize: 38, bold: true, color: levelColor},
                   {text: " mg", fontSize: 16, color: dim}
