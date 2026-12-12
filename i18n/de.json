@@ -882,10 +882,10 @@
     },
     "gama87/fast-dns": {
       "name": "fast-dns",
-      "description": "35 öffentliche DNS-Server nach Live-Ping: Werbeblocker, Tempo, Privatsphäre, Familie. Der Auto-Modus wählt den schnellsten, für Linux und per ADB das private DNS des Handys.",
+      "description": "35 öffentliche DNS-Server, gemessen mit echten DNS-Anfragen: Werbeblocker, Tempo, Datenschutz, Familie. Auto hält Linux und, über ADB, das private DNS des Handys beim schnellsten.",
       "source": {
         "name": "fast-dns",
-        "description": "35 public DNS servers by live ping: ad blocking, speed, privacy, family. Auto mode picks the fastest, for Linux and, over ADB, the phone's Private DNS."
+        "description": "35 public DNS servers timed by real DNS queries: ad blocking, speed, privacy, family. Auto mode keeps Linux and, over ADB, the phone's Private DNS on the fastest."
       }
     },
     "gama87/hourly-weather": {
@@ -902,6 +902,14 @@
       "source": {
         "name": "next pump",
         "description": "A fuel log that asks only for the last 3 digits of your odometer, fills in the rest, and shows the road to your next fill-up. Any units, several cars, offline."
+      }
+    },
+    "gama87/owl-pet": {
+      "name": "eulen-haustier",
+      "description": "Eine Pixel-Eule, die du durch Antippen aufziehst: füttern, spielen, putzen, Medizin geben, nachts das Licht ausmachen. Je nach Pflege wird eine andere Eule aus ihr",
+      "source": {
+        "name": "owl pet",
+        "description": "A pixel owl to raise by tapping it: feed it, play, clean up, give medicine, turn off the light at night. It grows up into a different owl depending on your care"
       }
     },
     "gamecrysis/net-ifaces": {
@@ -5250,6 +5258,14 @@
       "source": {
         "name": "pixel dialer",
         "description": "An 8-bit dialer: a pinned contact with call and SMS buttons, the contacts and dialer apps a tap away, a keypad, and saving a new number as a contact"
+      }
+    },
+    "v-yagutkin/holo-engine": {
+      "name": "Holo Engine",
+      "description": "Holografisches Sci-Fi-Vollbild-Face mit 8 interaktiven Modi (Clock, Phantom, Singularity, Swarm, Terra, Reactor, Orbital, Cube), 10 Themes und 3D-Gyroskop.",
+      "source": {
+        "name": "Holo Engine",
+        "description": "Modular fullscreen sci-fi holographic face with 8 interactive modes (Clock, Phantom, Singularity, Swarm, Terra, Reactor, Orbital, Cube), 10 themes & 3D gyroscope."
       }
     },
     "virrann/daily-learning": {

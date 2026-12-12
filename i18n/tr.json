@@ -882,10 +882,10 @@
     },
     "gama87/fast-dns": {
       "name": "fast-dns",
-      "description": "Canlı ping ile 35 genel DNS sunucusu: reklam engelleme, hız, gizlilik, aile. Otomatik mod en hızlısını seçer; Linux için ve ADB üzerinden telefonun Özel DNS'i için.",
+      "description": "Gerçek DNS sorgularıyla ölçülen 35 genel DNS sunucusu: reklam engelleme, hız, gizlilik, aile. Otomatik mod Linux'u ve ADB ile telefonun Özel DNS'ini en hızlısında tutar.",
       "source": {
         "name": "fast-dns",
-        "description": "35 public DNS servers by live ping: ad blocking, speed, privacy, family. Auto mode picks the fastest, for Linux and, over ADB, the phone's Private DNS."
+        "description": "35 public DNS servers timed by real DNS queries: ad blocking, speed, privacy, family. Auto mode keeps Linux and, over ADB, the phone's Private DNS on the fastest."
       }
     },
     "gama87/hourly-weather": {
@@ -902,6 +902,14 @@
       "source": {
         "name": "next pump",
         "description": "A fuel log that asks only for the last 3 digits of your odometer, fills in the rest, and shows the road to your next fill-up. Any units, several cars, offline."
+      }
+    },
+    "gama87/owl-pet": {
+      "name": "evcil baykuş",
+      "description": "Dokunarak büyüttüğün piksel bir baykuş: besle, oyna, temizle, ilaç ver, gece ışığı kapat. Bakımına göre farklı bir baykuşa dönüşür",
+      "source": {
+        "name": "owl pet",
+        "description": "A pixel owl to raise by tapping it: feed it, play, clean up, give medicine, turn off the light at night. It grows up into a different owl depending on your care"
       }
     },
     "gamecrysis/net-ifaces": {
@@ -5250,6 +5258,14 @@
       "source": {
         "name": "pixel dialer",
         "description": "An 8-bit dialer: a pinned contact with call and SMS buttons, the contacts and dialer apps a tap away, a keypad, and saving a new number as a contact"
+      }
+    },
+    "v-yagutkin/holo-engine": {
+      "name": "Holo Engine",
+      "description": "8 etkileşimli modlu (Clock, Phantom, Singularity, Swarm, Terra, Reactor, Orbital, Cube), 10 temalı ve 3D jiroskoplu tam ekran holografik bilim kurgu yüzü.",
+      "source": {
+        "name": "Holo Engine",
+        "description": "Modular fullscreen sci-fi holographic face with 8 interactive modes (Clock, Phantom, Singularity, Swarm, Terra, Reactor, Orbital, Cube), 10 themes & 3D gyroscope."
       }
     },
     "virrann/daily-learning": {

@@ -882,10 +882,10 @@
     },
     "gama87/fast-dns": {
       "name": "fast-dns",
-      "description": "按实时延迟排列的 35 个公共 DNS：广告拦截、速度、隐私、家庭。自动模式选出最快的，用于 Linux，并可通过 ADB 设为手机的私人 DNS。",
+      "description": "用真实 DNS 查询测速的 35 个公共 DNS 服务器：广告拦截、速度、隐私、家庭。自动模式让 Linux 以及（通过 ADB）手机的私人 DNS 始终使用最快的服务器。",
       "source": {
         "name": "fast-dns",
-        "description": "35 public DNS servers by live ping: ad blocking, speed, privacy, family. Auto mode picks the fastest, for Linux and, over ADB, the phone's Private DNS."
+        "description": "35 public DNS servers timed by real DNS queries: ad blocking, speed, privacy, family. Auto mode keeps Linux and, over ADB, the phone's Private DNS on the fastest."
       }
     },
     "gama87/hourly-weather": {
@@ -902,6 +902,14 @@
       "source": {
         "name": "next pump",
         "description": "A fuel log that asks only for the last 3 digits of your odometer, fills in the rest, and shows the road to your next fill-up. Any units, several cars, offline."
+      }
+    },
+    "gama87/owl-pet": {
+      "name": "猫头鹰宠物",
+      "description": "点一点就能养大的像素猫头鹰：喂食、玩耍、清洁、喂药、夜里关灯。照顾方式不同，它会长成不同的猫头鹰",
+      "source": {
+        "name": "owl pet",
+        "description": "A pixel owl to raise by tapping it: feed it, play, clean up, give medicine, turn off the light at night. It grows up into a different owl depending on your care"
       }
     },
     "gamecrysis/net-ifaces": {
@@ -5250,6 +5258,14 @@
       "source": {
         "name": "pixel dialer",
         "description": "An 8-bit dialer: a pinned contact with call and SMS buttons, the contacts and dialer apps a tap away, a keypad, and saving a new number as a contact"
+      }
+    },
+    "v-yagutkin/holo-engine": {
+      "name": "Holo Engine",
+      "description": "全屏科幻全息界面，8 种互动模式（Clock、Phantom、Singularity、Swarm、Terra、Reactor、Orbital、Cube）、10 种主题和 3D 陀螺仪。",
+      "source": {
+        "name": "Holo Engine",
+        "description": "Modular fullscreen sci-fi holographic face with 8 interactive modes (Clock, Phantom, Singularity, Swarm, Terra, Reactor, Orbital, Cube), 10 themes & 3D gyroscope."
       }
     },
     "virrann/daily-learning": {

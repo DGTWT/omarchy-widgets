@@ -882,10 +882,10 @@
     },
     "gama87/fast-dns": {
       "name": "fast-dns",
-      "description": "35 публичных DNS-серверов по живому пингу: блокировка рекламы, скорость, приватность, семья. Авторежим выбирает самый быстрый для Linux и, через ADB, частный DNS телефона.",
+      "description": "35 публичных DNS-серверов, замер настоящими DNS-запросами: реклама, скорость, приватность, семья. Авторежим держит Linux и, через ADB, частный DNS телефона на самом быстром.",
       "source": {
         "name": "fast-dns",
-        "description": "35 public DNS servers by live ping: ad blocking, speed, privacy, family. Auto mode picks the fastest, for Linux and, over ADB, the phone's Private DNS."
+        "description": "35 public DNS servers timed by real DNS queries: ad blocking, speed, privacy, family. Auto mode keeps Linux and, over ADB, the phone's Private DNS on the fastest."
       }
     },
     "gama87/hourly-weather": {
@@ -902,6 +902,14 @@
       "source": {
         "name": "next pump",
         "description": "A fuel log that asks only for the last 3 digits of your odometer, fills in the rest, and shows the road to your next fill-up. Any units, several cars, offline."
+      }
+    },
+    "gama87/owl-pet": {
+      "name": "питомец-сова",
+      "description": "Пиксельная сова, которую растят касаниями: корми, играй, убирай, давай лекарство, выключай свет на ночь. Какой совой она вырастет, зависит от ухода",
+      "source": {
+        "name": "owl pet",
+        "description": "A pixel owl to raise by tapping it: feed it, play, clean up, give medicine, turn off the light at night. It grows up into a different owl depending on your care"
       }
     },
     "gamecrysis/net-ifaces": {
@@ -5250,6 +5258,14 @@
       "source": {
         "name": "pixel dialer",
         "description": "An 8-bit dialer: a pinned contact with call and SMS buttons, the contacts and dialer apps a tap away, a keypad, and saving a new number as a contact"
+      }
+    },
+    "v-yagutkin/holo-engine": {
+      "name": "Holo Engine",
+      "description": "Полноэкранный голографический sci-fi экран: 8 интерактивных режимов (Clock, Phantom, Singularity, Swarm, Terra, Reactor, Orbital, Cube), 10 тем и 3D-гироскоп.",
+      "source": {
+        "name": "Holo Engine",
+        "description": "Modular fullscreen sci-fi holographic face with 8 interactive modes (Clock, Phantom, Singularity, Swarm, Terra, Reactor, Orbital, Cube), 10 themes & 3D gyroscope."
       }
     },
     "virrann/daily-learning": {
