@@ -1,5 +1,5 @@
 widget "owl pet" {
-  meta { owl: 27; description: "A pixel owl to raise by tapping it: feed it, play, clean up, give medicine, turn off the light at night. It grows up into a different owl depending on your care"; version: "2.2"; license: "MIT"; category: "pets" }
+  meta { owl: 27; description: "A pixel owl to raise by tapping it: feed it, play, clean up, give medicine, turn off the light at night. It grows up into a different owl depending on your care"; version: "2.2.1"; license: "MIT"; category: "pets" }
   // Breathing, blinking and dancing step a few times a second: 10 is plenty, 6 for slow Zzz in its sleep,
   // 1 for the feather left on the branch. The rocking egg and the reactions after a tap are smooth motion,
   // so 30 for those.
@@ -8,6 +8,10 @@ widget "owl pet" {
   size: 3x3
   minSize: 2x2
   padding: 4
+
+  // Builds on two MIT-licensed widgets from the store (github.com/SimonSchubert/omarchy-widgets):
+  // "owl" by Simon Schubert (widgets/simonschubert/owl) and its fork "hootling" by dimasmds
+  // (widgets/dimasmds/hootling).
 
   // A virtual pet in theme colors. Everything is tapped on the owl's branch itself: the owl (pet it, or scold
   // it while it's naughty), the food that shows up when it's hungry, the ball when it's bored, the pill when
@@ -613,16 +617,16 @@ widget "owl pet" {
           // The rice ball flies from the branch into its beak.
           if eating && since <= 0.7 {
             let t = since / 0.7
-            sprite(riceArt, lerp(leftX - 3 * pp, bx + 4 * q, t), lerp(branchY - 4 * pp, ey + 5 * q, t) - sin(t * 180) * 4 * q, pp, palette: pal)
+            sprite(riceArt, lerp(leftX - 3 * pp, bx + 4 * q, t), lerp(branchY - 4 * pp, ey + 5 * q, t) - sin(rad(t * 180)) * 4 * q, pp, palette: pal)
           }
           // Medicine: the pill goes in, then it sparkles.
           if healing {
             if since <= 0.6 {
               let t = since / 0.6
-              sprite(pillArt, lerp(leftX - 3 * pp, bx + 4 * q, t), lerp(branchY - 3 * pp, ey + 6 * q, t) - sin(t * 180) * 4 * q, pp, palette: pal)
+              sprite(pillArt, lerp(leftX - 3 * pp, bx + 4 * q, t), lerp(branchY - 3 * pp, ey + 6 * q, t) - sin(rad(t * 180)) * 4 * q, pp, palette: pal)
             } else {
               for k in range(6) {
-                let a = k * 60 + since * 90
+                let a = rad(k * 60 + since * 90)
                 let r = (since - 0.6) * 10 * q + 4 * q
                 rect(bx + 7 * q + sin(a) * r, ey + 7 * q - cos(a) * r, q, q, fill: alpha(green, 1 - (since - 0.6) / 1.2))
               }
@@ -631,7 +635,7 @@ widget "owl pet" {
           // Play: the ball flies up over its head and bounces off.
           if tapKind == "play" && since < 1.6 {
             let t = since / 1.6
-            sprite(ballArt, lerp(leftX - 2.5 * pp, W + 2 * pp, t), by - 2 * q - sin(t * 360) * 4 * q * (1 - t), pp, palette: pal)
+            sprite(ballArt, lerp(leftX - 2.5 * pp, W + 2 * pp, t), by - 2 * q - sin(rad(t * 360)) * 4 * q * (1 - t), pp, palette: pal)
           }
           // Scolded: a red mark over its head.
           if tapKind == "scold" && since < 1.5 {
@@ -656,7 +660,7 @@ widget "owl pet" {
           // Growing up: sparkles all around.
           if tapKind == "evolve" && since < 2.5 {
             for k in range(10) {
-              let a = k * 36 + since * 120
+              let a = rad(k * 36 + since * 120)
               let r = 6 * q + since * 4 * q
               rect(bx + 7 * q + sin(a) * r, by + 7 * q - cos(a) * r, qs, qs, fill: alpha(k % 2 == 0 ? yellow : cyan, 1 - since / 2.5))
             }
