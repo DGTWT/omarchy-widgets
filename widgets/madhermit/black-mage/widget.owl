@@ -1,5 +1,5 @@
 widget "black mage" {
-  meta { owl: 28; description: "A pixel-art role-playing game (RPG) for your home screen: a mage, archer, druid or knight walks three lands, raids dungeons and fights bosses. Home reacts to your weather, music, mail and calendar."; version: "11.7"; license: "MIT"; category: "games" }
+  meta { owl: 28; description: "A pixel-art role-playing game (RPG) for your home screen: a mage, archer, druid or knight walks three lands, raids dungeons and fights bosses. Home reacts to your weather, music, mail and calendar."; version: "11.7.1"; license: "MIT"; category: "games" }
   requires { pacman: [] }
   // Text a person reads. The phone uses this English set.
   strings {
@@ -1107,7 +1107,7 @@ widget "black mage" {
   // is read. Keep news[0].v the same as meta's version.
   state seenNews = "" persist
   let news = [
-    {v: "11.7", date: str.d12dec, items: [str.n117a]},
+    {v: "11.7.1", date: str.d12dec, items: [str.n117a]},
     {v: "11.5", date: str.d12dec, items: [str.n115a, str.n115b]},
     {v: "11.3", date: str.d11dec, items: [str.n113a, str.n113b]},
     {v: "11.2", date: str.d11dec, items: [str.n112a, str.n112b, str.n112c, str.n112d, str.n1112a, str.n1112b]},
@@ -2977,7 +2977,7 @@ widget "black mage" {
   // the Nameless Beast wears your beast's element: what beats that is what beats it
   let foil = {rock: "water", grass: "fire", fire: "water", water: "grass", bolt: "rock", wind: "bolt", dark: "holy", holy: "dark"}
   let dWeak = bossKind == "nameless" ? get(foil, dRes, "") : dg.dw ?? ""
-  // the mage's elements: Fire from the start, the rest from tomes. Each is one boss's weak spot, half again as hard; none shrugs off Fire
+  // the mage's elements: Fire from the start, the rest from tomes. Each is one boss's weak spot, half again as hard; some in the Fallen Kingdom shrug off Fire
   let mEls = ["fire", "ice", "bolt", "water", "wind", "rock", "dark", "holy"]
   let mKnown = cls != "mage" ? [] : mEls.filter(e => e == "fire" || indexOf(owned, "m-" + e) >= 0)
   let mSpell = cls != "mage" ? "" : indexOf(mKnown, mEl) >= 0 ? mEl : "fire"
@@ -4967,8 +4967,10 @@ widget "black mage" {
         mEl = want
         say = {at: T + 0.6, text: str.autoWeak(mNameOf[want]), color: elCol[want]}
       } else if res != "" && mSpell == res {
-        mEl = "fire"
-        say = {at: T + 0.6, text: str.autoRes(mNameOf.fire, mNameOf[res]), color: elCol.fire}
+        // the first he knows that it doesn't shrug off: Fire, or another where the boss shrugs that off too
+        let alt = mKnown.find(e => e != res)
+        mEl = alt
+        say = {at: T + 0.6, text: str.autoRes(mNameOf[alt], mNameOf[res]), color: elCol[alt]}
       }
     } else {
       let wb = onRoad ? null : freed.find(b => b.el == dWeak)
