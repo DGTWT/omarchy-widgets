@@ -1,5 +1,5 @@
 widget "fast-dns" {
-  meta { owl: 23; description: "35 public DNS servers timed by real DNS queries: ad blocking, speed, privacy, family. Auto mode keeps Linux and, over ADB, the phone's Private DNS on the fastest."; version: "1.2"; license: "MIT"; category: "system" }
+  meta { owl: 23; description: "35 public DNS servers timed by real DNS queries: ad blocking, speed, privacy, family. Auto mode keeps Linux and, over ADB, the phone's Private DNS on the fastest."; version: "1.2.1"; license: "MIT"; category: "system" }
   size: 3x2
   minSize: 3x2
 
@@ -639,7 +639,7 @@ widget "fast-dns" {
         Row {
           align: center
           gap: 6
-          Text { text: "IN USE"; style: label; color: muted; weight: 1 }
+          Text { text: onLinux || onPhone ? "IN USE" : "CHOSEN"; style: label; color: muted; weight: 1 }
           if rank == 0 { Pill { label: "FASTEST"; tint: green } }
           if rank > 0 { Pill { label: "#${rank + 1} OF ${len(ranked)}"; tint: muted } }
           if auto { Pill { label: "AUTO"; tint: accent } }
