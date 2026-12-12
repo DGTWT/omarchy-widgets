@@ -4,7 +4,7 @@ widget "hourly weather" {
   size: 6x7
   minSize: 4x3
   requires { pacman: ["python"] }
-  meta { description: "Today's weather hour by hour, blended from nine forecast models, with a dot map of the country. Tap an hour to see the map then, or play the day."; version: "2.1"; license: "MIT"; category: "world"; owl: 24 }
+  meta { description: "Today's weather hour by hour, blended from nine forecast models, with a dot map of the country. Tap an hour to see the map then, or play the day."; version: "2.1.1"; license: "MIT"; category: "world"; owl: 24 }
 
   // Every text a person reads; the phone's language picks the set, English where it has none.
   strings {
@@ -19,7 +19,7 @@ widget "hourly weather" {
       blendName: "blend"; blendNote: n => "weighted blend of ${n} models · chance of rain = share of models with rain"
       onlyModel: name => "${name} only"; date: "EEEE d MMMM"
       summary: (hi, lo, rain, snow, gust) => "↑${hi}° ↓${lo}° · rain ${rain} mm${snow == null ? "" : " · snow " + snow + " cm"} · gusts up to ${gust} km/h"
-      hour: "hour"; precip: "rain"; kmh: "km/h"; credit: "forecast: open-meteo.com ↗"
+      hour: "hour"; precip: "rain"; kmh: "km/h"; credit: "forecast: open-meteo.com ↗"; mapCredit: "map: © EuroGeographics (GISCO), towns: GeoNames, CC BY 4.0"
       sky: code => get({
         "0": "clear", "1": "mostly clear", "2": "partly cloudy", "3": "overcast", "45": "fog",
         "61": "light rain", "63": "rain", "65": "heavy rain", "66": "freezing rain", "67": "heavy freezing rain",
@@ -38,7 +38,7 @@ widget "hourly weather" {
       blendName: "kombinacija"; blendNote: n => "utežena kombinacija ${n} modelov · verjetnost padavin = delež modelov z dežjem"
       onlyModel: name => "samo model ${name}"; date: "EEEE, d. MMMM"
       summary: (hi, lo, rain, snow, gust) => "↑${hi}° ↓${lo}° · padavine ${rain} mm${snow == null ? "" : " · sneg " + snow + " cm"} · sunki do ${gust} km/h"
-      hour: "ura"; precip: "padavine"; kmh: "km/h"; credit: "napoved: open-meteo.com ↗"
+      hour: "ura"; precip: "padavine"; kmh: "km/h"; credit: "napoved: open-meteo.com ↗"; mapCredit: "karta: © EuroGeographics (GISCO), kraji: GeoNames, CC BY 4.0"
       sky: code => get({
         "0": "jasno", "1": "pretežno jasno", "2": "delno oblačno", "3": "oblačno", "45": "megla",
         "61": "rahel dež", "63": "dež", "65": "močan dež", "66": "leden dež", "67": "močan leden dež",
@@ -669,6 +669,7 @@ widget "hourly weather" {
           }
           Spacer { height: 8 }
           Text { text: str.credit; style: small; color: soft; align: center; onTap: url("https://open-meteo.com") }
+          Text { text: str.mapCredit; style: small; color: soft; align: center; onTap: url("https://www.geonames.org") }
         }
       } else {
         Text { text: message; color: notFound ? orange : foreground }
