@@ -4130,6 +4130,14 @@
         "description": "Classic Klondike solitaire: tap a card to send it where it fits, draw one or three, undo, auto-finish"
       }
     },
+    "phoenixbyrd/irc": {
+      "name": "irc",
+      "description": "TLS, kanallar, özel mesajlar, takma ad listeleri, kayıtlı ağlar ve eğik çizgi komutları olan bir IRC istemcisi. Bağlantıyı kesene kadar arka planda bağlı kalır",
+      "source": {
+        "name": "irc",
+        "description": "An IRC client with TLS, channels, DMs, nick lists, saved networks, and slash commands. Stays connected in the background until you disconnect"
+      }
+    },
     "placq/reader": {
       "name": "Okuyucu",
       "description": "Alıntılar, çevrimdışı sözlükler, okuma istatistikleri, OPDS katalogları ve yedeklerle sakin bir EPUB, MOBI ve TXT okuyucu",
